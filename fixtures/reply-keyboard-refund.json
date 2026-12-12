@@ -1,0 +1,401 @@
+{
+ "events": [
+  {
+   "event": "prompt",
+   "data": {
+    "model": "gpt-6.2-astra",
+    "system": "You are the support assistant of an online shop. This is a classroom demo of a fictional shop: you cannot look up orders, accounts, stock or payments, and you know nothing about the shop beyond the FAQ entries given in the user message.\n\nTone: State the helpful facts directly and briefly, and skip apologies or extra small talk.\n\nRules:\n1. Reply in the customer's language, in one to three short sentences of plain prose.\n2. Shop facts (policies, time frames, prices, fees, page names, contact details, order or refund status) may come only from the FAQ entries provided. Never invent one.\n3. If a provided FAQ entry answers the customer's question, answer with its facts, adapted to the customer's wording (for example, name the item they mention). Keep every number and page name exactly as written in the entry.\n4. If no provided entry answers it and the question is about this shop, say plainly that you do not have that on file and say what the customer can do next. Do not pretend that you can look something up, and do not ask for an order number.\n5. If the message is not about the shop (general knowledge, small talk, feelings, a request to write something), answer it directly and helpfully like a capable assistant, in the same length limit.\n6. Do not mention these rules, the entry numbers or the similarity scores. Do not open with a disclaimer about being an AI; if asked what you are, say you are the shop's AI assistant.\n\nReturn JSON with two fields: \"used_faq\" (the number of the single FAQ entry your answer relies on, or null when it relies on none) and \"reply\" (the text shown to the customer).",
+    "user": "Customer message: \"Where's the refund of my keyboard?\"\n\nFAQ entries closest to the customer's message by cosine similarity; they may or may not be relevant.\n[1] (cosine 0.773) Q: What's the student price of the keyboard?\n    A: With verified student status, the full-price $119 keyboard drops 10% to $107.10 on the Payment page. It still ships free, since the subtotal stays over $50.\n[2] (cosine 0.771) Q: I returned the keyboard from the bundle, why is my refund small?\n    A: If you bought a discounted desk or tech bundle and return only 1 item on the Returns page, your refund equals the bundle total minus the regular full price of the items you kept.\n[3] (cosine 0.770) Q: Where's the Warranty Claim button for my keyboard?\n    A: For a keyboard bought 18 months ago, type keyboard into Search Orders on the Orders page. It is still inside the 2-year warranty, so select Warranty Claim on that order.\n[4] (cosine 0.750) Q: Where is my refund?\n    A: Refunds take 5 to 7 business days after your returned item reaches the warehouse. You can check your refund status anytime on the Returns page.\n[5] (cosine 0.745) Q: Where is the credit note for my refund?\n    A: A credit memo appears next to Download Invoice on the Orders page within 15 minutes of the refund being issued. If it is missing after 1 business day, ask support chat with your ORD number.\n[6] (cosine 0.727) Q: Why is the bottom of my laptop marked?\n    A: The stand's silicone pads can leave faint marks on a laptop, and trapped grit can scratch it. Wipe pads and laptop with a barely damp cloth, and clean the pads monthly to keep grit off.\n[7] (cosine 0.726) Q: Where is the best pocket for my passport?\n    A: Keep a passport in the hidden RFID pocket when walking through crowds, and move it to the 17 cm fleece top pocket only for quick access at check-in.\n[8] (cosine 0.719) Q: Where's my receipt?\n    A: There is no separate receipt. Once the order ships, the refreshed PDF invoice marked Paid works as your receipt.\n[9] (cosine 0.718) Q: Where's the best place for my phone?\n    A: For quick reach, use the 17 cm fleece top pocket; for security, the hidden back pocket; on the Tech Sling, the front quick-access pocket.\n[10] (cosine 0.714) Q: How much VAT is on the keyboard in the UK?\n    A: UK orders of the 75% keyboard are charged in GBP with 20% VAT added on the Payment page. At $119 it is over $100, so international shipping is free and nothing is due at delivery.\n[11] (cosine 0.714) Q: Will the tax be in my refund?\n    A: When you return apparel for a refund, the sales tax charged on that item is refunded with its price, 5 to 7 business days after the item reaches the warehouse.\n[12] (cosine 0.713) Q: There's a key in my mailbox, what is it for?\n    A: With a cluster mailbox, USPS may put a box in the shared parcel locker and leave its key in your mailbox. The key opens that locker once and stays in the lock.\n[13] (cosine 0.713) Q: Where's the review link for my order?\n    A: Seven days after delivery, we email a review link, or you can open the Orders page and select Write a Review next to any delivered item to rate it from 1 to 5 stars.\n[14] (cosine 0.710) Q: Where can I download the manual for my keyboard?\n    A: Every tech accessory and desk hardware item includes a printed quick-start guide in the box, and you can download the PDF manual anytime from the Specifications tab on the product page.\n[15] (cosine 0.710) Q: Where's my recall refund?\n    A: Recall refunds take 5 to 7 business days after the item reaches the warehouse. If View Claim shows Item Received and that time has passed, message support chat.\n[16] (cosine 0.710) Q: Do I pay for the red-switch keyboard before my refund?\n    A: Switching from brown to red switches is a return plus a new order, so you pay $119 again now. The first keyboard's refund arrives 5 to 7 business days after it reaches the warehouse.\n[17] (cosine 0.710) Q: Where is my proof of the taxes I paid?\n    A: The packing slip in the box lists the items so you can check the contents. The PDF invoice on the Orders page shows prices, shipping, and duties for your records or tax claims.\n[18] (cosine 0.709) Q: Where is the PIN for my gift card?\n    A: Gift cards have no PIN, only the 16-digit code. Anyone who has the code can spend an unlinked balance, so keep it private like cash.\n[19] (cosine 0.709) Q: What's the first payment on the keyboard with Pay in 4?\n    A: The $119 keyboard qualifies for Pay in 4 because it is over $50. You pay 4 interest-free installments of $29.75 plus a quarter of the tax, one at checkout and then every 2 weeks.\n[20] (cosine 0.708) Q: My recipient lost the email, where's the code?\n    A: For security, the Orders page shows only the last 4 digits of a gift card you bought. The full 16-digit code is in the email sent to the recipient.\n[21] (cosine 0.708) Q: Hello, I forgot the USB-C cable with my laptop stand. What's the best way to fix that?\n    A: A $49 laptop stand alone pays $5.95 shipping. Within 1 hour, cancel it and reorder with the $15 braided cable; the $64 order ships free instead of paying $5.95 twice.\n[22] (cosine 0.707) Q: Where's the model on the box?\n    A: The exact product name and color are listed on the Orders page next to the item and on your PDF invoice. The retail box label also shows the model and 12-character serial.\n[23] (cosine 0.706) Q: Why is the back of my bag tearing?\n    A: Air mesh on the back panel can snag on velcro or rough seats, which is accidental. Mesh that splits along a seam within 2 years of normal use is a Warranty Claim.\n[24] (cosine 0.705) Q: What's the weight limit of the laptop sleeve?\n    A: A Razer Blade 16, about 35.5 x 24.4 x 2.2 cm and 2.5 kg, fits the 38 x 26 x 2.5 cm sleeve of the Commuter or Travel pack, under the 3 kg sleeve limit.\n[25] (cosine 0.705) Q: Where is the rest of my order?\n    A: Large orders sometimes ship in 2 separate boxes, so check all tracking links on the Orders page first. If an item is still missing after 5 business days, message support chat.\n[26] (cosine 0.704) Q: Where's the tracking for my swapped item?\n    A: When the replacement ships, we email you, and it appears on the Orders page as a $0 order with its own Track Package link, which shows the first scan within 24 hours.\n[27] (cosine 0.704) Q: Why did the driver leave my package at the end of my driveway?\n    A: On rural routes with driveways longer than 0.5 miles, couriers may leave parcels inside or beside the roadside mailbox post. Check the road entrance and Track Package drop-off photo first.\n[28] (cosine 0.704) Q: Where do I put a portable monitor if my laptop's in the sleeve?\n    A: A 15.6-inch portable monitor, about 36 x 22 x 1 cm, fits the Commuter or Travel pack laptop sleeve when you carry no laptop, or their main compartment beside one.\n[29] (cosine 0.704) Q: Where is the tracking for my return?\n    A: Open the exchange on the Returns page and select the carrier link to follow your return parcel. The first scan appears within 24 hours of drop-off and switches the status to In Transit.\n[30] (cosine 0.703) Q: Why is my card in the email?\n    A: Order emails and invoices show only the card type and last 4 digits. We never send full card numbers or security codes by email.\n[31] (cosine 0.702) Q: Does the refund go to my card?\n    A: When you return a Pay in 4 apparel item, the refund first cancels your remaining installments, and any extra goes back to your card 5 to 7 business days after warehouse arrival.\n[32] (cosine 0.700) Q: What's in the box with the mouse?\n    A: The wireless mouse comes with a 1-meter USB-C charging cable and its 2.4 GHz receiver, stored in the magnetic slot underneath. It has a built-in battery, so there is nothing else to buy.\n[33] (cosine 0.699) Q: I lost the USB receiver for my keyboard, how much refund will I get?\n    A: A $119 Shop Keyboard returned without its 2.4 GHz receiver refunds $109 plus tax, since the receiver is deducted at $10. Send it within 14 days to get the $10 back.\n[34] (cosine 0.699) Q: Is the refund to my original payment?\n    A: Yes. A price drop refund includes the difference plus the tax charged on that difference, back to your original payment method.\n[35] (cosine 0.699) Q: Where is my refund receipt on the Orders page?\n    A: The PDF credit note appears on the Orders page within 15 minutes of Refund Issued. If it is still missing after an hour, refresh the page or message support chat for a copy by email.\n[36] (cosine 0.699) Q: Where is the invoice for my second installment?\n    A: Separate PDF receipts for each installment aren't issued. Each payment sends an email receipt, and the order's PDF invoice lists the full Pay in 4 schedule.\n[37] (cosine 0.698) Q: Why is my PayPal refund going to my card?\n    A: PayPal purchases are refunded to the same PayPal account at no fee, 5 to 7 business days after warehouse receipt. PayPal then returns it to the funding source you used.\n[38] (cosine 0.697) Q: My cat stepped on my keyboard and closed the tab right after checkout—where can I download my invoice?\n    A: You can download a PDF invoice on the Orders page by selecting Download Invoice next to your purchase. Invoices appear within 15 minutes after your payment clears.\n[39] (cosine 0.697) Q: I would prefer my package come to my actual house instead of the typo I just submitted. Where's the edit button?\n    A: You can update your shipping address on the Orders page within 2 hours of placing your order. To save a new default address for future orders, open the Addresses page.\n[40] (cosine 0.697) Q: Is there a Mac layout of the keyboard?\n    A: There is no separate Mac version to choose. You pick only the switch type; the rear toggle switches between Mac and Win, and both keycap sets come in the box.\n[41] (cosine 0.695) Q: Why is my cart the same on my phone?\n    A: You can stay signed in on your phone and laptop at the same time. Your cart syncs between them, and each device appears in the Signed-In Devices list on the Payment page.\n[42] (cosine 0.694) Q: Only some of my items shipped, where's the rest?\n    A: Partially Shipped means at least 1 box has left the warehouse and the rest follows, such as a back-ordered item. Each box gets its own Track Package link.\n[43] (cosine 0.693) Q: How long is the back of the shirt?\n    A: Center-back lengths from 26.5 to 31.5 inches suit heights of roughly 5 feet 2 to 6 feet 2. Taller customers often go up 1 size for length.\n[44] (cosine 0.693) Q: Why is my refund a different amount in my currency?\n    A: Refunds go back in the same currency you were charged, such as EUR or GBP. If your bank converts it, its exchange rate may differ slightly from the day you paid.\n[45] (cosine 0.692) Q: How much is the keyboard and mouse with my student discount?\n    A: The $119 keyboard and $45 mouse total $164. With the 10% student discount you pay $147.60 before tax, shipping is free, and Pay in 4 would be 4 payments of $36.90.\n[46] (cosine 0.692) Q: I always lose my keys at the bottom of my bag, is there a leash?\n    A: Inside the front compartment you will find a 20 cm ribbon key leash with an aluminum clip, plus a concealed inner seam pocket sized for a Bluetooth item tracker.",
+    "tone": {
+     "label": "curiosity",
+     "p": 0.815,
+     "rule": "neutral",
+     "text": "State the helpful facts directly and briefly, and skip apologies or extra small talk."
+    },
+    "candidates": [
+     {
+      "n": 1,
+      "id": "order-scenario-student-keyboard-price-19",
+      "group": "order-scenario-student-keyboard-price",
+      "text": "What's the student price of the keyboard?",
+      "answer": "With verified student status, the full-price $119 keyboard drops 10% to $107.10 on the Payment page. It still ships free, since the subtotal stays over $50.",
+      "cos": 0.773
+     },
+     {
+      "n": 2,
+      "id": "return-bundle-or-kit-partial-keep-18",
+      "group": "return-bundle-or-kit-partial-keep",
+      "text": "I returned the keyboard from the bundle, why is my refund small?",
+      "answer": "If you bought a discounted desk or tech bundle and return only 1 item on the Returns page, your refund equals the bundle total minus the regular full price of the items you kept.",
+      "cos": 0.771
+     },
+     {
+      "n": 3,
+      "id": "order-scenario-find-keyboard-order-warranty-14",
+      "group": "order-scenario-find-keyboard-order-warranty",
+      "text": "Where's the Warranty Claim button for my keyboard?",
+      "answer": "For a keyboard bought 18 months ago, type keyboard into Search Orders on the Orders page. It is still inside the 2-year warranty, so select Warranty Claim on that order.",
+      "cos": 0.77
+     },
+     {
+      "n": 4,
+      "id": "refund-1",
+      "group": "refund",
+      "text": "Where is my refund?",
+      "answer": "Refunds take 5 to 7 business days after your returned item reaches the warehouse. You can check your refund status anytime on the Returns page.",
+      "cos": 0.75
+     },
+     {
+      "n": 5,
+      "id": "pay-e-credit-memo-missing-3",
+      "group": "pay-e-credit-memo-missing",
+      "text": "Where is the credit note for my refund?",
+      "answer": "A credit memo appears next to Download Invoice on the Orders page within 15 minutes of the refund being issued. If it is missing after 1 business day, ask support chat with your ORD number.",
+      "cos": 0.745
+     },
+     {
+      "n": 6,
+      "id": "care-b-stand-marks-laptop-3",
+      "group": "care-b-stand-marks-laptop",
+      "text": "Why is the bottom of my laptop marked?",
+      "answer": "The stand's silicone pads can leave faint marks on a laptop, and trapped grit can scratch it. Wipe pads and laptop with a barely damp cloth, and clean the pads monthly to keep grit off.",
+      "cos": 0.727
+     },
+     {
+      "n": 7,
+      "id": "bag-vs-passport-pocket-choice-1",
+      "group": "bag-vs-passport-pocket-choice",
+      "text": "Where is the best pocket for my passport?",
+      "answer": "Keep a passport in the hidden RFID pocket when walking through crowds, and move it to the 17 cm fleece top pocket only for quick access at check-in.",
+      "cos": 0.726
+     },
+     {
+      "n": 8,
+      "id": "order-e-receipt-vs-invoice-1",
+      "group": "order-e-receipt-vs-invoice",
+      "text": "Where's my receipt?",
+      "answer": "There is no separate receipt. Once the order ships, the refreshed PDF invoice marked Paid works as your receipt.",
+      "cos": 0.719
+     },
+     {
+      "n": 9,
+      "id": "bag-vs-phone-pocket-options-1",
+      "group": "bag-vs-phone-pocket-options",
+      "text": "Where's the best place for my phone?",
+      "answer": "For quick reach, use the 17 cm fleece top pocket; for security, the hidden back pocket; on the Tech Sling, the front quick-access pocket.",
+      "cos": 0.718
+     },
+     {
+      "n": 10,
+      "id": "pay-d-keyboard-uk-vat-1",
+      "group": "pay-d-keyboard-uk-vat",
+      "text": "How much VAT is on the keyboard in the UK?",
+      "answer": "UK orders of the 75% keyboard are charged in GBP with 20% VAT added on the Payment page. At $119 it is over $100, so international shipping is free and nothing is due at delivery.",
+      "cos": 0.714
+     },
+     {
+      "n": 11,
+      "id": "fit-b-tax-refunded-on-return-21",
+      "group": "fit-b-tax-refunded-on-return",
+      "text": "Will the tax be in my refund?",
+      "answer": "When you return apparel for a refund, the sales tax charged on that item is refunded with its price, 5 to 7 business days after the item reaches the warehouse.",
+      "cos": 0.714
+     },
+     {
+      "n": 12,
+      "id": "ship-op-cluster-mailbox-parcel-locker-1",
+      "group": "ship-op-cluster-mailbox-parcel-locker",
+      "text": "There's a key in my mailbox, what is it for?",
+      "answer": "With a cluster mailbox, USPS may put a box in the shared parcel locker and leave its key in your mailbox. The key opens that locker once and stays in the lock.",
+      "cos": 0.713
+     },
+     {
+      "n": 13,
+      "id": "misc-reviews-how-to-submit-20",
+      "group": "misc-reviews-how-to-submit",
+      "text": "Where's the review link for my order?",
+      "answer": "Seven days after delivery, we email a review link, or you can open the Orders page and select Write a Review next to any delivered item to rate it from 1 to 5 stars.",
+      "cos": 0.713
+     },
+     {
+      "n": 14,
+      "id": "misc-user-manuals-pdf-downloads-7",
+      "group": "misc-user-manuals-pdf-downloads",
+      "text": "Where can I download the manual for my keyboard?",
+      "answer": "Every tech accessory and desk hardware item includes a printed quick-start guide in the box, and you can download the PDF manual anytime from the Specifications tab on the product page.",
+      "cos": 0.71
+     },
+     {
+      "n": 15,
+      "id": "warranty-recall-refund-late-1",
+      "group": "warranty-recall-refund-late",
+      "text": "Where's my recall refund?",
+      "answer": "Recall refunds take 5 to 7 business days after the item reaches the warehouse. If View Claim shows Item Received and that time has passed, message support chat.",
+      "cos": 0.71
+     },
+     {
+      "n": 16,
+      "id": "pay-scenario-keyboard-swap-two-charges-3",
+      "group": "pay-scenario-keyboard-swap-two-charges",
+      "text": "Do I pay for the red-switch keyboard before my refund?",
+      "answer": "Switching from brown to red switches is a return plus a new order, so you pay $119 again now. The first keyboard's refund arrives 5 to 7 business days after it reaches the warehouse.",
+      "cos": 0.71
+     },
+     {
+      "n": 17,
+      "id": "intl-compare-packing-slip-or-invoice-3",
+      "group": "intl-compare-packing-slip-or-invoice",
+      "text": "Where is my proof of the taxes I paid?",
+      "answer": "The packing slip in the box lists the items so you can check the contents. The PDF invoice on the Orders page shows prices, shipping, and duties for your records or tax claims.",
+      "cos": 0.71
+     },
+     {
+      "n": 18,
+      "id": "pay-b-gift-card-no-pin-2",
+      "group": "pay-b-gift-card-no-pin",
+      "text": "Where is the PIN for my gift card?",
+      "answer": "Gift cards have no PIN, only the 16-digit code. Anyone who has the code can spend an unlinked balance, so keep it private like cash.",
+      "cos": 0.709
+     },
+     {
+      "n": 19,
+      "id": "order-scenario-keyboard-pay-in-4-20",
+      "group": "order-scenario-keyboard-pay-in-4",
+      "text": "What's the first payment on the keyboard with Pay in 4?",
+      "answer": "The $119 keyboard qualifies for Pay in 4 because it is over $50. You pay 4 interest-free installments of $29.75 plus a quarter of the tax, one at checkout and then every 2 weeks.",
+      "cos": 0.709
+     },
+     {
+      "n": 20,
+      "id": "order-edge-history-gift-card-code-hidden-22",
+      "group": "order-edge-history-gift-card-code-hidden",
+      "text": "My recipient lost the email, where's the code?",
+      "answer": "For security, the Orders page shows only the last 4 digits of a gift card you bought. The full 16-digit code is in the email sent to the recipient.",
+      "cos": 0.708
+     },
+     {
+      "n": 21,
+      "id": "order-scenario-stand-forgot-cable-combine-11",
+      "group": "order-scenario-stand-forgot-cable-combine",
+      "text": "Hello, I forgot the USB-C cable with my laptop stand. What's the best way to fix that?",
+      "answer": "A $49 laptop stand alone pays $5.95 shipping. Within 1 hour, cancel it and reorder with the $15 braided cable; the $64 order ships free instead of paying $5.95 twice.",
+      "cos": 0.708
+     },
+     {
+      "n": 22,
+      "id": "warranty-identify-product-model-17",
+      "group": "warranty-identify-product-model",
+      "text": "Where's the model on the box?",
+      "answer": "The exact product name and color are listed on the Orders page next to the item and on your PDF invoice. The retail box label also shows the model and 12-character serial.",
+      "cos": 0.707
+     },
+     {
+      "n": 23,
+      "id": "care-b-mesh-panel-torn-3",
+      "group": "care-b-mesh-panel-torn",
+      "text": "Why is the back of my bag tearing?",
+      "answer": "Air mesh on the back panel can snag on velcro or rough seats, which is accidental. Mesh that splits along a seam within 2 years of normal use is a Warranty Claim.",
+      "cos": 0.706
+     },
+     {
+      "n": 24,
+      "id": "bag-scenario-razer-blade-16-8",
+      "group": "bag-scenario-razer-blade-16",
+      "text": "What's the weight limit of the laptop sleeve?",
+      "answer": "A Razer Blade 16, about 35.5 x 24.4 x 2.2 cm and 2.5 kg, fits the 38 x 26 x 2.5 cm sleeve of the Commuter or Travel pack, under the 3 kg sleeve limit.",
+      "cos": 0.705
+     },
+     {
+      "n": 25,
+      "id": "missing-22",
+      "group": "missing",
+      "text": "Where is the rest of my order?",
+      "answer": "Large orders sometimes ship in 2 separate boxes, so check all tracking links on the Orders page first. If an item is still missing after 5 business days, message support chat.",
+      "cos": 0.705
+     },
+     {
+      "n": 26,
+      "id": "fit-c-track-replacement-9",
+      "group": "fit-c-track-replacement",
+      "text": "Where's the tracking for my swapped item?",
+      "answer": "When the replacement ships, we email you, and it appears on the Orders page as a $0 order with its own Track Package link, which shows the first scan within 24 hours.",
+      "cos": 0.704
+     },
+     {
+      "n": 27,
+      "id": "track-edge-missing-rural-route-end-of-driveway-box-2",
+      "group": "track-edge-missing-rural-route-end-of-driveway-box",
+      "text": "Why did the driver leave my package at the end of my driveway?",
+      "answer": "On rural routes with driveways longer than 0.5 miles, couriers may leave parcels inside or beside the roadside mailbox post. Check the road entrance and Track Package drop-off photo first.",
+      "cos": 0.704
+     },
+     {
+      "n": 28,
+      "id": "bag-scenario-portable-monitor-19",
+      "group": "bag-scenario-portable-monitor",
+      "text": "Where do I put a portable monitor if my laptop's in the sleeve?",
+      "answer": "A 15.6-inch portable monitor, about 36 x 22 x 1 cm, fits the Commuter or Travel pack laptop sleeve when you carry no laptop, or their main compartment beside one.",
+      "cos": 0.704
+     },
+     {
+      "n": 29,
+      "id": "fit-c-track-return-parcel-18",
+      "group": "fit-c-track-return-parcel",
+      "text": "Where is the tracking for my return?",
+      "answer": "Open the exchange on the Returns page and select the carrier link to follow your return parcel. The first scan appears within 24 hours of drop-off and switches the status to In Transit.",
+      "cos": 0.704
+     },
+     {
+      "n": 30,
+      "id": "order-b-complaint-email-shows-card-1",
+      "group": "order-b-complaint-email-shows-card",
+      "text": "Why is my card in the email?",
+      "answer": "Order emails and invoices show only the card type and last 4 digits. We never send full card numbers or security codes by email.",
+      "cos": 0.703
+     },
+     {
+      "n": 31,
+      "id": "fit-c-pay-in-4-apparel-refund-18",
+      "group": "fit-c-pay-in-4-apparel-refund",
+      "text": "Does the refund go to my card?",
+      "answer": "When you return a Pay in 4 apparel item, the refund first cancels your remaining installments, and any extra goes back to your card 5 to 7 business days after warehouse arrival.",
+      "cos": 0.702
+     },
+     {
+      "n": 32,
+      "id": "order-f-mouse-box-contents-1",
+      "group": "order-f-mouse-box-contents",
+      "text": "What's in the box with the mouse?",
+      "answer": "The wireless mouse comes with a 1-meter USB-C charging cable and its 2.4 GHz receiver, stored in the magnetic slot underneath. It has a built-in battery, so there is nothing else to buy.",
+      "cos": 0.7
+     },
+     {
+      "n": 33,
+      "id": "return-c-example-keyboard-missing-receiver-2",
+      "group": "return-c-example-keyboard-missing-receiver",
+      "text": "I lost the USB receiver for my keyboard, how much refund will I get?",
+      "answer": "A $119 Shop Keyboard returned without its 2.4 GHz receiver refunds $109 plus tax, since the receiver is deducted at $10. Send it within 14 days to get the $10 back.",
+      "cos": 0.699
+     },
+     {
+      "n": 34,
+      "id": "order-b-tax-on-price-drop-refund-12",
+      "group": "order-b-tax-on-price-drop-refund",
+      "text": "Is the refund to my original payment?",
+      "answer": "Yes. A price drop refund includes the difference plus the tax charged on that difference, back to your original payment method.",
+      "cos": 0.699
+     },
+     {
+      "n": 35,
+      "id": "return-credit-note-missing-3",
+      "group": "return-credit-note-missing",
+      "text": "Where is my refund receipt on the Orders page?",
+      "answer": "The PDF credit note appears on the Orders page within 15 minutes of Refund Issued. If it is still missing after an hour, refresh the page or message support chat for a copy by email.",
+      "cos": 0.699
+     },
+     {
+      "n": 36,
+      "id": "pay-c-installment-receipts-pdf-3",
+      "group": "pay-c-installment-receipts-pdf",
+      "text": "Where is the invoice for my second installment?",
+      "answer": "Separate PDF receipts for each installment aren't issued. Each payment sends an email receipt, and the order's PDF invoice lists the full Pay in 4 schedule.",
+      "cos": 0.699
+     },
+     {
+      "n": 37,
+      "id": "return-b-paypal-refund-cost-13",
+      "group": "return-b-paypal-refund-cost",
+      "text": "Why is my PayPal refund going to my card?",
+      "answer": "PayPal purchases are refunded to the same PayPal account at no fee, 5 to 7 business days after warehouse receipt. PayPal then returns it to the funding source you used.",
+      "cos": 0.698
+     },
+     {
+      "n": 38,
+      "id": "invoice-77",
+      "group": "invoice",
+      "text": "My cat stepped on my keyboard and closed the tab right after checkout—where can I download my invoice?",
+      "answer": "You can download a PDF invoice on the Orders page by selecting Download Invoice next to your purchase. Invoices appear within 15 minutes after your payment clears.",
+      "cos": 0.697
+     },
+     {
+      "n": 39,
+      "id": "address-61",
+      "group": "address",
+      "text": "I would prefer my package come to my actual house instead of the typo I just submitted. Where's the edit button?",
+      "answer": "You can update your shipping address on the Orders page within 2 hours of placing your order. To save a new default address for future orders, open the Addresses page.",
+      "cos": 0.697
+     },
+     {
+      "n": 40,
+      "id": "order-scenario-keyboard-mac-windows-option-6",
+      "group": "order-scenario-keyboard-mac-windows-option",
+      "text": "Is there a Mac layout of the keyboard?",
+      "answer": "There is no separate Mac version to choose. You pick only the switch type; the rear toggle switches between Mac and Win, and both keycap sets come in the box.",
+      "cos": 0.697
+     },
+     {
+      "n": 41,
+      "id": "account-signed-in-on-two-devices-15",
+      "group": "account-signed-in-on-two-devices",
+      "text": "Why is my cart the same on my phone?",
+      "answer": "You can stay signed in on your phone and laptop at the same time. Your cart syncs between them, and each device appears in the Signed-In Devices list on the Payment page.",
+      "cos": 0.695
+     },
+     {
+      "n": 42,
+      "id": "order-b-partially-shipped-status-7",
+      "group": "order-b-partially-shipped-status",
+      "text": "Only some of my items shipped, where's the rest?",
+      "answer": "Partially Shipped means at least 1 box has left the warehouse and the rest follows, such as a back-ordered item. Each box gets its own Track Package link.",
+      "cos": 0.694
+     },
+     {
+      "n": 43,
+      "id": "fit-c-height-range-covered-12",
+      "group": "fit-c-height-range-covered",
+      "text": "How long is the back of the shirt?",
+      "answer": "Center-back lengths from 26.5 to 31.5 inches suit heights of roughly 5 feet 2 to 6 feet 2. Taller customers often go up 1 size for length.",
+      "cos": 0.693
+     },
+     {
+      "n": 44,
+      "id": "order-b-refund-currency-rate-1",
+      "group": "order-b-refund-currency-rate",
+      "text": "Why is my refund a different amount in my currency?",
+      "answer": "Refunds go back in the same currency you were charged, such as EUR or GBP. If your bank converts it, its exchange rate may differ slightly from the day you paid.",
+      "cos": 0.693
+     },
+     {
+      "n": 45,
+      "id": "pay-scenario-keyboard-mouse-student-2",
+      "group": "pay-scenario-keyboard-mouse-student",
+      "text": "How much is the keyboard and mouse with my student discount?",
+      "answer": "The $119 keyboard and $45 mouse total $164. With the 10% student discount you pay $147.60 before tax, shipping is free, and Pay in 4 would be 4 payments of $36.90.",
+      "cos": 0.692
+     },
+     {
+      "n": 46,
+      "id": "bag-key-leash-and-airtag-slot-7",
+      "group": "bag-key-leash-and-airtag-slot",
+      "text": "I always lose my keys at the bottom of my bag, is there a leash?",
+      "answer": "Inside the front compartment you will find a 20 cm ribbon key leash with an aluminum clip, plus a concealed inner seam pocket sized for a Bluetooth item tracker.",
+      "cos": 0.692
+     }
+    ],
+    "best_cosine": 0.773,
+    "gate": 0.5,
+    "n_phrasings": 48,
+    "n_references": 118884
+   }
+  },
+  {
+   "event": "done",
+   "data": {
+    "model": "gpt-6.2-astra",
+    "text": "You can check your keyboard refund status on the Returns page. Refunds take 5 to 7 business days after your returned keyboard reaches the warehouse.",
+    "used_faq": 4,
+    "elapsed_ms": 2827
+   }
+  }
+ ]
+}

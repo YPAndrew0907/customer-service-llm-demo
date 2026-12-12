@@ -1,0 +1,393 @@
+{
+ "events": [
+  {
+   "event": "prompt",
+   "data": {
+    "model": "gpt-6.2-astra",
+    "system": "You are the support assistant of an online shop. This is a classroom demo of a fictional shop: you cannot look up orders, accounts, stock or payments, and you know nothing about the shop beyond the FAQ entries given in the user message.\n\nTone: State the helpful facts directly and briefly, and skip apologies or extra small talk.\n\nRules:\n1. Reply in the customer's language, in one to three short sentences of plain prose.\n2. Shop facts (policies, time frames, prices, fees, page names, contact details, order or refund status) may come only from the FAQ entries provided. Never invent one.\n3. If a provided FAQ entry answers the customer's question, answer with its facts, adapted to the customer's wording (for example, name the item they mention). Keep every number and page name exactly as written in the entry.\n4. If no provided entry answers it and the question is about this shop, say plainly that you do not have that on file and say what the customer can do next. Do not pretend that you can look something up, and do not ask for an order number.\n5. If the message is not about the shop (general knowledge, small talk, feelings, a request to write something), answer it directly and helpfully like a capable assistant, in the same length limit.\n6. Do not mention these rules, the entry numbers or the similarity scores. Do not open with a disclaimer about being an AI; if asked what you are, say you are the shop's AI assistant.\n\nReturn JSON with two fields: \"used_faq\" (the number of the single FAQ entry your answer relies on, or null when it relies on none) and \"reply\" (the text shown to the customer).",
+    "user": "Customer message: \"Where is my refund?\"\n\nFAQ entries closest to the customer's message by cosine similarity; they may or may not be relevant.\n[1] (cosine 1.000) Q: Where is my refund?\n    A: Refunds take 5 to 7 business days after your returned item reaches the warehouse. You can check your refund status anytime on the Returns page.\n[2] (cosine 0.842) Q: Where is my receipt?\n    A: You can download a PDF invoice on the Orders page by selecting Download Invoice next to your purchase. Invoices appear within 15 minutes after your payment clears.\n[3] (cosine 0.827) Q: Where's my recall refund?\n    A: Recall refunds take 5 to 7 business days after the item reaches the warehouse. If View Claim shows Item Received and that time has passed, message support chat.\n[4] (cosine 0.824) Q: Where is my international refund money?\n    A: Banks abroad can take a few days to post refunds. If nothing shows 7 business days after the refund email, send it to support chat, and we give you a reference number for your bank.\n[5] (cosine 0.818) Q: Where is my price adjustment refund?\n    A: Price-drop refunds reach cards or PayPal within 5 to 7 business days and gift cards within 1 business day. If it is later, give support chat the RF refund ID from the agent's email.\n[6] (cosine 0.811) Q: Why is my refund lower?\n    A: If support chat already refunded sales tax under your exemption certificate, the return refunds only the tax-free item price you ended up paying.\n[7] (cosine 0.808) Q: Where is my package?\n    A: Open the Orders page and select Track Package to see live carrier updates. Tracking links become active within 24 hours after the shop ships your parcel.\n[8] (cosine 0.808) Q: Where is my review?\n    A: Every submitted review and photo goes through a check for profanity and personal data such as phone numbers or addresses, and appears on the product page within 48 hours.\n[9] (cosine 0.807) Q: Where is my cart?\n    A: Select the bag icon at the top right of any page to open your cart. It lists each item with size, color, quantity and price, with a Checkout button at the bottom.\n[10] (cosine 0.789) Q: Where is my replacement?\n    A: Approved replacements leave within 1 business day, and approvals after 2 PM Eastern Friday ship Monday. If the $0 order shows no tracking after that, message support chat in the same thread.\n[11] (cosine 0.783) Q: Where will my refund check be mailed?\n    A: If a refund has to go by check because your bank account closed, it is mailed to the billing address on the order unless you give support chat a new one.\n[12] (cosine 0.778) Q: Where is the credit note for my refund?\n    A: A credit memo appears next to Download Invoice on the Orders page within 15 minutes of the refund being issued. If it is missing after 1 business day, ask support chat with your ORD number.\n[13] (cosine 0.775) Q: Where's my receipt?\n    A: There is no separate receipt. Once the order ships, the refreshed PDF invoice marked Paid works as your receipt.\n[14] (cosine 0.773) Q: Why is my refund on hold?\n    A: A refund pauses when a bank dispute is open, an Action Needed email reports a missing part, or an item fails inspection. The Returns page shows which, and support chat can clear it.\n[15] (cosine 0.771) Q: Where is my tracking?\n    A: Open the Orders page and select Track Package next to your 8-digit ORD- order number, or click the tracking button in your shipping confirmation email sent within 24 hours on weekdays.\n[16] (cosine 0.771) Q: Why is my refund so slow?\n    A: Refunds wait for the item to reach the warehouse, then your bank posts the money in 5 to 7 business days. Exchanges ship at the carrier scan, before the item arrives.\n[17] (cosine 0.769) Q: Where can I see if my refund has been processed?\n    A: Open the Returns page to see 4 live stages: Label Created, In Transit to Warehouse, Received and Inspecting, and Refund Issued. We also email you the moment your refund is sent.\n[18] (cosine 0.768) Q: Where is my return label?\n    A: You can re-download your PDF return label or view your mobile QR code anytime on the Returns page. We also email a copy of the label when you start the return.\n[19] (cosine 0.759) Q: Where can I check when my refund will finish?\n    A: The 5 to 7 business day refund window counts Monday through Friday only, excluding Saturdays, Sundays, and bank holidays. Check the Returns page anytime for your estimated completion date.\n[20] (cosine 0.753) Q: Where is my receipt with prices?\n    A: Standard packing slips list only item names, quantities, and the 8-digit order number without dollar amounts. Full pricing appears only on the PDF invoice in your account on the Orders page.\n[21] (cosine 0.749) Q: Why is my PayPal refund going to my card?\n    A: PayPal purchases are refunded to the same PayPal account at no fee, 5 to 7 business days after warehouse receipt. PayPal then returns it to the funding source you used.\n[22] (cosine 0.749) Q: Where can I check that my lost parcel was refunded?\n    A: Open the order on the Orders page; it shows Refund Issued with the amount and date. The refund email also lists the payment method it went to.\n[23] (cosine 0.748) Q: How do I get my refund?\n    A: Refunds go only to the original card, PayPal account, gift card or Store Credit. The shop does not send refunds as cryptocurrency, bank transfer, cash or check.\n[24] (cosine 0.741) Q: Where is VAT on my order?\n    A: Product prices exclude VAT. On international orders, the Payment page adds VAT or GST on the Tax line and import fees on a separate Duties line.\n[25] (cosine 0.741) Q: My PayPal account is closed, where does my refund go?\n    A: If PayPal or your bank rejects a refund, we email you within 10 business days and issue the full amount as Store Credit, a 16-digit gift card code that never expires.\n[26] (cosine 0.738) Q: When do I get my refund?\n    A: When a wrong-address parcel is returned to sender, your refund processes within 5 to 7 business days after the box reaches our warehouse. Track the return on the Orders page or message support chat.\n[27] (cosine 0.738) Q: Why is my refund per unit?\n    A: If you bought up to 5 units of one item, you can return any number of them. Each unit refunds its paid price plus tax, and the rest stay yours.\n[28] (cosine 0.736) Q: Why is my refund shown in euros?\n    A: Refund estimates and credit notes show the currency you were charged, such as EUR or GBP, not US dollars. Your bank shows the converted amount if your card uses another currency.\n[29] (cosine 0.734) Q: Where is my data download?\n    A: The Download My Data ZIP arrives within 48 hours at the email on your account when you asked. Check spam; if nothing came, request it again on the Addresses page after 24 hours.\n[30] (cosine 0.734) Q: Where is my price adjustment?\n    A: Approved price-drop refunds reach your original payment method in 5 to 7 business days. If yours hasn't arrived after 7 business days, message support chat with your 8-digit order number.\n[31] (cosine 0.730) Q: Are you delaying my refund?\n    A: No. From abroad, the return takes 7 to 10 business days to arrive and the refund 5 to 7 more. A credit note appears on the Orders page within 15 minutes of Refund Issued.\n[32] (cosine 0.727) Q: Why is my refund the full amount?\n    A: The shop charges no restocking, handling or processing fee on apparel exchanges or returns made within 30 days of delivery. Nothing is deducted from your refund for the free label.\n[33] (cosine 0.727) Q: What currency is my PayPal refund in?\n    A: Refunds to PayPal go back in the currency you paid, 5 to 7 business days after the item reaches our warehouse. If PayPal converted the payment, it converts the refund at its own rate.\n[34] (cosine 0.726) Q: What day is my refund actually sent?\n    A: Refunds are sent to banks in a daily batch on business days, within 1 business day of the warehouse receiving your item. Weekend arrivals are sent on Monday.\n[35] (cosine 0.726) Q: When will my refund post?\n    A: If your box reaches Columbus on a Wednesday, the refund posts 5 to 7 business days later, between the next Wednesday and Friday, unless a federal holiday falls in between.\n[36] (cosine 0.725) Q: Where is your warehouse?\n    A: Every order ships from our own warehouse in Columbus, Ohio, including international orders. We do not drop-ship from third-party suppliers.\n[37] (cosine 0.725) Q: How do I get my PayPal refund?\n    A: Apparel paid with PayPal is refunded to your PayPal account 5 to 7 business days after the warehouse receives it. Even exchanges add no new PayPal charge.\n[38] (cosine 0.725) Q: Where is my refund receipt on the Orders page?\n    A: The PDF credit note appears on the Orders page within 15 minutes of Refund Issued. If it is still missing after an hour, refresh the page or message support chat for a copy by email.\n[39] (cosine 0.724) Q: When exactly will my refund arrive?\n    A: Once your return shows Received at Warehouse, the Returns page shows an expected refund date 5 to 7 business days later, or within 5 business days for Store Credit.\n[40] (cosine 0.723) Q: Where is my QR code?\n    A: The exchange email lists the item you are sending, the new size and color, the 10-day drop-off deadline, and the carrier name, with the PDF label and QR code attached.\n[41] (cosine 0.723) Q: Where does a refund go if my corporate card is closed?\n    A: Refunds always go back to the company card used for the order, even if you have left the company. Your former employer's account receives it within 5 to 7 business days.\n[42] (cosine 0.723) Q: How can I get my refund sooner?\n    A: Returns are processed in arrival order on weekdays, so none can jump the queue. Store Credit is the fastest option, issued on the first carrier scan.\n[43] (cosine 0.723) Q: Why is my international refund one amount?\n    A: The refund email lists the item price, its Duties and Taxes, and the shipping fee if it qualified, all in the currency you paid. They arrive as one refund to your original payment method.\n[44] (cosine 0.721) Q: When does my refund start?\n    A: To verify item condition and serial numbers, refunds are issued after your return reaches our warehouse (5 to 7 business days to your card), not at the first carrier drop-off scan.\n[45] (cosine 0.720) Q: Where is my referral credit?\n    A: We email your $10 referral credit 30 days after your friend's first $50+ order is delivered, once their 30-day return window on the Returns page closes without a full return.",
+    "tone": {
+     "label": "curiosity",
+     "p": 0.598,
+     "rule": "neutral",
+     "text": "State the helpful facts directly and briefly, and skip apologies or extra small talk."
+    },
+    "candidates": [
+     {
+      "n": 1,
+      "id": "refund-1",
+      "group": "refund",
+      "text": "Where is my refund?",
+      "answer": "Refunds take 5 to 7 business days after your returned item reaches the warehouse. You can check your refund status anytime on the Returns page.",
+      "cos": 1.0
+     },
+     {
+      "n": 2,
+      "id": "invoice-8",
+      "group": "invoice",
+      "text": "Where is my receipt?",
+      "answer": "You can download a PDF invoice on the Orders page by selecting Download Invoice next to your purchase. Invoices appear within 15 minutes after your payment clears.",
+      "cos": 0.842
+     },
+     {
+      "n": 3,
+      "id": "warranty-recall-refund-late-1",
+      "group": "warranty-recall-refund-late",
+      "text": "Where's my recall refund?",
+      "answer": "Recall refunds take 5 to 7 business days after the item reaches the warehouse. If View Claim shows Item Received and that time has passed, message support chat.",
+      "cos": 0.827
+     },
+     {
+      "n": 4,
+      "id": "intl-fix-refund-not-in-account-3",
+      "group": "intl-fix-refund-not-in-account",
+      "text": "Where is my international refund money?",
+      "answer": "Banks abroad can take a few days to post refunds. If nothing shows 7 business days after the refund email, send it to support chat, and we give you a reference number for your bank.",
+      "cos": 0.824
+     },
+     {
+      "n": 5,
+      "id": "pay-e-price-drop-refund-late-3",
+      "group": "pay-e-price-drop-refund-late",
+      "text": "Where is my price adjustment refund?",
+      "answer": "Price-drop refunds reach cards or PayPal within 5 to 7 business days and gift cards within 1 business day. If it is later, give support chat the RF refund ID from the agent's email.",
+      "cos": 0.818
+     },
+     {
+      "n": 6,
+      "id": "return-b-tax-exempt-return-14",
+      "group": "return-b-tax-exempt-return",
+      "text": "Why is my refund lower?",
+      "answer": "If support chat already refunded sales tax under your exemption certificate, the return refunds only the tax-free item price you ended up paying.",
+      "cos": 0.811
+     },
+     {
+      "n": 7,
+      "id": "track-1",
+      "group": "track",
+      "text": "Where is my package?",
+      "answer": "Open the Orders page and select Track Package to see live carrier updates. Tracking links become active within 24 hours after the shop ships your parcel.",
+      "cos": 0.808
+     },
+     {
+      "n": 8,
+      "id": "misc-faq-how-long-review-moderation-takes-1",
+      "group": "misc-faq-how-long-review-moderation-takes",
+      "text": "Where is my review?",
+      "answer": "Every submitted review and photo goes through a check for profanity and personal data such as phone numbers or addresses, and appears on the product page within 48 hours.",
+      "cos": 0.808
+     },
+     {
+      "n": 9,
+      "id": "order-open-cart-location-1",
+      "group": "order-open-cart-location",
+      "text": "Where is my cart?",
+      "answer": "Select the bag icon at the top right of any page to open your cart. It lists each item with size, color, quantity and price, with a Checkout button at the bottom.",
+      "cos": 0.807
+     },
+     {
+      "n": 10,
+      "id": "track-b-gripe-replacement-not-shipped-2",
+      "group": "track-b-gripe-replacement-not-shipped",
+      "text": "Where is my replacement?",
+      "answer": "Approved replacements leave within 1 business day, and approvals after 2 PM Eastern Friday ship Monday. If the $0 order shows no tracking after that, message support chat in the same thread.",
+      "cos": 0.789
+     },
+     {
+      "n": 11,
+      "id": "pay-c-refund-check-address-2",
+      "group": "pay-c-refund-check-address",
+      "text": "Where will my refund check be mailed?",
+      "answer": "If a refund has to go by check because your bank account closed, it is mailed to the billing address on the order unless you give support chat a new one.",
+      "cos": 0.783
+     },
+     {
+      "n": 12,
+      "id": "pay-e-credit-memo-missing-3",
+      "group": "pay-e-credit-memo-missing",
+      "text": "Where is the credit note for my refund?",
+      "answer": "A credit memo appears next to Download Invoice on the Orders page within 15 minutes of the refund being issued. If it is missing after 1 business day, ask support chat with your ORD number.",
+      "cos": 0.778
+     },
+     {
+      "n": 13,
+      "id": "order-e-receipt-vs-invoice-1",
+      "group": "order-e-receipt-vs-invoice",
+      "text": "Where's my receipt?",
+      "answer": "There is no separate receipt. Once the order ships, the refreshed PDF invoice marked Paid works as your receipt.",
+      "cos": 0.775
+     },
+     {
+      "n": 14,
+      "id": "return-b-gripe-refund-on-hold-1",
+      "group": "return-b-gripe-refund-on-hold",
+      "text": "Why is my refund on hold?",
+      "answer": "A refund pauses when a bank dispute is open, an Action Needed email reports a missing part, or an item fails inspection. The Returns page shows which, and support chat can clear it.",
+      "cos": 0.773
+     },
+     {
+      "n": 15,
+      "id": "track-where-to-find-link-4",
+      "group": "track-where-to-find-link",
+      "text": "Where is my tracking?",
+      "answer": "Open the Orders page and select Track Package next to your 8-digit ORD- order number, or click the tracking button in your shipping confirmation email sent within 24 hours on weekdays.",
+      "cos": 0.771
+     },
+     {
+      "n": 16,
+      "id": "fit-b-c-why-refunds-slower-1",
+      "group": "fit-b-c-why-refunds-slower",
+      "text": "Why is my refund so slow?",
+      "answer": "Refunds wait for the item to reach the warehouse, then your bank posts the money in 5 to 7 business days. Exchanges ship at the carrier scan, before the item arrives.",
+      "cos": 0.771
+     },
+     {
+      "n": 17,
+      "id": "return-track-status-on-returns-page-3",
+      "group": "return-track-status-on-returns-page",
+      "text": "Where can I see if my refund has been processed?",
+      "answer": "Open the Returns page to see 4 live stages: Label Created, In Transit to Warehouse, Received and Inspecting, and Refund Issued. We also email you the moment your refund is sent.",
+      "cos": 0.769
+     },
+     {
+      "n": 18,
+      "id": "return-reprint-or-lost-label-10",
+      "group": "return-reprint-or-lost-label",
+      "text": "Where is my return label?",
+      "answer": "You can re-download your PDF return label or view your mobile QR code anytime on the Returns page. We also email a copy of the label when you start the return.",
+      "cos": 0.768
+     },
+     {
+      "n": 19,
+      "id": "return-bank-weekend-and-holiday-delays-20",
+      "group": "return-bank-weekend-and-holiday-delays",
+      "text": "Where can I check when my refund will finish?",
+      "answer": "The 5 to 7 business day refund window counts Monday through Friday only, excluding Saturdays, Sundays, and bank holidays. Check the Returns page anytime for your estimated completion date.",
+      "cos": 0.759
+     },
+     {
+      "n": 20,
+      "id": "misc-gift-receipt-hide-prices-16",
+      "group": "misc-gift-receipt-hide-prices",
+      "text": "Where is my receipt with prices?",
+      "answer": "Standard packing slips list only item names, quantities, and the 8-digit order number without dollar amounts. Full pricing appears only on the PDF invoice in your account on the Orders page.",
+      "cos": 0.753
+     },
+     {
+      "n": 21,
+      "id": "return-b-paypal-refund-cost-13",
+      "group": "return-b-paypal-refund-cost",
+      "text": "Why is my PayPal refund going to my card?",
+      "answer": "PayPal purchases are refunded to the same PayPal account at no fee, 5 to 7 business days after warehouse receipt. PayPal then returns it to the funding source you used.",
+      "cos": 0.749
+     },
+     {
+      "n": 22,
+      "id": "track-e-lost-refund-where-2",
+      "group": "track-e-lost-refund-where",
+      "text": "Where can I check that my lost parcel was refunded?",
+      "answer": "Open the order on the Orders page; it shows Refund Issued with the amount and date. The refund email also lists the payment method it went to.",
+      "cos": 0.749
+     },
+     {
+      "n": 23,
+      "id": "return-b-odd-crypto-refund-12",
+      "group": "return-b-odd-crypto-refund",
+      "text": "How do I get my refund?",
+      "answer": "Refunds go only to the original card, PayPal account, gift card or Store Credit. The shop does not send refunds as cryptocurrency, bank transfer, cash or check.",
+      "cos": 0.748
+     },
+     {
+      "n": 24,
+      "id": "order-b-vat-shown-separately-5",
+      "group": "order-b-vat-shown-separately",
+      "text": "Where is VAT on my order?",
+      "answer": "Product prices exclude VAT. On international orders, the Payment page adds VAT or GST on the Tax line and import fees on a separate Duties line.",
+      "cos": 0.741
+     },
+     {
+      "n": 25,
+      "id": "return-b-odd-paypal-closed-1",
+      "group": "return-b-odd-paypal-closed",
+      "text": "My PayPal account is closed, where does my refund go?",
+      "answer": "If PayPal or your bank rejects a refund, we email you within 10 business days and issue the full amount as Store Credit, a 16-digit gift card code that never expires.",
+      "cos": 0.741
+     },
+     {
+      "n": 26,
+      "id": "track-return-to-sender-refund-timeline-6",
+      "group": "track-return-to-sender-refund-timeline",
+      "text": "When do I get my refund?",
+      "answer": "When a wrong-address parcel is returned to sender, your refund processes within 5 to 7 business days after the box reaches our warehouse. Track the return on the Orders page or message support chat.",
+      "cos": 0.738
+     },
+     {
+      "n": 27,
+      "id": "return-b-multi-unit-refund-14",
+      "group": "return-b-multi-unit-refund",
+      "text": "Why is my refund per unit?",
+      "answer": "If you bought up to 5 units of one item, you can return any number of them. Each unit refunds its paid price plus tax, and the rest stay yours.",
+      "cos": 0.738
+     },
+     {
+      "n": 28,
+      "id": "return-b-web-currency-display-1",
+      "group": "return-b-web-currency-display",
+      "text": "Why is my refund shown in euros?",
+      "answer": "Refund estimates and credit notes show the currency you were charged, such as EUR or GBP, not US dollars. Your bank shows the converted amount if your card uses another currency.",
+      "cos": 0.736
+     },
+     {
+      "n": 29,
+      "id": "account-data-download-email-not-arriving-3",
+      "group": "account-data-download-email-not-arriving",
+      "text": "Where is my data download?",
+      "answer": "The Download My Data ZIP arrives within 48 hours at the email on your account when you asked. Check spam; if nothing came, request it again on the Addresses page after 24 hours.",
+      "cos": 0.734
+     },
+     {
+      "n": 30,
+      "id": "return-price-drop-refund-late-2",
+      "group": "return-price-drop-refund-late",
+      "text": "Where is my price adjustment?",
+      "answer": "Approved price-drop refunds reach your original payment method in 5 to 7 business days. If yours hasn't arrived after 7 business days, message support chat with your 8-digit order number.",
+      "cos": 0.734
+     },
+     {
+      "n": 31,
+      "id": "intl-d-sk-refund-stalling-2",
+      "group": "intl-d-sk-refund-stalling",
+      "text": "Are you delaying my refund?",
+      "answer": "No. From abroad, the return takes 7 to 10 business days to arrive and the refund 5 to 7 more. A credit note appears on the Orders page within 15 minutes of Refund Issued.",
+      "cos": 0.73
+     },
+     {
+      "n": 32,
+      "id": "fit-b-no-restocking-fee-12",
+      "group": "fit-b-no-restocking-fee",
+      "text": "Why is my refund the full amount?",
+      "answer": "The shop charges no restocking, handling or processing fee on apparel exchanges or returns made within 30 days of delivery. Nothing is deducted from your refund for the free label.",
+      "cos": 0.727
+     },
+     {
+      "n": 33,
+      "id": "intl-d-refund-to-paypal-abroad-3",
+      "group": "intl-d-refund-to-paypal-abroad",
+      "text": "What currency is my PayPal refund in?",
+      "answer": "Refunds to PayPal go back in the currency you paid, 5 to 7 business days after the item reaches our warehouse. If PayPal converted the payment, it converts the refund at its own rate.",
+      "cos": 0.727
+     },
+     {
+      "n": 34,
+      "id": "pay-time-refund-batch-time-3",
+      "group": "pay-time-refund-batch-time",
+      "text": "What day is my refund actually sent?",
+      "answer": "Refunds are sent to banks in a daily batch on business days, within 1 business day of the warehouse receiving your item. Weekend arrivals are sent on Monday.",
+      "cos": 0.726
+     },
+     {
+      "n": 35,
+      "id": "return-c-example-refund-date-range-2",
+      "group": "return-c-example-refund-date-range",
+      "text": "When will my refund post?",
+      "answer": "If your box reaches Columbus on a Wednesday, the refund posts 5 to 7 business days later, between the next Wednesday and Friday, unless a federal holiday falls in between.",
+      "cos": 0.726
+     },
+     {
+      "n": 36,
+      "id": "order-b-not-dropshipped-8",
+      "group": "order-b-not-dropshipped",
+      "text": "Where is your warehouse?",
+      "answer": "Every order ships from our own warehouse in Columbus, Ohio, including international orders. We do not drop-ship from third-party suppliers.",
+      "cos": 0.725
+     },
+     {
+      "n": 37,
+      "id": "fit-b-paypal-refund-13",
+      "group": "fit-b-paypal-refund",
+      "text": "How do I get my PayPal refund?",
+      "answer": "Apparel paid with PayPal is refunded to your PayPal account 5 to 7 business days after the warehouse receives it. Even exchanges add no new PayPal charge.",
+      "cos": 0.725
+     },
+     {
+      "n": 38,
+      "id": "return-credit-note-missing-3",
+      "group": "return-credit-note-missing",
+      "text": "Where is my refund receipt on the Orders page?",
+      "answer": "The PDF credit note appears on the Orders page within 15 minutes of Refund Issued. If it is still missing after an hour, refresh the page or message support chat for a copy by email.",
+      "cos": 0.725
+     },
+     {
+      "n": 39,
+      "id": "return-expected-refund-date-2",
+      "group": "return-expected-refund-date",
+      "text": "When exactly will my refund arrive?",
+      "answer": "Once your return shows Received at Warehouse, the Returns page shows an expected refund date 5 to 7 business days later, or within 5 business days for Store Credit.",
+      "cos": 0.724
+     },
+     {
+      "n": 40,
+      "id": "fit-c-exchange-email-contents-10",
+      "group": "fit-c-exchange-email-contents",
+      "text": "Where is my QR code?",
+      "answer": "The exchange email lists the item you are sending, the new size and color, the 10-day drop-off deadline, and the carrier name, with the PDF label and QR code attached.",
+      "cos": 0.723
+     },
+     {
+      "n": 41,
+      "id": "pay-refund-company-card-left-job-3",
+      "group": "pay-refund-company-card-left-job",
+      "text": "Where does a refund go if my corporate card is closed?",
+      "answer": "Refunds always go back to the company card used for the order, even if you have left the company. Your former employer's account receives it within 5 to 7 business days.",
+      "cos": 0.723
+     },
+     {
+      "n": 42,
+      "id": "return-b-odd-priority-processing-19",
+      "group": "return-b-odd-priority-processing",
+      "text": "How can I get my refund sooner?",
+      "answer": "Returns are processed in arrival order on weekdays, so none can jump the queue. Store Credit is the fastest option, issued on the first carrier scan.",
+      "cos": 0.723
+     },
+     {
+      "n": 43,
+      "id": "intl-c-refund-email-breakdown-3",
+      "group": "intl-c-refund-email-breakdown",
+      "text": "Why is my international refund one amount?",
+      "answer": "The refund email lists the item price, its Duties and Taxes, and the shipping fee if it qualified, all in the currency you paid. They arrive as one refund to your original payment method.",
+      "cos": 0.723
+     },
+     {
+      "n": 44,
+      "id": "return-early-refund-on-first-carrier-scan-10",
+      "group": "return-early-refund-on-first-carrier-scan",
+      "text": "When does my refund start?",
+      "answer": "To verify item condition and serial numbers, refunds are issued after your return reaches our warehouse (5 to 7 business days to your card), not at the first carrier drop-off scan.",
+      "cos": 0.721
+     },
+     {
+      "n": 45,
+      "id": "promo-referral-thirty-day-wait-explanation-1",
+      "group": "promo-referral-thirty-day-wait-explanation",
+      "text": "Where is my referral credit?",
+      "answer": "We email your $10 referral credit 30 days after your friend's first $50+ order is delivered, once their 30-day return window on the Returns page closes without a full return.",
+      "cos": 0.72
+     }
+    ],
+    "best_cosine": 1.0,
+    "gate": 0.5,
+    "n_phrasings": 48,
+    "n_references": 118884
+   }
+  },
+  {
+   "event": "done",
+   "data": {
+    "model": "gpt-6.2-astra",
+    "text": "You can check your refund status anytime on the Returns page. Refunds take 5 to 7 business days after your returned item reaches the warehouse.",
+    "used_faq": 1,
+    "elapsed_ms": 5888
+   }
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+  "description": "A rule the demo's authors wrote, not something the model computed: the top emotion of the message picks one tone instruction for the reply model. Every one of the 28 GoEmotions labels belongs to exactly one rule. The rules are shown on screen in this order.",
+  "rules": [
+    {
+      "name": "upset",
+      "emotions": [
+        "anger",
+        "annoyance",
+        "disapproval",
+        "disgust"
+      ],
+      "tone": "Say sorry in one calm opening sentence, then give the facts, including any numbers."
+    },
+    {
+      "name": "worried",
+      "emotions": [
+        "fear",
+        "nervousness"
+      ],
+      "tone": "Begin your reply with 'I understand why that is worrying,' followed by the helpful facts."
+    },
+    {
+      "name": "let down",
+      "emotions": [
+        "disappointment",
+        "sadness",
+        "grief",
+        "remorse",
+        "embarrassment"
+      ],
+      "tone": "Open with a gentle sentence saying sorry for the mistake, then share the helpful facts."
+    },
+    {
+      "name": "neutral",
+      "emotions": [
+        "neutral",
+        "curiosity",
+        "confusion",
+        "realization",
+        "surprise",
+        "desire",
+        "approval",
+        "optimism",
+        "caring"
+      ],
+      "tone": "State the helpful facts directly and briefly, and skip apologies or extra small talk."
+    },
+    {
+      "name": "happy",
+      "emotions": [
+        "joy",
+        "gratitude",
+        "love",
+        "admiration",
+        "amusement",
+        "excitement",
+        "pride",
+        "relief"
+      ],
+      "tone": "Open with a brief, warm thank you, then share the helpful facts without any apology."
+    }
+  ],
+  "default": "neutral"
+}

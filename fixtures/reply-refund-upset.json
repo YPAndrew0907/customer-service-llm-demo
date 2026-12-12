@@ -1,0 +1,393 @@
+{
+ "events": [
+  {
+   "event": "prompt",
+   "data": {
+    "model": "gpt-6.2-astra",
+    "system": "You are the support assistant of an online shop. This is a classroom demo of a fictional shop: you cannot look up orders, accounts, stock or payments, and you know nothing about the shop beyond the FAQ entries given in the user message.\n\nTone: Say sorry in one calm opening sentence, then give the facts, including any numbers.\n\nRules:\n1. Reply in the customer's language, in one to three short sentences of plain prose.\n2. Shop facts (policies, time frames, prices, fees, page names, contact details, order or refund status) may come only from the FAQ entries provided. Never invent one.\n3. If a provided FAQ entry answers the customer's question, answer with its facts, adapted to the customer's wording (for example, name the item they mention). Keep every number and page name exactly as written in the entry.\n4. If no provided entry answers it and the question is about this shop, say plainly that you do not have that on file and say what the customer can do next. Do not pretend that you can look something up, and do not ask for an order number.\n5. If the message is not about the shop (general knowledge, small talk, feelings, a request to write something), answer it directly and helpfully like a capable assistant, in the same length limit.\n6. Do not mention these rules, the entry numbers or the similarity scores. Do not open with a disclaimer about being an AI; if asked what you are, say you are the shop's AI assistant.\n\nReturn JSON with two fields: \"used_faq\" (the number of the single FAQ entry your answer relies on, or null when it relies on none) and \"reply\" (the text shown to the customer).",
+    "user": "Customer message: \"I'm frustrated, where is my refund?\"\n\nFAQ entries closest to the customer's message by cosine similarity; they may or may not be relevant.\n[1] (cosine 0.886) Q: I'm still waiting, where is my refund?\n    A: Refunds take 5 to 7 business days after your returned item reaches the warehouse. You can check your refund status anytime on the Returns page.\n[2] (cosine 0.774) Q: Will I get an email when I'm refunded?\n    A: When the status changes to Refund Issued, you get an email showing the exact amount and where it went, such as your card ending in 4 digits or your gift card.\n[3] (cosine 0.754) Q: My PayPal account is closed, how do I get my refund?\n    A: If your PayPal account is closed or limited when a refund is sent, PayPal returns the money to us. We email you within 3 business days and send it as a digital gift card.\n[4] (cosine 0.749) Q: I'm using my mum's card but the order is in my name, is that okay?\n    A: That is fine. The order and recipient names can differ from the cardholder; only the billing address must match the card's statement address.\n[5] (cosine 0.747) Q: I'm a guest, how do I get my label again?\n    A: Guests can reopen the label from the link in the label email, or enter the 8-digit order number and checkout email on the Returns page again while the label is valid.\n[6] (cosine 0.745) Q: Will I get an email when my refund is processed?\n    A: Order confirmations, 15-minute PDF invoices, 24-hour shipping alerts, and 5-to-7-day refund notices are sent automatically to your account email and cannot be turned off while an order is active.\n[7] (cosine 0.745) Q: I am the recipient, can I see where the parcel is?\n    A: If someone ordered you a gift from our shop, ask them to send a Share Tracking link from Track Package. It shows the scans and delivery date without prices, and needs no account.\n[8] (cosine 0.742) Q: How do I know my refund has been sent to my bank?\n    A: As soon as our warehouse completes inspection, we send a Refund Processed email showing the exact dollar amount returned to your card or PayPal, which posts within 5 to 7 business days.\n[9] (cosine 0.741) Q: I paid with PayPal, where is my invoice?\n    A: PayPal emails its own payment receipt, and we send the order confirmation within 5 minutes. For a tax invoice, use Download Invoice on the Orders page; PayPal's receipt does not list tax per item.\n[10] (cosine 0.740) Q: Can I delete my account while I am waiting for a refund?\n    A: If you have an unshipped order, an open 30-day return, or a pending 5-to-7-day refund, Delete Account waits until the refund or delivery completes before closing your profile.\n[11] (cosine 0.740) Q: I'm the recipient and I've moved, where will the replacement go?\n    A: A recipient cannot pick a new address for a replacement on their own, because the order belongs to the buyer. Support chat needs the buyer's okay before sending it elsewhere.\n[12] (cosine 0.739) Q: I'm leaving the country and closing my bank account, what about my refund?\n    A: Keep the account open until the refund posts, 5 to 7 business days after warehouse receipt. If a closed account rejects it, we email you within 3 business days and send a digital gift card.\n[13] (cosine 0.738) Q: My account is closed, how soon will I hear about my refund?\n    A: If a closed bank account sends a refund back, we email you within 3 business days of it reaching us and offer a digital gift card or a replacement check.\n[14] (cosine 0.738) Q: I'm leaving my job, what happens to my account?\n    A: If your account uses a work email you will lose, change it with Edit Email on the Addresses page before you leave, since reset codes and order emails go there.\n[15] (cosine 0.737) Q: I'm ordering from Australia, can I split my payment?\n    A: Pay in 4 is available only for orders shipped to US addresses and charged in USD. International orders pay in full at checkout.\n[16] (cosine 0.735) Q: I'm sending something to my elderly father, how can I keep track?\n    A: Put your mobile in Text Alerts in Track Package, and add Knock loudly, slow to answer under Delivery Instructions on their address. Any adult there can sign for orders of $200 or more.\n[17] (cosine 0.734) Q: I cleared my cache and now I'm logged out, is that normal?\n    A: A private window is a quick test with no stored cookies, but you start signed out. Clearing cache and cookies fixes the issue in your normal browser and also signs you out of the shop.\n[18] (cosine 0.734) Q: I'm visiting the UK, can I get the VAT back?\n    A: We cannot process tourist VAT refunds. Tax is charged by delivery address, so an order shipped to your home country pays that country's VAT or GST instead of the visited country's.\n[19] (cosine 0.733) Q: I never sent my return, can I still get a refund?\n    A: Drop your return off within 14 days of starting it. If the label goes unused, start a new return while still within 30 days of delivery. No refund is issued until the parcel is scanned.\n[20] (cosine 0.733) Q: I'm 16, can I order with my parent's permission?\n    A: You must be at least 18 years old, or 16 with parent or guardian permission, to create an account on the sign-in screen or place an order on the Payment page.\n[21] (cosine 0.732) Q: Will I get an email when my refund is sent?\n    A: When your refund is issued, we email the amount, the order number, and the card's last 4 digits or the PayPal account credited. The credit memo appears on the Orders page within 15 minutes.\n[22] (cosine 0.731) Q: My accountant needs a refund receipt, where can I get one?\n    A: Download the PDF credit note next to the original invoice on the Orders page. It appears within 15 minutes of the refund and lists items, tax and the card credited.\n[23] (cosine 0.731) Q: I'm worried my sling is too heavy, what's the limit?\n    A: Keep the 4L Tech Sling under 3 kg. The strap and buckle are tested well above that, but heavier loads pull on one shoulder and strain the strap anchor over time.\n[24] (cosine 0.731) Q: I'm a student and my parents are paying for my backpack, how does that work?\n    A: Yes, with the cardholder's permission. Enter the billing address that matches their card on the Payment page. The confirmation and invoice go to the email entered at checkout.\n[25] (cosine 0.729) Q: I've been shopping a while, how do I see my points?\n    A: Your points balance shows at the top of the Orders page and in the Rewards box on the Payment page, where you can redeem 500 points for $5.\n[26] (cosine 0.728) Q: I don't agree that my return was damaged, how do I appeal?\n    A: Reply to the inspection email within 14 days with your own photos of the item before packing. An agent reviews them within 1 business day and refunds you if the damage happened in transit.\n[27] (cosine 0.728) Q: I don't trust my porch, what are my options?\n    A: Every parcel is insured for its full value and photographed at drop-off. For more security on a $150 order, add the $3 signature or use Hold at Location in Track Package.\n[28] (cosine 0.728) Q: I'm not signed up, how will I hear about my replacement?\n    A: Guest exchanges send the same emails, the label, reminder and shipping notices, to the email you used at checkout.\n[29] (cosine 0.728) Q: I'm staying with a friend, how should I address my parcel?\n    A: To ship to someone staying at another person's home, put their name on the name line and c/o with the resident's name on Line 2, such as c/o Maria Lopez.\n[30] (cosine 0.727) Q: I'm in a dorm with no printer, how do I return my hoodie?\n    A: You do not need to pay for printing. Every exchange on the Returns page comes with a free carrier QR code, and the drop-off counter prints the label for you.\n[31] (cosine 0.727) Q: I think an ex is watching my deliveries, what can I do?\n    A: Select Stop Sharing, remove your text number, change your password and sign out unknown devices on the Payment page. Hold at Location keeps parcels off your doorstep.\n[32] (cosine 0.727) Q: I'm in Canada ordering for my brother in Texas, how am I charged?\n    A: Orders shipped to a US address are charged in USD with that state's sales tax, whatever card you use. Enter your home billing address and postcode as your bank has them.\n[33] (cosine 0.727) Q: My return is coming from Germany, when will I see the refund?\n    A: International returns take 7 to 10 business days to reach the warehouse, then the refund takes 5 to 7 business days, so allow about 3 to 4 weeks from drop-off.\n[34] (cosine 0.726) Q: I'm so nervous my package will get lost, I just ordered and missed my unit number, where do I edit it?!\n    A: You can update your shipping address on the Orders page within 2 hours of placing your order. To save a new default address for future orders, open the Addresses page.\n[35] (cosine 0.726) Q: My mom paid but I'm returning it, can I keep the money?\n    A: If a parent's card paid, card refunds go back to that card. To keep the value yourself, choose Store Credit; the code goes to the account's email.\n[36] (cosine 0.726) Q: I returned my order over a week ago and still have not received my refund, is something wrong?\n    A: Refunds take 5 to 7 business days after warehouse arrival, and status shows on the Returns page. If overdue, message support chat 9 to 6 weekdays via the Help button.\n[37] (cosine 0.726) Q: I've been having the worst day and my brain is fried—where do I go to download my invoice?\n    A: You can download a PDF invoice on the Orders page by selecting Download Invoice next to your purchase. Invoices appear within 15 minutes after your payment clears.\n[38] (cosine 0.726) Q: I'm overseas, will my replacement have fees?\n    A: Duties paid upfront on the Payment page with your original order cover the replacement too, so it arrives with no new duties. The Returns page customs form is already marked as an exchange.\n[39] (cosine 0.726) Q: I'm having trouble with the website, can someone do my return?\n    A: If you can't use the Returns page, support chat can start the return for you and email the label, weekdays 9 AM to 6 PM Eastern. Have your 8-digit order number ready.\n[40] (cosine 0.726) Q: My chargeback is finished, do I still get a refund from you?\n    A: If the bank decides in your favor, its credit is your refund and we do not refund again. If it closes against you, message support chat and any return refund resumes as normal.\n[41] (cosine 0.726) Q: When do I get my refund?\n    A: When a wrong-address parcel is returned to sender, your refund processes within 5 to 7 business days after the box reaches our warehouse. Track the return on the Orders page or message support chat.\n[42] (cosine 0.726) Q: Will I be notified when my refund is issued?\n    A: We do not phone when returns arrive. You get emails when the carrier scans it, when it reaches the warehouse and when the refund is issued, and the Returns page shows each step.\n[43] (cosine 0.726) Q: I am worried I lost my warranty coverage because my college deactivated my email address, can I still claim?\n    A: Message support chat via the Help button weekdays 9 to 6 with your billing zip and card digits to update your email. Then select Warranty Claim on the Orders page.\n[44] (cosine 0.726) Q: Why is my order under review, do you think I'm a fraud?\n    A: It's not an accusation. Some orders are checked, often after an address mismatch or a first large order. Confirm billing within 24 hours and the order ships as usual.\n[45] (cosine 0.725) Q: I am hard of hearing, how will I know the driver is here?\n    A: Add needs such as Please knock loudly, or Leave at door, not the mailbox cluster, to Delivery Instructions. Texts alert you at Out for Delivery and Delivered, and support chat can book a callback.",
+    "tone": {
+     "label": "anger",
+     "p": 0.797,
+     "rule": "upset",
+     "text": "Say sorry in one calm opening sentence, then give the facts, including any numbers."
+    },
+    "candidates": [
+     {
+      "n": 1,
+      "id": "refund-2",
+      "group": "refund",
+      "text": "I'm still waiting, where is my refund?",
+      "answer": "Refunds take 5 to 7 business days after your returned item reaches the warehouse. You can check your refund status anytime on the Returns page.",
+      "cos": 0.886
+     },
+     {
+      "n": 2,
+      "id": "return-b-refund-email-amount-1",
+      "group": "return-b-refund-email-amount",
+      "text": "Will I get an email when I'm refunded?",
+      "answer": "When the status changes to Refund Issued, you get an email showing the exact amount and where it went, such as your card ending in 4 digits or your gift card.",
+      "cos": 0.774
+     },
+     {
+      "n": 3,
+      "id": "pay-paypal-closed-refund-2",
+      "group": "pay-paypal-closed-refund",
+      "text": "My PayPal account is closed, how do I get my refund?",
+      "answer": "If your PayPal account is closed or limited when a refund is sent, PayPal returns the money to us. We email you within 3 business days and send it as a digital gift card.",
+      "cos": 0.754
+     },
+     {
+      "n": 4,
+      "id": "order-b-name-on-card-mismatch-7",
+      "group": "order-b-name-on-card-mismatch",
+      "text": "I'm using my mum's card but the order is in my name, is that okay?",
+      "answer": "That is fine. The order and recipient names can differ from the cardholder; only the billing address must match the card's statement address.",
+      "cos": 0.749
+     },
+     {
+      "n": 5,
+      "id": "return-b-web-guest-print-later-1",
+      "group": "return-b-web-guest-print-later",
+      "text": "I'm a guest, how do I get my label again?",
+      "answer": "Guests can reopen the label from the link in the label email, or enter the 8-digit order number and checkout email on the Returns page again while the label is valid.",
+      "cos": 0.747
+     },
+     {
+      "n": 6,
+      "id": "account-transactional-order-emails-10",
+      "group": "account-transactional-order-emails",
+      "text": "Will I get an email when my refund is processed?",
+      "answer": "Order confirmations, 15-minute PDF invoices, 24-hour shipping alerts, and 5-to-7-day refund notices are sent automatically to your account email and cannot be turned off while an order is active.",
+      "cos": 0.745
+     },
+     {
+      "n": 7,
+      "id": "track-b-new-gift-sent-to-me-3",
+      "group": "track-b-new-gift-sent-to-me",
+      "text": "I am the recipient, can I see where the parcel is?",
+      "answer": "If someone ordered you a gift from our shop, ask them to send a Share Tracking link from Track Package. It shows the scans and delivery date without prices, and needs no account.",
+      "cos": 0.745
+     },
+     {
+      "n": 8,
+      "id": "return-refund-confirmation-email-sent-3",
+      "group": "return-refund-confirmation-email-sent",
+      "text": "How do I know my refund has been sent to my bank?",
+      "answer": "As soon as our warehouse completes inspection, we send a Refund Processed email showing the exact dollar amount returned to your card or PayPal, which posts within 5 to 7 business days.",
+      "cos": 0.742
+     },
+     {
+      "n": 9,
+      "id": "pay-paypal-receipt-email-3",
+      "group": "pay-paypal-receipt-email",
+      "text": "I paid with PayPal, where is my invoice?",
+      "answer": "PayPal emails its own payment receipt, and we send the order confirmation within 5 minutes. For a tax invoice, use Download Invoice on the Orders page; PayPal's receipt does not list tax per item.",
+      "cos": 0.741
+     },
+     {
+      "n": 10,
+      "id": "account-delete-with-open-order-2",
+      "group": "account-delete-with-open-order",
+      "text": "Can I delete my account while I am waiting for a refund?",
+      "answer": "If you have an unshipped order, an open 30-day return, or a pending 5-to-7-day refund, Delete Account waits until the refund or delivery completes before closing your profile.",
+      "cos": 0.74
+     },
+     {
+      "n": 11,
+      "id": "track-c-gift-replacement-address-recipient-2",
+      "group": "track-c-gift-replacement-address-recipient",
+      "text": "I'm the recipient and I've moved, where will the replacement go?",
+      "answer": "A recipient cannot pick a new address for a replacement on their own, because the order belongs to the buyer. Support chat needs the buyer's okay before sending it elsewhere.",
+      "cos": 0.74
+     },
+     {
+      "n": 12,
+      "id": "pay-e-closing-foreign-account-pending-refund-2",
+      "group": "pay-e-closing-foreign-account-pending-refund",
+      "text": "I'm leaving the country and closing my bank account, what about my refund?",
+      "answer": "Keep the account open until the refund posts, 5 to 7 business days after warehouse receipt. If a closed account rejects it, we email you within 3 business days and send a digital gift card.",
+      "cos": 0.739
+     },
+     {
+      "n": 13,
+      "id": "pay-d-num-bank-returned-refund-3",
+      "group": "pay-d-num-bank-returned-refund",
+      "text": "My account is closed, how soon will I hear about my refund?",
+      "answer": "If a closed bank account sends a refund back, we email you within 3 business days of it reaching us and offer a digital gift card or a replacement check.",
+      "cos": 0.738
+     },
+     {
+      "n": 14,
+      "id": "account-leaving-job-work-email-6",
+      "group": "account-leaving-job-work-email",
+      "text": "I'm leaving my job, what happens to my account?",
+      "answer": "If your account uses a work email you will lose, change it with Edit Email on the Addresses page before you leave, since reset codes and order emails go there.",
+      "cos": 0.738
+     },
+     {
+      "n": 15,
+      "id": "order-b-pay-in-4-us-only-7",
+      "group": "order-b-pay-in-4-us-only",
+      "text": "I'm ordering from Australia, can I split my payment?",
+      "answer": "Pay in 4 is available only for orders shipped to US addresses and charged in USD. International orders pay in full at checkout.",
+      "cos": 0.737
+     },
+     {
+      "n": 16,
+      "id": "track-e-parent-elderly-parent-2",
+      "group": "track-e-parent-elderly-parent",
+      "text": "I'm sending something to my elderly father, how can I keep track?",
+      "answer": "Put your mobile in Text Alerts in Track Package, and add Knock loudly, slow to answer under Delivery Instructions on their address. Any adult there can sign for orders of $200 or more.",
+      "cos": 0.735
+     },
+     {
+      "n": 17,
+      "id": "misc-vs-private-window-or-clear-cache-17",
+      "group": "misc-vs-private-window-or-clear-cache",
+      "text": "I cleared my cache and now I'm logged out, is that normal?",
+      "answer": "A private window is a quick test with no stored cookies, but you start signed out. Clearing cache and cookies fixes the issue in your normal browser and also signs you out of the shop.",
+      "cos": 0.734
+     },
+     {
+      "n": 18,
+      "id": "pay-tourist-vat-refund-2",
+      "group": "pay-tourist-vat-refund",
+      "text": "I'm visiting the UK, can I get the VAT back?",
+      "answer": "We cannot process tourist VAT refunds. Tax is charged by delivery address, so an order shipped to your home country pays that country's VAT or GST instead of the visited country's.",
+      "cos": 0.734
+     },
+     {
+      "n": 19,
+      "id": "pay-time-return-label-not-used-1",
+      "group": "pay-time-return-label-not-used",
+      "text": "I never sent my return, can I still get a refund?",
+      "answer": "Drop your return off within 14 days of starting it. If the label goes unused, start a new return while still within 30 days of delivery. No refund is issued until the parcel is scanned.",
+      "cos": 0.733
+     },
+     {
+      "n": 20,
+      "id": "account-age-requirement-10",
+      "group": "account-age-requirement",
+      "text": "I'm 16, can I order with my parent's permission?",
+      "answer": "You must be at least 18 years old, or 16 with parent or guardian permission, to create an account on the sign-in screen or place an order on the Payment page.",
+      "cos": 0.733
+     },
+     {
+      "n": 21,
+      "id": "pay-c-refund-notice-email-2",
+      "group": "pay-c-refund-notice-email",
+      "text": "Will I get an email when my refund is sent?",
+      "answer": "When your refund is issued, we email the amount, the order number, and the card's last 4 digits or the PayPal account credited. The credit memo appears on the Orders page within 15 minutes.",
+      "cos": 0.732
+     },
+     {
+      "n": 22,
+      "id": "return-b-odd-proof-for-employer-9",
+      "group": "return-b-odd-proof-for-employer",
+      "text": "My accountant needs a refund receipt, where can I get one?",
+      "answer": "Download the PDF credit note next to the original invoice on the Orders page. It appears within 15 minutes of the refund and lists items, tax and the card credited.",
+      "cos": 0.731
+     },
+     {
+      "n": 23,
+      "id": "bag-sling-max-load-22",
+      "group": "bag-sling-max-load",
+      "text": "I'm worried my sling is too heavy, what's the limit?",
+      "answer": "Keep the 4L Tech Sling under 3 kg. The strap and buckle are tested well above that, but heavier loads pull on one shoulder and strain the strap anchor over time.",
+      "cos": 0.731
+     },
+     {
+      "n": 24,
+      "id": "order-b-family-member-card-12",
+      "group": "order-b-family-member-card",
+      "text": "I'm a student and my parents are paying for my backpack, how does that work?",
+      "answer": "Yes, with the cardholder's permission. Enter the billing address that matches their card on the Payment page. The confirmation and invoice go to the email entered at checkout.",
+      "cos": 0.731
+     },
+     {
+      "n": 25,
+      "id": "order-b-points-balance-location-18",
+      "group": "order-b-points-balance-location",
+      "text": "I've been shopping a while, how do I see my points?",
+      "answer": "Your points balance shows at the top of the Orders page and in the Rewards box on the Payment page, where you can redeem 500 points for $5.",
+      "cos": 0.729
+     },
+     {
+      "n": 26,
+      "id": "return-c-dispute-inspection-result-2",
+      "group": "return-c-dispute-inspection-result",
+      "text": "I don't agree that my return was damaged, how do I appeal?",
+      "answer": "Reply to the inspection email within 14 days with your own photos of the item before packing. An agent reviews them within 1 business day and refunds you if the damage happened in transit.",
+      "cos": 0.728
+     },
+     {
+      "n": 27,
+      "id": "ship-d-sk-porch-high-value-3",
+      "group": "ship-d-sk-porch-high-value",
+      "text": "I don't trust my porch, what are my options?",
+      "answer": "Every parcel is insured for its full value and photographed at drop-off. For more security on a $150 order, add the $3 signature or use Hold at Location in Track Package.",
+      "cos": 0.728
+     },
+     {
+      "n": 28,
+      "id": "fit-b-w-guest-notifications-3",
+      "group": "fit-b-w-guest-notifications",
+      "text": "I'm not signed up, how will I hear about my replacement?",
+      "answer": "Guest exchanges send the same emails, the label, reminder and shipping notices, to the email you used at checkout.",
+      "cos": 0.728
+     },
+     {
+      "n": 29,
+      "id": "ship-op-care-of-second-name-2",
+      "group": "ship-op-care-of-second-name",
+      "text": "I'm staying with a friend, how should I address my parcel?",
+      "answer": "To ship to someone staying at another person's home, put their name on the name line and c/o with the resident's name on Line 2, such as c/o Maria Lopez.",
+      "cos": 0.728
+     },
+     {
+      "n": 30,
+      "id": "fit-b-dropoff-no-printer-cost-20",
+      "group": "fit-b-dropoff-no-printer-cost",
+      "text": "I'm in a dorm with no printer, how do I return my hoodie?",
+      "answer": "You do not need to pay for printing. Every exchange on the Returns page comes with a free carrier QR code, and the drop-off counter prints the label for you.",
+      "cos": 0.727
+     },
+     {
+      "n": 31,
+      "id": "track-f-safety-concern-deliveries-2",
+      "group": "track-f-safety-concern-deliveries",
+      "text": "I think an ex is watching my deliveries, what can I do?",
+      "answer": "Select Stop Sharing, remove your text number, change your password and sign out unknown devices on the Payment page. Hold at Location keeps parcels off your doorstep.",
+      "cos": 0.727
+     },
+     {
+      "n": 32,
+      "id": "pay-e-foreign-card-us-delivery-1",
+      "group": "pay-e-foreign-card-us-delivery",
+      "text": "I'm in Canada ordering for my brother in Texas, how am I charged?",
+      "answer": "Orders shipped to a US address are charged in USD with that state's sales tax, whatever card you use. Enter your home billing address and postcode as your bank has them.",
+      "cos": 0.727
+     },
+     {
+      "n": 33,
+      "id": "pay-c-international-refund-total-time-3",
+      "group": "pay-c-international-refund-total-time",
+      "text": "My return is coming from Germany, when will I see the refund?",
+      "answer": "International returns take 7 to 10 business days to reach the warehouse, then the refund takes 5 to 7 business days, so allow about 3 to 4 weeks from drop-off.",
+      "cos": 0.727
+     },
+     {
+      "n": 34,
+      "id": "address-49",
+      "group": "address",
+      "text": "I'm so nervous my package will get lost, I just ordered and missed my unit number, where do I edit it?!",
+      "answer": "You can update your shipping address on the Orders page within 2 hours of placing your order. To save a new default address for future orders, open the Addresses page.",
+      "cos": 0.726
+     },
+     {
+      "n": 35,
+      "id": "return-c-parent-paid-student-wants-credit-2",
+      "group": "return-c-parent-paid-student-wants-credit",
+      "text": "My mom paid but I'm returning it, can I keep the money?",
+      "answer": "If a parent's card paid, card refunds go back to that card. To keep the value yourself, choose Store Credit; the code goes to the account's email.",
+      "cos": 0.726
+     },
+     {
+      "n": 36,
+      "id": "gap-overdue-refund-status-and-support-escalation-2",
+      "group": "gap-overdue-refund-status-and-support-escalation",
+      "text": "I returned my order over a week ago and still have not received my refund, is something wrong?",
+      "answer": "Refunds take 5 to 7 business days after warehouse arrival, and status shows on the Returns page. If overdue, message support chat 9 to 6 weekdays via the Help button.",
+      "cos": 0.726
+     },
+     {
+      "n": 37,
+      "id": "invoice-57",
+      "group": "invoice",
+      "text": "I've been having the worst day and my brain is fried—where do I go to download my invoice?",
+      "answer": "You can download a PDF invoice on the Orders page by selecting Download Invoice next to your purchase. Invoices appear within 15 minutes after your payment clears.",
+      "cos": 0.726
+     },
+     {
+      "n": 38,
+      "id": "fit-c-international-replacement-duties-10",
+      "group": "fit-c-international-replacement-duties",
+      "text": "I'm overseas, will my replacement have fees?",
+      "answer": "Duties paid upfront on the Payment page with your original order cover the replacement too, so it arrives with no new duties. The Returns page customs form is already marked as an exchange.",
+      "cos": 0.726
+     },
+     {
+      "n": 39,
+      "id": "return-support-creates-return-3",
+      "group": "return-support-creates-return",
+      "text": "I'm having trouble with the website, can someone do my return?",
+      "answer": "If you can't use the Returns page, support chat can start the return for you and email the label, weekdays 9 AM to 6 PM Eastern. Have your 8-digit order number ready.",
+      "cos": 0.726
+     },
+     {
+      "n": 40,
+      "id": "pay-c-dispute-closed-outcome-2",
+      "group": "pay-c-dispute-closed-outcome",
+      "text": "My chargeback is finished, do I still get a refund from you?",
+      "answer": "If the bank decides in your favor, its credit is your refund and we do not refund again. If it closes against you, message support chat and any return refund resumes as normal.",
+      "cos": 0.726
+     },
+     {
+      "n": 41,
+      "id": "track-return-to-sender-refund-timeline-6",
+      "group": "track-return-to-sender-refund-timeline",
+      "text": "When do I get my refund?",
+      "answer": "When a wrong-address parcel is returned to sender, your refund processes within 5 to 7 business days after the box reaches our warehouse. Track the return on the Orders page or message support chat.",
+      "cos": 0.726
+     },
+     {
+      "n": 42,
+      "id": "return-b-odd-call-when-arrives-17",
+      "group": "return-b-odd-call-when-arrives",
+      "text": "Will I be notified when my refund is issued?",
+      "answer": "We do not phone when returns arrive. You get emails when the carrier scans it, when it reaches the warehouse and when the refund is issued, and the Returns page shows each step.",
+      "cos": 0.726
+     },
+     {
+      "n": 43,
+      "id": "gap-warranty-claim-deactivated-old-account-email-5",
+      "group": "gap-warranty-claim-deactivated-old-account-email",
+      "text": "I am worried I lost my warranty coverage because my college deactivated my email address, can I still claim?",
+      "answer": "Message support chat via the Help button weekdays 9 to 6 with your billing zip and card digits to update your email. Then select Warranty Claim on the Orders page.",
+      "cos": 0.726
+     },
+     {
+      "n": 44,
+      "id": "pay-d-trust-payment-review-why-1",
+      "group": "pay-d-trust-payment-review-why",
+      "text": "Why is my order under review, do you think I'm a fraud?",
+      "answer": "It's not an accusation. Some orders are checked, often after an address mismatch or a first large order. Confirm billing within 24 hours and the order ships as usual.",
+      "cos": 0.726
+     },
+     {
+      "n": 45,
+      "id": "track-b-ask-accessibility-at-door-3",
+      "group": "track-b-ask-accessibility-at-door",
+      "text": "I am hard of hearing, how will I know the driver is here?",
+      "answer": "Add needs such as Please knock loudly, or Leave at door, not the mailbox cluster, to Delivery Instructions. Texts alert you at Out for Delivery and Delivered, and support chat can book a callback.",
+      "cos": 0.725
+     }
+    ],
+    "best_cosine": 0.886,
+    "gate": 0.5,
+    "n_phrasings": 48,
+    "n_references": 118884
+   }
+  },
+  {
+   "event": "done",
+   "data": {
+    "model": "gpt-6.2-astra",
+    "text": "I'm sorry the wait has been frustrating. You can check your refund status anytime on the Returns page. Refunds take 5 to 7 business days after your returned item reaches the warehouse.",
+    "used_faq": 1,
+    "elapsed_ms": 2315
+   }
+  }
+ ]
+}

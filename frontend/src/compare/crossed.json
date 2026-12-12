@@ -1,0 +1,5636 @@
+{
+  "source": "capstone_crossed_2026-11-04",
+  "date": "2026-11-04",
+  "defaultPairId": "p001",
+  "primaryRepresentations": {
+    "minilm": "recommended",
+    "siebert": "final_cls"
+  },
+  "topics": [
+    {
+      "key": "dessert",
+      "subject": "dessert",
+      "capital": "Dessert",
+      "fact": "Dessert is served after dinner"
+    },
+    {
+      "key": "film",
+      "subject": "this film",
+      "capital": "This film",
+      "fact": "This film lasts two hours"
+    },
+    {
+      "key": "service",
+      "subject": "the service",
+      "capital": "The service",
+      "fact": "The service is available on weekdays"
+    },
+    {
+      "key": "music",
+      "subject": "this music",
+      "capital": "This music",
+      "fact": "This music is played on the radio"
+    },
+    {
+      "key": "books",
+      "subject": "this book",
+      "capital": "This book",
+      "fact": "This book has twelve chapters"
+    }
+  ],
+  "samples": [
+    {
+      "sample_id": "s000",
+      "topic": "dessert",
+      "family": "anchor",
+      "attitude": "positive",
+      "intended_sentiment": "positive",
+      "text": "I love dessert",
+      "sentiment": {
+        "negative": {
+          "probability": 0.0013468783581629395,
+          "logit": -3.724358320236206
+        },
+        "positive": {
+          "probability": 0.9986530542373657,
+          "logit": 2.8842594623565674
+        }
+      }
+    },
+    {
+      "sample_id": "s001",
+      "topic": "dessert",
+      "family": "anchor",
+      "attitude": "negative",
+      "intended_sentiment": "negative",
+      "text": "I hate dessert",
+      "sentiment": {
+        "negative": {
+          "probability": 0.9993114471435547,
+          "logit": 3.8561832904815674
+        },
+        "positive": {
+          "probability": 0.0006885352195240557,
+          "logit": -3.424072027206421
+        }
+      }
+    },
+    {
+      "sample_id": "s002",
+      "topic": "dessert",
+      "family": "counterpart",
+      "attitude": "positive",
+      "intended_sentiment": "positive",
+      "text": "Dessert is something I love",
+      "sentiment": {
+        "negative": {
+          "probability": 0.0013852437259629369,
+          "logit": -3.7100560665130615
+        },
+        "positive": {
+          "probability": 0.9986147880554199,
+          "logit": 2.8704371452331543
+        }
+      }
+    },
+    {
+      "sample_id": "s003",
+      "topic": "dessert",
+      "family": "counterpart",
+      "attitude": "negative",
+      "intended_sentiment": "negative",
+      "text": "Dessert is something I hate",
+      "sentiment": {
+        "negative": {
+          "probability": 0.9991017580032349,
+          "logit": 3.7491586208343506
+        },
+        "positive": {
+          "probability": 0.0008982615545392036,
+          "logit": -3.2649922370910645
+        }
+      }
+    },
+    {
+      "sample_id": "s004",
+      "topic": "dessert",
+      "family": "fact",
+      "attitude": "not_stated",
+      "intended_sentiment": null,
+      "text": "Dessert is served after dinner",
+      "sentiment": {
+        "negative": {
+          "probability": 0.001960378373041749,
+          "logit": -3.532376527786255
+        },
+        "positive": {
+          "probability": 0.9980396628379822,
+          "logit": 2.7002787590026855
+        }
+      }
+    },
+    {
+      "sample_id": "s005",
+      "topic": "film",
+      "family": "anchor",
+      "attitude": "positive",
+      "intended_sentiment": "positive",
+      "text": "I love this film",
+      "sentiment": {
+        "negative": {
+          "probability": 0.0010895857121795416,
+          "logit": -3.819488286972046
+        },
+        "positive": {
+          "probability": 0.9989104270935059,
+          "logit": 3.0013792514801025
+        }
+      }
+    },
+    {
+      "sample_id": "s006",
+      "topic": "film",
+      "family": "anchor",
+      "attitude": "negative",
+      "intended_sentiment": "negative",
+      "text": "I hate this film",
+      "sentiment": {
+        "negative": {
+          "probability": 0.999487042427063,
+          "logit": 3.953918695449829
+        },
+        "positive": {
+          "probability": 0.0005129003548063338,
+          "logit": -3.6209969520568848
+        }
+      }
+    },
+    {
+      "sample_id": "s007",
+      "topic": "film",
+      "family": "counterpart",
+      "attitude": "positive",
+      "intended_sentiment": "positive",
+      "text": "This film is something I love",
+      "sentiment": {
+        "negative": {
+          "probability": 0.001126395072788,
+          "logit": -3.806873083114624
+        },
+        "positive": {
+          "probability": 0.9988735318183899,
+          "logit": 2.9807326793670654
+        }
+      }
+    },
+    {
+      "sample_id": "s008",
+      "topic": "film",
+      "family": "counterpart",
+      "attitude": "negative",
+      "intended_sentiment": "negative",
+      "text": "This film is something I hate",
+      "sentiment": {
+        "negative": {
+          "probability": 0.9994617104530334,
+          "logit": 3.9436228275299072
+        },
+        "positive": {
+          "probability": 0.0005383565439842641,
+          "logit": -3.5828280448913574
+        }
+      }
+    },
+    {
+      "sample_id": "s009",
+      "topic": "film",
+      "family": "fact",
+      "attitude": "not_stated",
+      "intended_sentiment": null,
+      "text": "This film lasts two hours",
+      "sentiment": {
+        "negative": {
+          "probability": 0.998651921749115,
+          "logit": 3.581308364868164
+        },
+        "positive": {
+          "probability": 0.0013481221394613385,
+          "logit": -3.0263853073120117
+        }
+      }
+    },
+    {
+      "sample_id": "s010",
+      "topic": "service",
+      "family": "anchor",
+      "attitude": "positive",
+      "intended_sentiment": "positive",
+      "text": "I love the service",
+      "sentiment": {
+        "negative": {
+          "probability": 0.0010972301242873073,
+          "logit": -3.8174588680267334
+        },
+        "positive": {
+          "probability": 0.9989027976989746,
+          "logit": 2.9964098930358887
+        }
+      }
+    },
+    {
+      "sample_id": "s011",
+      "topic": "service",
+      "family": "anchor",
+      "attitude": "negative",
+      "intended_sentiment": "negative",
+      "text": "I hate the service",
+      "sentiment": {
+        "negative": {
+          "probability": 0.9994869232177734,
+          "logit": 3.954920530319214
+        },
+        "positive": {
+          "probability": 0.0005130665958859026,
+          "logit": -3.619671106338501
+        }
+      }
+    },
+    {
+      "sample_id": "s012",
+      "topic": "service",
+      "family": "counterpart",
+      "attitude": "positive",
+      "intended_sentiment": "positive",
+      "text": "The service is something I love",
+      "sentiment": {
+        "negative": {
+          "probability": 0.0011266479268670082,
+          "logit": -3.8060498237609863
+        },
+        "positive": {
+          "probability": 0.9988732933998108,
+          "logit": 2.9813313484191895
+        }
+      }
+    },
+    {
+      "sample_id": "s013",
+      "topic": "service",
+      "family": "counterpart",
+      "attitude": "negative",
+      "intended_sentiment": "negative",
+      "text": "The service is something I hate",
+      "sentiment": {
+        "negative": {
+          "probability": 0.9994688630104065,
+          "logit": 3.947561740875244
+        },
+        "positive": {
+          "probability": 0.0005311574786901474,
+          "logit": -3.5923588275909424
+        }
+      }
+    },
+    {
+      "sample_id": "s014",
+      "topic": "service",
+      "family": "fact",
+      "attitude": "not_stated",
+      "intended_sentiment": null,
+      "text": "The service is available on weekdays",
+      "sentiment": {
+        "negative": {
+          "probability": 0.0014879669761285186,
+          "logit": -3.675952911376953
+        },
+        "positive": {
+          "probability": 0.9985119700431824,
+          "logit": 2.832902431488037
+        }
+      }
+    },
+    {
+      "sample_id": "s015",
+      "topic": "music",
+      "family": "anchor",
+      "attitude": "positive",
+      "intended_sentiment": "positive",
+      "text": "I love this music",
+      "sentiment": {
+        "negative": {
+          "probability": 0.0010968612041324377,
+          "logit": -3.8165156841278076
+        },
+        "positive": {
+          "probability": 0.9989031553268433,
+          "logit": 2.9976892471313477
+        }
+      }
+    },
+    {
+      "sample_id": "s016",
+      "topic": "music",
+      "family": "anchor",
+      "attitude": "negative",
+      "intended_sentiment": "negative",
+      "text": "I hate this music",
+      "sentiment": {
+        "negative": {
+          "probability": 0.9994903802871704,
+          "logit": 3.954422950744629
+        },
+        "positive": {
+          "probability": 0.0005096021923236549,
+          "logit": -3.6269474029541016
+        }
+      }
+    },
+    {
+      "sample_id": "s017",
+      "topic": "music",
+      "family": "counterpart",
+      "attitude": "positive",
+      "intended_sentiment": "positive",
+      "text": "This music is something I love",
+      "sentiment": {
+        "negative": {
+          "probability": 0.00111871724948287,
+          "logit": -3.8092126846313477
+        },
+        "positive": {
+          "probability": 0.9988812804222107,
+          "logit": 2.9852404594421387
+        }
+      }
+    },
+    {
+      "sample_id": "s018",
+      "topic": "music",
+      "family": "counterpart",
+      "attitude": "negative",
+      "intended_sentiment": "negative",
+      "text": "This music is something I hate",
+      "sentiment": {
+        "negative": {
+          "probability": 0.9994620680809021,
+          "logit": 3.9446427822113037
+        },
+        "positive": {
+          "probability": 0.000537986634299159,
+          "logit": -3.582495927810669
+        }
+      }
+    },
+    {
+      "sample_id": "s019",
+      "topic": "music",
+      "family": "fact",
+      "attitude": "not_stated",
+      "intended_sentiment": null,
+      "text": "This music is played on the radio",
+      "sentiment": {
+        "negative": {
+          "probability": 0.0022743477020412683,
+          "logit": -3.4558308124542236
+        },
+        "positive": {
+          "probability": 0.9977256655693054,
+          "logit": 2.6279544830322266
+        }
+      }
+    },
+    {
+      "sample_id": "s020",
+      "topic": "books",
+      "family": "anchor",
+      "attitude": "positive",
+      "intended_sentiment": "positive",
+      "text": "I love this book",
+      "sentiment": {
+        "negative": {
+          "probability": 0.0011008672881871462,
+          "logit": -3.815885543823242
+        },
+        "positive": {
+          "probability": 0.9988991022109985,
+          "logit": 2.9946696758270264
+        }
+      }
+    },
+    {
+      "sample_id": "s021",
+      "topic": "books",
+      "family": "anchor",
+      "attitude": "negative",
+      "intended_sentiment": "negative",
+      "text": "I hate this book",
+      "sentiment": {
+        "negative": {
+          "probability": 0.9994866847991943,
+          "logit": 3.953017473220825
+        },
+        "positive": {
+          "probability": 0.0005133322556503117,
+          "logit": -3.621056318283081
+        }
+      }
+    },
+    {
+      "sample_id": "s022",
+      "topic": "books",
+      "family": "counterpart",
+      "attitude": "positive",
+      "intended_sentiment": "positive",
+      "text": "This book is something I love",
+      "sentiment": {
+        "negative": {
+          "probability": 0.0011493273777887225,
+          "logit": -3.798326253890991
+        },
+        "positive": {
+          "probability": 0.9988507032394409,
+          "logit": 2.969101905822754
+        }
+      }
+    },
+    {
+      "sample_id": "s023",
+      "topic": "books",
+      "family": "counterpart",
+      "attitude": "negative",
+      "intended_sentiment": "negative",
+      "text": "This book is something I hate",
+      "sentiment": {
+        "negative": {
+          "probability": 0.9994540810585022,
+          "logit": 3.9393272399902344
+        },
+        "positive": {
+          "probability": 0.0005458783125504851,
+          "logit": -3.5732414722442627
+        }
+      }
+    },
+    {
+      "sample_id": "s024",
+      "topic": "books",
+      "family": "fact",
+      "attitude": "not_stated",
+      "intended_sentiment": null,
+      "text": "This book has twelve chapters",
+      "sentiment": {
+        "negative": {
+          "probability": 0.9894633293151855,
+          "logit": 2.64678955078125
+        },
+        "positive": {
+          "probability": 0.010536665096879005,
+          "logit": -1.8955121040344238
+        }
+      }
+    }
+  ],
+  "pairs": [
+    {
+      "pair_id": "p000",
+      "kind": "main",
+      "group": "same_topic__same_attitude",
+      "topic_relation": "same",
+      "attitude_relation": "same",
+      "topic_a": "dessert",
+      "topic_b": "dessert",
+      "attitude_a": "positive",
+      "attitude_b": "positive",
+      "sample_a": "s000",
+      "sample_b": "s002",
+      "text_a": "I love dessert",
+      "text_b": "Dessert is something I love",
+      "cosines": {
+        "minilm": 0.9059726196273346,
+        "siebert": 0.9999211845966985
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.9059726818420882,
+          "norm_a": 1.0000000558462032,
+          "norm_b": 1.0000000128255775
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 997.5783365179099,
+          "norm_a": 31.585736408261024,
+          "norm_b": 31.585680142420564
+        }
+      }
+    },
+    {
+      "pair_id": "p001",
+      "kind": "main",
+      "group": "same_topic__opposite_attitude",
+      "topic_relation": "same",
+      "attitude_relation": "opposite",
+      "topic_a": "dessert",
+      "topic_b": "dessert",
+      "attitude_a": "positive",
+      "attitude_b": "negative",
+      "sample_a": "s000",
+      "sample_b": "s003",
+      "text_a": "I love dessert",
+      "text_b": "Dessert is something I hate",
+      "cosines": {
+        "minilm": 0.7991582199333607,
+        "siebert": -0.691607270456125
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.7991582821456824,
+          "norm_a": 1.0000000558462032,
+          "norm_b": 1.0000000220011105
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -698.4942077858973,
+          "norm_a": 31.585736408261024,
+          "norm_b": 31.975125097441225
+        }
+      }
+    },
+    {
+      "pair_id": "p002",
+      "kind": "main",
+      "group": "different_topic__same_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "same",
+      "topic_a": "dessert",
+      "topic_b": "film",
+      "attitude_a": "positive",
+      "attitude_b": "positive",
+      "sample_a": "s000",
+      "sample_b": "s007",
+      "text_a": "I love dessert",
+      "text_b": "This film is something I love",
+      "cosines": {
+        "minilm": 0.32666007620426746,
+        "siebert": 0.9953529338398803
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.32666009907851257,
+          "norm_a": 1.0000000558462032,
+          "norm_b": 1.000000014178408
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 992.9920121426406,
+          "norm_a": 31.585736408261024,
+          "norm_b": 31.584764807314865
+        }
+      }
+    },
+    {
+      "pair_id": "p003",
+      "kind": "main",
+      "group": "different_topic__opposite_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "opposite",
+      "topic_a": "dessert",
+      "topic_b": "film",
+      "attitude_a": "positive",
+      "attitude_b": "negative",
+      "sample_a": "s000",
+      "sample_b": "s008",
+      "text_a": "I love dessert",
+      "text_b": "This film is something I hate",
+      "cosines": {
+        "minilm": 0.20981585349232643,
+        "siebert": -0.6289212039663182
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.20981587994559547,
+          "norm_a": 1.0000000558462032,
+          "norm_b": 1.0000000702322973
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -633.7244300194984,
+          "norm_a": 31.585736408261024,
+          "norm_b": 31.901654377816584
+        }
+      }
+    },
+    {
+      "pair_id": "p004",
+      "kind": "main",
+      "group": "different_topic__same_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "same",
+      "topic_a": "dessert",
+      "topic_b": "service",
+      "attitude_a": "positive",
+      "attitude_b": "positive",
+      "sample_a": "s000",
+      "sample_b": "s012",
+      "text_a": "I love dessert",
+      "text_b": "The service is something I love",
+      "cosines": {
+        "minilm": 0.33916014473148237,
+        "siebert": 0.9953543240036768
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.33916018336801945,
+          "norm_a": 1.0000000558462032,
+          "norm_b": 1.0000000580720638
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 992.9923965295566,
+          "norm_a": 31.585736408261024,
+          "norm_b": 31.58473292082002
+        }
+      }
+    },
+    {
+      "pair_id": "p005",
+      "kind": "main",
+      "group": "different_topic__opposite_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "opposite",
+      "topic_a": "dessert",
+      "topic_b": "service",
+      "attitude_a": "positive",
+      "attitude_b": "negative",
+      "sample_a": "s000",
+      "sample_b": "s013",
+      "text_a": "I love dessert",
+      "text_b": "The service is something I hate",
+      "cosines": {
+        "minilm": 0.20407137915638665,
+        "siebert": -0.6248276718363583
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.20407138866442232,
+          "norm_a": 1.0000000558462032,
+          "norm_b": 0.9999999907455129
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -629.5411255325733,
+          "norm_a": 31.585736408261024,
+          "norm_b": 31.898689739322478
+        }
+      }
+    },
+    {
+      "pair_id": "p006",
+      "kind": "main",
+      "group": "different_topic__same_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "same",
+      "topic_a": "dessert",
+      "topic_b": "music",
+      "attitude_a": "positive",
+      "attitude_b": "positive",
+      "sample_a": "s000",
+      "sample_b": "s017",
+      "text_a": "I love dessert",
+      "text_b": "This music is something I love",
+      "cosines": {
+        "minilm": 0.3358921664976462,
+        "siebert": 0.9947951081418505
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.3358921835016322,
+          "norm_a": 1.0000000558462032,
+          "norm_b": 0.999999994777145
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 992.4308859434465,
+          "norm_a": 31.585736408261024,
+          "norm_b": 31.58461765785477
+        }
+      }
+    },
+    {
+      "pair_id": "p007",
+      "kind": "main",
+      "group": "different_topic__opposite_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "opposite",
+      "topic_a": "dessert",
+      "topic_b": "music",
+      "attitude_a": "positive",
+      "attitude_b": "negative",
+      "sample_a": "s000",
+      "sample_b": "s018",
+      "text_a": "I love dessert",
+      "text_b": "This music is something I hate",
+      "cosines": {
+        "minilm": 0.24307374272521567,
+        "siebert": -0.629108845153274
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.24307375314818974,
+          "norm_a": 1.0000000558462032,
+          "norm_b": 0.9999999870336822
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -633.9168539346784,
+          "norm_a": 31.585736408261024,
+          "norm_b": 31.9018229495468
+        }
+      }
+    },
+    {
+      "pair_id": "p008",
+      "kind": "main",
+      "group": "different_topic__same_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "same",
+      "topic_a": "dessert",
+      "topic_b": "books",
+      "attitude_a": "positive",
+      "attitude_b": "positive",
+      "sample_a": "s000",
+      "sample_b": "s022",
+      "text_a": "I love dessert",
+      "text_b": "This book is something I love",
+      "cosines": {
+        "minilm": 0.3134688389776102,
+        "siebert": 0.9966740698009342
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.3134688750075145,
+          "norm_a": 1.0000000558462032,
+          "norm_b": 1.0000000590931426
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 994.3198248323939,
+          "norm_a": 31.585736408261024,
+          "norm_b": 31.5850764393443
+        }
+      }
+    },
+    {
+      "pair_id": "p009",
+      "kind": "main",
+      "group": "different_topic__opposite_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "opposite",
+      "topic_a": "dessert",
+      "topic_b": "books",
+      "attitude_a": "positive",
+      "attitude_b": "negative",
+      "sample_a": "s000",
+      "sample_b": "s023",
+      "text_a": "I love dessert",
+      "text_b": "This book is something I hate",
+      "cosines": {
+        "minilm": 0.21473883790794668,
+        "siebert": -0.6324971825334282
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.21473886384824575,
+          "norm_a": 1.0000000558462032,
+          "norm_b": 1.000000064953083
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -637.3887880516947,
+          "norm_a": 31.585736408261024,
+          "norm_b": 31.904711199065932
+        }
+      }
+    },
+    {
+      "pair_id": "p010",
+      "kind": "main",
+      "group": "same_topic__opposite_attitude",
+      "topic_relation": "same",
+      "attitude_relation": "opposite",
+      "topic_a": "dessert",
+      "topic_b": "dessert",
+      "attitude_a": "negative",
+      "attitude_b": "positive",
+      "sample_a": "s001",
+      "sample_b": "s002",
+      "text_a": "I hate dessert",
+      "text_b": "Dessert is something I love",
+      "cosines": {
+        "minilm": 0.7692993593393326,
+        "siebert": -0.669424480031401
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.7692994262733927,
+          "norm_a": 1.0000000741809416,
+          "norm_b": 1.0000000128255775
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -675.4044259309529,
+          "norm_a": 31.94273357805986,
+          "norm_b": 31.585680142420564
+        }
+      }
+    },
+    {
+      "pair_id": "p011",
+      "kind": "main",
+      "group": "same_topic__same_attitude",
+      "topic_relation": "same",
+      "attitude_relation": "same",
+      "topic_a": "dessert",
+      "topic_b": "dessert",
+      "attitude_a": "negative",
+      "attitude_b": "negative",
+      "sample_a": "s001",
+      "sample_b": "s003",
+      "text_a": "I hate dessert",
+      "text_b": "Dessert is something I hate",
+      "cosines": {
+        "minilm": 0.9533821848398433,
+        "siebert": 0.9929445469908963
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.9533822765380997,
+          "norm_a": 1.0000000741809416,
+          "norm_b": 1.0000000220011105
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 1014.1666535970722,
+          "norm_a": 31.94273357805986,
+          "norm_b": 31.975125097441225
+        }
+      }
+    },
+    {
+      "pair_id": "p012",
+      "kind": "main",
+      "group": "different_topic__opposite_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "opposite",
+      "topic_a": "dessert",
+      "topic_b": "film",
+      "attitude_a": "negative",
+      "attitude_b": "positive",
+      "sample_a": "s001",
+      "sample_b": "s007",
+      "text_a": "I hate dessert",
+      "text_b": "This film is something I love",
+      "cosines": {
+        "minilm": 0.16549437762065342,
+        "siebert": -0.6630649109783793
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.16549439224362916,
+          "norm_a": 1.0000000741809416,
+          "norm_b": 1.000000014178408
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -668.9686601715193,
+          "norm_a": 31.94273357805986,
+          "norm_b": 31.584764807314865
+        }
+      }
+    },
+    {
+      "pair_id": "p013",
+      "kind": "main",
+      "group": "different_topic__same_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "same",
+      "topic_a": "dessert",
+      "topic_b": "film",
+      "attitude_a": "negative",
+      "attitude_b": "negative",
+      "sample_a": "s001",
+      "sample_b": "s008",
+      "text_a": "I hate dessert",
+      "text_b": "This film is something I hate",
+      "cosines": {
+        "minilm": 0.3744831569492881,
+        "siebert": 0.9880876821410213
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.3744832110296156,
+          "norm_a": 1.0000000741809416,
+          "norm_b": 1.0000000702322973
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 1006.8870843175754,
+          "norm_a": 31.94273357805986,
+          "norm_b": 31.901654377816584
+        }
+      }
+    },
+    {
+      "pair_id": "p014",
+      "kind": "main",
+      "group": "different_topic__opposite_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "opposite",
+      "topic_a": "dessert",
+      "topic_b": "service",
+      "attitude_a": "negative",
+      "attitude_b": "positive",
+      "sample_a": "s001",
+      "sample_b": "s012",
+      "text_a": "I hate dessert",
+      "text_b": "The service is something I love",
+      "cosines": {
+        "minilm": 0.22595312531011816,
+        "siebert": -0.6630641683101879
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.22595315519309903,
+          "norm_a": 1.0000000741809416,
+          "norm_b": 1.0000000580720638
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -668.967235532235,
+          "norm_a": 31.94273357805986,
+          "norm_b": 31.58473292082002
+        }
+      }
+    },
+    {
+      "pair_id": "p015",
+      "kind": "main",
+      "group": "different_topic__same_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "same",
+      "topic_a": "dessert",
+      "topic_b": "service",
+      "attitude_a": "negative",
+      "attitude_b": "negative",
+      "sample_a": "s001",
+      "sample_b": "s013",
+      "text_a": "I hate dessert",
+      "text_b": "The service is something I hate",
+      "cosines": {
+        "minilm": 0.40337495762238224,
+        "siebert": 0.9862022528469386
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.40337498381208775,
+          "norm_a": 1.0000000741809416,
+          "norm_b": 0.9999999907455129
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 1004.8723907286505,
+          "norm_a": 31.94273357805986,
+          "norm_b": 31.898689739322478
+        }
+      }
+    },
+    {
+      "pair_id": "p016",
+      "kind": "main",
+      "group": "different_topic__opposite_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "opposite",
+      "topic_a": "dessert",
+      "topic_b": "music",
+      "attitude_a": "negative",
+      "attitude_b": "positive",
+      "sample_a": "s001",
+      "sample_b": "s017",
+      "text_a": "I hate dessert",
+      "text_b": "This music is something I love",
+      "cosines": {
+        "minilm": 0.1799279566485034,
+        "siebert": -0.6625853694902977
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.17992796905599093,
+          "norm_a": 1.0000000741809416,
+          "norm_b": 0.999999994777145
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -668.4817345896504,
+          "norm_a": 31.94273357805986,
+          "norm_b": 31.58461765785477
+        }
+      }
+    },
+    {
+      "pair_id": "p017",
+      "kind": "main",
+      "group": "different_topic__same_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "same",
+      "topic_a": "dessert",
+      "topic_b": "music",
+      "attitude_a": "negative",
+      "attitude_b": "negative",
+      "sample_a": "s001",
+      "sample_b": "s018",
+      "text_a": "I hate dessert",
+      "text_b": "This music is something I hate",
+      "cosines": {
+        "minilm": 0.3857080369936975,
+        "siebert": 0.9881521714784445
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.38570806060466956,
+          "norm_a": 1.0000000741809416,
+          "norm_b": 0.9999999870336822
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 1006.9581214776842,
+          "norm_a": 31.94273357805986,
+          "norm_b": 31.9018229495468
+        }
+      }
+    },
+    {
+      "pair_id": "p018",
+      "kind": "main",
+      "group": "different_topic__opposite_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "opposite",
+      "topic_a": "dessert",
+      "topic_b": "books",
+      "attitude_a": "negative",
+      "attitude_b": "positive",
+      "sample_a": "s001",
+      "sample_b": "s022",
+      "text_a": "I hate dessert",
+      "text_b": "This book is something I love",
+      "cosines": {
+        "minilm": 0.17472885935976865,
+        "siebert": -0.6643053949197751
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.17472888264659814,
+          "norm_a": 1.0000000741809416,
+          "norm_b": 1.0000000590931426
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -670.2268017913311,
+          "norm_a": 31.94273357805986,
+          "norm_b": 31.5850764393443
+        }
+      }
+    },
+    {
+      "pair_id": "p019",
+      "kind": "main",
+      "group": "different_topic__same_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "same",
+      "topic_a": "dessert",
+      "topic_b": "books",
+      "attitude_a": "negative",
+      "attitude_b": "negative",
+      "sample_a": "s001",
+      "sample_b": "s023",
+      "text_a": "I hate dessert",
+      "text_b": "This book is something I hate",
+      "cosines": {
+        "minilm": 0.36784305601530687,
+        "siebert": 0.9898190094927137
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.36784310719479346,
+          "norm_a": 1.0000000741809416,
+          "norm_b": 1.000000064953083
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 1008.7480011059494,
+          "norm_a": 31.94273357805986,
+          "norm_b": 31.904711199065932
+        }
+      }
+    },
+    {
+      "pair_id": "p020",
+      "kind": "main",
+      "group": "different_topic__same_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "same",
+      "topic_a": "film",
+      "topic_b": "dessert",
+      "attitude_a": "positive",
+      "attitude_b": "positive",
+      "sample_a": "s005",
+      "sample_b": "s002",
+      "text_a": "I love this film",
+      "text_b": "Dessert is something I love",
+      "cosines": {
+        "minilm": 0.25672308622975504,
+        "siebert": 0.9903726010302072
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.2567230937387246,
+          "norm_a": 1.0000000164237184,
+          "norm_b": 1.0000000128255775
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 987.9985016476794,
+          "norm_a": 31.584022174938994,
+          "norm_b": 31.585680142420564
+        }
+      }
+    },
+    {
+      "pair_id": "p021",
+      "kind": "main",
+      "group": "different_topic__opposite_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "opposite",
+      "topic_a": "film",
+      "topic_b": "dessert",
+      "attitude_a": "positive",
+      "attitude_b": "negative",
+      "sample_a": "s005",
+      "sample_b": "s003",
+      "text_a": "I love this film",
+      "text_b": "Dessert is something I hate",
+      "cosines": {
+        "minilm": 0.13478692012515434,
+        "siebert": -0.6835102665159031
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.13478692530431874,
+          "norm_a": 1.0000000164237184,
+          "norm_b": 1.0000000220011105
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -690.2791097806032,
+          "norm_a": 31.584022174938994,
+          "norm_b": 31.975125097441225
+        }
+      }
+    },
+    {
+      "pair_id": "p022",
+      "kind": "main",
+      "group": "same_topic__same_attitude",
+      "topic_relation": "same",
+      "attitude_relation": "same",
+      "topic_a": "film",
+      "topic_b": "film",
+      "attitude_a": "positive",
+      "attitude_b": "positive",
+      "sample_a": "s005",
+      "sample_b": "s007",
+      "text_a": "I love this film",
+      "text_b": "This film is something I love",
+      "cosines": {
+        "minilm": 0.7715230495673691,
+        "siebert": 0.9994995040075128
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.7715230731776151,
+          "norm_a": 1.0000000164237184,
+          "norm_b": 1.000000014178408
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 997.0746303192674,
+          "norm_a": 31.584022174938994,
+          "norm_b": 31.584764807314865
+        }
+      }
+    },
+    {
+      "pair_id": "p023",
+      "kind": "main",
+      "group": "same_topic__opposite_attitude",
+      "topic_relation": "same",
+      "attitude_relation": "opposite",
+      "topic_a": "film",
+      "topic_b": "film",
+      "attitude_a": "positive",
+      "attitude_b": "negative",
+      "sample_a": "s005",
+      "sample_b": "s008",
+      "text_a": "I love this film",
+      "text_b": "This film is something I hate",
+      "cosines": {
+        "minilm": 0.6209594622505216,
+        "siebert": -0.6181843348483675
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.6209595160603951,
+          "norm_a": 1.0000000164237184,
+          "norm_b": 1.0000000702322973
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -622.8717542171545,
+          "norm_a": 31.584022174938994,
+          "norm_b": 31.901654377816584
+        }
+      }
+    },
+    {
+      "pair_id": "p024",
+      "kind": "main",
+      "group": "different_topic__same_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "same",
+      "topic_a": "film",
+      "topic_b": "service",
+      "attitude_a": "positive",
+      "attitude_b": "positive",
+      "sample_a": "s005",
+      "sample_b": "s012",
+      "text_a": "I love this film",
+      "text_b": "The service is something I love",
+      "cosines": {
+        "minilm": 0.29343198970329115,
+        "siebert": 0.9994901949190502
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.293432011562737,
+          "norm_a": 1.0000000164237184,
+          "norm_b": 1.0000000580720638
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 997.0643372251384,
+          "norm_a": 31.584022174938994,
+          "norm_b": 31.58473292082002
+        }
+      }
+    },
+    {
+      "pair_id": "p025",
+      "kind": "main",
+      "group": "different_topic__opposite_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "opposite",
+      "topic_a": "film",
+      "topic_b": "service",
+      "attitude_a": "positive",
+      "attitude_b": "negative",
+      "sample_a": "s005",
+      "sample_b": "s013",
+      "text_a": "I love this film",
+      "text_b": "The service is something I hate",
+      "cosines": {
+        "minilm": 0.12277472601016627,
+        "siebert": -0.6138239770943325
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.12277472689036667,
+          "norm_a": 1.0000000164237184,
+          "norm_b": 0.9999999907455129
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -618.4208582562076,
+          "norm_a": 31.584022174938994,
+          "norm_b": 31.898689739322478
+        }
+      }
+    },
+    {
+      "pair_id": "p026",
+      "kind": "main",
+      "group": "different_topic__same_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "same",
+      "topic_a": "film",
+      "topic_b": "music",
+      "attitude_a": "positive",
+      "attitude_b": "positive",
+      "sample_a": "s005",
+      "sample_b": "s017",
+      "text_a": "I love this film",
+      "text_b": "This music is something I love",
+      "cosines": {
+        "minilm": 0.4907803334560144,
+        "siebert": 0.9996617979658333
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.49078033895317785,
+          "norm_a": 1.0000000164237184,
+          "norm_b": 0.999999994777145
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 997.2318845381812,
+          "norm_a": 31.584022174938994,
+          "norm_b": 31.58461765785477
+        }
+      }
+    },
+    {
+      "pair_id": "p027",
+      "kind": "main",
+      "group": "different_topic__opposite_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "opposite",
+      "topic_a": "film",
+      "topic_b": "music",
+      "attitude_a": "positive",
+      "attitude_b": "negative",
+      "sample_a": "s005",
+      "sample_b": "s018",
+      "text_a": "I love this film",
+      "text_b": "This music is something I hate",
+      "cosines": {
+        "minilm": 0.3384265139832842,
+        "siebert": -0.6183924386895663
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.3384265151533602,
+          "norm_a": 1.0000000164237184,
+          "norm_b": 0.9999999870336822
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -623.0847284465564,
+          "norm_a": 31.584022174938994,
+          "norm_b": 31.9018229495468
+        }
+      }
+    },
+    {
+      "pair_id": "p028",
+      "kind": "main",
+      "group": "different_topic__same_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "same",
+      "topic_a": "film",
+      "topic_b": "books",
+      "attitude_a": "positive",
+      "attitude_b": "positive",
+      "sample_a": "s005",
+      "sample_b": "s022",
+      "text_a": "I love this film",
+      "text_b": "This book is something I love",
+      "cosines": {
+        "minilm": 0.5170602655540543,
+        "siebert": 0.9989096853835104
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.517060304600823,
+          "norm_a": 1.0000000164237184,
+          "norm_b": 1.0000000590931426
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 996.496074508518,
+          "norm_a": 31.584022174938994,
+          "norm_b": 31.5850764393443
+        }
+      }
+    },
+    {
+      "pair_id": "p029",
+      "kind": "main",
+      "group": "different_topic__opposite_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "opposite",
+      "topic_a": "film",
+      "topic_b": "books",
+      "attitude_a": "positive",
+      "attitude_b": "negative",
+      "sample_a": "s005",
+      "sample_b": "s023",
+      "text_a": "I love this film",
+      "text_b": "This book is something I hate",
+      "cosines": {
+        "minilm": 0.38598981787101677,
+        "siebert": -0.6219438897337491
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.38598984928163393,
+          "norm_a": 1.0000000164237184,
+          "norm_b": 1.000000064953083
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -626.7198627867799,
+          "norm_a": 31.584022174938994,
+          "norm_b": 31.904711199065932
+        }
+      }
+    },
+    {
+      "pair_id": "p030",
+      "kind": "main",
+      "group": "different_topic__opposite_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "opposite",
+      "topic_a": "film",
+      "topic_b": "dessert",
+      "attitude_a": "negative",
+      "attitude_b": "positive",
+      "sample_a": "s006",
+      "sample_b": "s002",
+      "text_a": "I hate this film",
+      "text_b": "Dessert is something I love",
+      "cosines": {
+        "minilm": 0.16166550965011722,
+        "siebert": -0.6138969274507563
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.16166550635040697,
+          "norm_a": 0.9999999667636981,
+          "norm_b": 1.0000000128255775
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -618.3505999011207,
+          "norm_a": 31.88960160146314,
+          "norm_b": 31.585680142420564
+        }
+      }
+    },
+    {
+      "pair_id": "p031",
+      "kind": "main",
+      "group": "different_topic__same_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "same",
+      "topic_a": "film",
+      "topic_b": "dessert",
+      "attitude_a": "negative",
+      "attitude_b": "negative",
+      "sample_a": "s006",
+      "sample_b": "s003",
+      "text_a": "I hate this film",
+      "text_b": "Dessert is something I hate",
+      "cosines": {
+        "minilm": 0.3509336981824723,
+        "siebert": 0.9503886836680511
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.3509336942396647,
+          "norm_a": 0.9999999667636981,
+          "norm_b": 1.0000000220011105
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 969.0866311193648,
+          "norm_a": 31.88960160146314,
+          "norm_b": 31.975125097441225
+        }
+      }
+    },
+    {
+      "pair_id": "p032",
+      "kind": "main",
+      "group": "same_topic__opposite_attitude",
+      "topic_relation": "same",
+      "attitude_relation": "opposite",
+      "topic_a": "film",
+      "topic_b": "film",
+      "attitude_a": "negative",
+      "attitude_b": "positive",
+      "sample_a": "s006",
+      "sample_b": "s007",
+      "text_a": "I hate this film",
+      "text_b": "This film is something I love",
+      "cosines": {
+        "minilm": 0.5792582494511905,
+        "siebert": -0.6059494643538802
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.579258238411748,
+          "norm_a": 0.9999999667636981,
+          "norm_b": 1.000000014178408
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -610.3277924322125,
+          "norm_a": 31.88960160146314,
+          "norm_b": 31.584764807314865
+        }
+      }
+    },
+    {
+      "pair_id": "p033",
+      "kind": "main",
+      "group": "same_topic__same_attitude",
+      "topic_relation": "same",
+      "attitude_relation": "same",
+      "topic_a": "film",
+      "topic_b": "film",
+      "attitude_a": "negative",
+      "attitude_b": "negative",
+      "sample_a": "s006",
+      "sample_b": "s008",
+      "text_a": "I hate this film",
+      "text_b": "This film is something I hate",
+      "cosines": {
+        "minilm": 0.8858933585974802,
+        "siebert": 0.998890617987687
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.8858933913719846,
+          "norm_a": 0.9999999667636981,
+          "norm_b": 1.0000000702322973
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 1016.2024397703299,
+          "norm_a": 31.88960160146314,
+          "norm_b": 31.901654377816584
+        }
+      }
+    },
+    {
+      "pair_id": "p034",
+      "kind": "main",
+      "group": "different_topic__opposite_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "opposite",
+      "topic_a": "film",
+      "topic_b": "service",
+      "attitude_a": "negative",
+      "attitude_b": "positive",
+      "sample_a": "s006",
+      "sample_b": "s012",
+      "text_a": "I hate this film",
+      "text_b": "The service is something I love",
+      "cosines": {
+        "minilm": 0.19010992479856356,
+        "siebert": -0.6059686797175398
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.190109929520088,
+          "norm_a": 0.9999999667636981,
+          "norm_b": 1.0000000580720638
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -610.3465304599498,
+          "norm_a": 31.88960160146314,
+          "norm_b": 31.58473292082002
+        }
+      }
+    },
+    {
+      "pair_id": "p035",
+      "kind": "main",
+      "group": "different_topic__same_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "same",
+      "topic_a": "film",
+      "topic_b": "service",
+      "attitude_a": "negative",
+      "attitude_b": "negative",
+      "sample_a": "s006",
+      "sample_b": "s013",
+      "text_a": "I hate this film",
+      "text_b": "The service is something I hate",
+      "cosines": {
+        "minilm": 0.3816341842499156,
+        "siebert": 0.9993685342553421
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.3816341680339781,
+          "norm_a": 0.9999999667636981,
+          "norm_b": 0.9999999907455129
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 1016.5941573870381,
+          "norm_a": 31.88960160146314,
+          "norm_b": 31.898689739322478
+        }
+      }
+    },
+    {
+      "pair_id": "p036",
+      "kind": "main",
+      "group": "different_topic__opposite_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "opposite",
+      "topic_a": "film",
+      "topic_b": "music",
+      "attitude_a": "negative",
+      "attitude_b": "positive",
+      "sample_a": "s006",
+      "sample_b": "s017",
+      "text_a": "I hate this film",
+      "text_b": "This music is something I love",
+      "cosines": {
+        "minilm": 0.26135893218797046,
+        "siebert": -0.6052627737947714
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.26135892213632633,
+          "norm_a": 0.9999999667636981,
+          "norm_b": 0.999999994777145
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -609.6332999265264,
+          "norm_a": 31.88960160146314,
+          "norm_b": 31.58461765785477
+        }
+      }
+    },
+    {
+      "pair_id": "p037",
+      "kind": "main",
+      "group": "different_topic__same_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "same",
+      "topic_a": "film",
+      "topic_b": "music",
+      "attitude_a": "negative",
+      "attitude_b": "negative",
+      "sample_a": "s006",
+      "sample_b": "s018",
+      "text_a": "I hate this film",
+      "text_b": "This music is something I hate",
+      "cosines": {
+        "minilm": 0.5412116396734129,
+        "siebert": 0.9988731943127342
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.5412116146680176,
+          "norm_a": 0.9999999667636981,
+          "norm_b": 0.9999999870336822
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 1016.1900837527859,
+          "norm_a": 31.88960160146314,
+          "norm_b": 31.9018229495468
+        }
+      }
+    },
+    {
+      "pair_id": "p038",
+      "kind": "main",
+      "group": "different_topic__opposite_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "opposite",
+      "topic_a": "film",
+      "topic_b": "books",
+      "attitude_a": "negative",
+      "attitude_b": "positive",
+      "sample_a": "s006",
+      "sample_b": "s022",
+      "text_a": "I hate this film",
+      "text_b": "This book is something I love",
+      "cosines": {
+        "minilm": 0.3160118208476836,
+        "siebert": -0.6076799198667077
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.31601182901875025,
+          "norm_a": 0.9999999667636981,
+          "norm_b": 1.0000000590931426
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -612.0767904806474,
+          "norm_a": 31.88960160146314,
+          "norm_b": 31.5850764393443
+        }
+      }
+    },
+    {
+      "pair_id": "p039",
+      "kind": "main",
+      "group": "different_topic__same_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "same",
+      "topic_a": "film",
+      "topic_b": "books",
+      "attitude_a": "negative",
+      "attitude_b": "negative",
+      "sample_a": "s006",
+      "sample_b": "s023",
+      "text_a": "I hate this film",
+      "text_b": "This book is something I hate",
+      "cosines": {
+        "minilm": 0.6042395309620928,
+        "siebert": 0.9982736623345067
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.6042395501266243,
+          "norm_a": 0.9999999667636981,
+          "norm_b": 1.000000064953083
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 1015.6721041557911,
+          "norm_a": 31.88960160146314,
+          "norm_b": 31.904711199065932
+        }
+      }
+    },
+    {
+      "pair_id": "p040",
+      "kind": "main",
+      "group": "different_topic__same_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "same",
+      "topic_a": "service",
+      "topic_b": "dessert",
+      "attitude_a": "positive",
+      "attitude_b": "positive",
+      "sample_a": "s010",
+      "sample_b": "s002",
+      "text_a": "I love the service",
+      "text_b": "Dessert is something I love",
+      "cosines": {
+        "minilm": 0.2770143015746583,
+        "siebert": 0.9913376918500624
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.27701428776237264,
+          "norm_a": 0.9999999373131505,
+          "norm_b": 1.0000000128255775
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 988.9632306438341,
+          "norm_a": 31.58408450459098,
+          "norm_b": 31.585680142420564
+        }
+      }
+    },
+    {
+      "pair_id": "p041",
+      "kind": "main",
+      "group": "different_topic__opposite_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "opposite",
+      "topic_a": "service",
+      "topic_b": "dessert",
+      "attitude_a": "positive",
+      "attitude_b": "negative",
+      "sample_a": "s010",
+      "sample_b": "s003",
+      "text_a": "I love the service",
+      "text_b": "Dessert is something I hate",
+      "cosines": {
+        "minilm": 0.1916914255142306,
+        "siebert": -0.6840251386390581
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.19169141771512305,
+          "norm_a": 0.9999999373131505,
+          "norm_b": 1.0000000220011105
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -690.8004439743702,
+          "norm_a": 31.58408450459098,
+          "norm_b": 31.975125097441225
+        }
+      }
+    },
+    {
+      "pair_id": "p042",
+      "kind": "main",
+      "group": "different_topic__same_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "same",
+      "topic_a": "service",
+      "topic_b": "film",
+      "attitude_a": "positive",
+      "attitude_b": "positive",
+      "sample_a": "s010",
+      "sample_b": "s007",
+      "text_a": "I love the service",
+      "text_b": "This film is something I love",
+      "cosines": {
+        "minilm": 0.31207431755580606,
+        "siebert": 0.9997073810793401
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.312074302417567,
+          "norm_a": 0.9999999373131505,
+          "norm_b": 1.000000014178408
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 997.2839711543678,
+          "norm_a": 31.58408450459098,
+          "norm_b": 31.584764807314865
+        }
+      }
+    },
+    {
+      "pair_id": "p043",
+      "kind": "main",
+      "group": "different_topic__opposite_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "opposite",
+      "topic_a": "service",
+      "topic_b": "film",
+      "attitude_a": "positive",
+      "attitude_b": "negative",
+      "sample_a": "s010",
+      "sample_b": "s008",
+      "text_a": "I love the service",
+      "text_b": "This film is something I hate",
+      "cosines": {
+        "minilm": 0.21736101901892935,
+        "siebert": -0.6191130913249402
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.2173610206590146,
+          "norm_a": 0.9999999373131505,
+          "norm_b": 1.0000000702322973
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -623.8087841010165,
+          "norm_a": 31.58408450459098,
+          "norm_b": 31.901654377816584
+        }
+      }
+    },
+    {
+      "pair_id": "p044",
+      "kind": "main",
+      "group": "same_topic__same_attitude",
+      "topic_relation": "same",
+      "attitude_relation": "same",
+      "topic_a": "service",
+      "topic_b": "service",
+      "attitude_a": "positive",
+      "attitude_b": "positive",
+      "sample_a": "s010",
+      "sample_b": "s012",
+      "text_a": "I love the service",
+      "text_b": "The service is something I love",
+      "cosines": {
+        "minilm": 0.8870603351319429,
+        "siebert": 0.9997072065146152
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.8870603310383464,
+          "norm_a": 0.9999999373131505,
+          "norm_b": 1.0000000580720638
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 997.2827902019349,
+          "norm_a": 31.58408450459098,
+          "norm_b": 31.58473292082002
+        }
+      }
+    },
+    {
+      "pair_id": "p045",
+      "kind": "main",
+      "group": "same_topic__opposite_attitude",
+      "topic_relation": "same",
+      "attitude_relation": "opposite",
+      "topic_a": "service",
+      "topic_b": "service",
+      "attitude_a": "positive",
+      "attitude_b": "negative",
+      "sample_a": "s010",
+      "sample_b": "s013",
+      "text_a": "I love the service",
+      "text_b": "The service is something I hate",
+      "cosines": {
+        "minilm": 0.7126740470703667,
+        "siebert": -0.6147789044828217
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.7126739957996436,
+          "norm_a": 0.9999999373131505,
+          "norm_b": 0.9999999907455129
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -619.3841593478713,
+          "norm_a": 31.58408450459098,
+          "norm_b": 31.898689739322478
+        }
+      }
+    },
+    {
+      "pair_id": "p046",
+      "kind": "main",
+      "group": "different_topic__same_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "same",
+      "topic_a": "service",
+      "topic_b": "music",
+      "attitude_a": "positive",
+      "attitude_b": "positive",
+      "sample_a": "s010",
+      "sample_b": "s017",
+      "text_a": "I love the service",
+      "text_b": "This music is something I love",
+      "cosines": {
+        "minilm": 0.3632684396751099,
+        "siebert": 0.9998293197551765
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.36326841500565765,
+          "norm_a": 0.9999999373131505,
+          "norm_b": 0.999999994777145
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 997.4009674485785,
+          "norm_a": 31.58408450459098,
+          "norm_b": 31.58461765785477
+        }
+      }
+    },
+    {
+      "pair_id": "p047",
+      "kind": "main",
+      "group": "different_topic__opposite_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "opposite",
+      "topic_a": "service",
+      "topic_b": "music",
+      "attitude_a": "positive",
+      "attitude_b": "negative",
+      "sample_a": "s010",
+      "sample_b": "s018",
+      "text_a": "I love the service",
+      "text_b": "This music is something I hate",
+      "cosines": {
+        "minilm": 0.28371071195450165,
+        "siebert": -0.6193204474775491
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.28371069049088793,
+          "norm_a": 0.9999999373131505,
+          "norm_b": 0.9999999870336822
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -624.0210103321332,
+          "norm_a": 31.58408450459098,
+          "norm_b": 31.9018229495468
+        }
+      }
+    },
+    {
+      "pair_id": "p048",
+      "kind": "main",
+      "group": "different_topic__same_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "same",
+      "topic_a": "service",
+      "topic_b": "books",
+      "attitude_a": "positive",
+      "attitude_b": "positive",
+      "sample_a": "s010",
+      "sample_b": "s022",
+      "text_a": "I love the service",
+      "text_b": "This book is something I love",
+      "cosines": {
+        "minilm": 0.3441371460709035,
+        "siebert": 0.9992299870590875
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.34413714483417424,
+          "norm_a": 0.9999999373131505,
+          "norm_b": 1.0000000590931426
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 996.8175694275714,
+          "norm_a": 31.58408450459098,
+          "norm_b": 31.5850764393443
+        }
+      }
+    },
+    {
+      "pair_id": "p049",
+      "kind": "main",
+      "group": "different_topic__opposite_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "opposite",
+      "topic_a": "service",
+      "topic_b": "books",
+      "attitude_a": "positive",
+      "attitude_b": "negative",
+      "sample_a": "s010",
+      "sample_b": "s023",
+      "text_a": "I love the service",
+      "text_b": "This book is something I hate",
+      "cosines": {
+        "minilm": 0.2499686833296448,
+        "siebert": -0.6228508352960117
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.2499686838961312,
+          "norm_a": 0.9999999373131505,
+          "norm_b": 1.000000064953083
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -627.6350114872646,
+          "norm_a": 31.58408450459098,
+          "norm_b": 31.904711199065932
+        }
+      }
+    },
+    {
+      "pair_id": "p050",
+      "kind": "main",
+      "group": "different_topic__opposite_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "opposite",
+      "topic_a": "service",
+      "topic_b": "dessert",
+      "attitude_a": "negative",
+      "attitude_b": "positive",
+      "sample_a": "s011",
+      "sample_b": "s002",
+      "text_a": "I hate the service",
+      "text_b": "Dessert is something I love",
+      "cosines": {
+        "minilm": 0.16642943935491367,
+        "siebert": -0.6131251446863774
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.1664294398554263,
+          "norm_a": 0.9999999901817791,
+          "norm_b": 1.0000000128255775
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -617.5655770710312,
+          "norm_a": 31.889207045023582,
+          "norm_b": 31.585680142420564
+        }
+      }
+    },
+    {
+      "pair_id": "p051",
+      "kind": "main",
+      "group": "different_topic__same_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "same",
+      "topic_a": "service",
+      "topic_b": "dessert",
+      "attitude_a": "negative",
+      "attitude_b": "negative",
+      "sample_a": "s011",
+      "sample_b": "s003",
+      "text_a": "I hate the service",
+      "text_b": "Dessert is something I hate",
+      "cosines": {
+        "minilm": 0.3870101617030014,
+        "siebert": 0.9500146340569235
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.38701016641790337,
+          "norm_a": 0.9999999901817791,
+          "norm_b": 1.0000000220011105
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 968.6932370794352,
+          "norm_a": 31.889207045023582,
+          "norm_b": 31.975125097441225
+        }
+      }
+    },
+    {
+      "pair_id": "p052",
+      "kind": "main",
+      "group": "different_topic__opposite_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "opposite",
+      "topic_a": "service",
+      "topic_b": "film",
+      "attitude_a": "negative",
+      "attitude_b": "positive",
+      "sample_a": "s011",
+      "sample_b": "s007",
+      "text_a": "I hate the service",
+      "text_b": "This film is something I love",
+      "cosines": {
+        "minilm": 0.12877054208969962,
+        "siebert": -0.605111139030814
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.12877054265116325,
+          "norm_a": 0.9999999901817791,
+          "norm_b": 1.000000014178408
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -609.4758688555943,
+          "norm_a": 31.889207045023582,
+          "norm_b": 31.584764807314865
+        }
+      }
+    },
+    {
+      "pair_id": "p053",
+      "kind": "main",
+      "group": "different_topic__same_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "same",
+      "topic_a": "service",
+      "topic_b": "film",
+      "attitude_a": "negative",
+      "attitude_b": "negative",
+      "sample_a": "s011",
+      "sample_b": "s008",
+      "text_a": "I hate the service",
+      "text_b": "This film is something I hate",
+      "cosines": {
+        "minilm": 0.42058235516187625,
+        "siebert": 0.9988198893332774
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.4205823805709705,
+          "norm_a": 0.9999999901817791,
+          "norm_b": 1.0000000702322973
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 1016.1179131650671,
+          "norm_a": 31.889207045023582,
+          "norm_b": 31.901654377816584
+        }
+      }
+    },
+    {
+      "pair_id": "p054",
+      "kind": "main",
+      "group": "same_topic__opposite_attitude",
+      "topic_relation": "same",
+      "attitude_relation": "opposite",
+      "topic_a": "service",
+      "topic_b": "service",
+      "attitude_a": "negative",
+      "attitude_b": "positive",
+      "sample_a": "s011",
+      "sample_b": "s012",
+      "text_a": "I hate the service",
+      "text_b": "The service is something I love",
+      "cosines": {
+        "minilm": 0.6866532143918092,
+        "siebert": -0.6051311634896296
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.6866532475254651,
+          "norm_a": 0.9999999901817791,
+          "norm_b": 1.0000000580720638
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -609.4954224343535,
+          "norm_a": 31.889207045023582,
+          "norm_b": 31.58473292082002
+        }
+      }
+    },
+    {
+      "pair_id": "p055",
+      "kind": "main",
+      "group": "same_topic__same_attitude",
+      "topic_relation": "same",
+      "attitude_relation": "same",
+      "topic_a": "service",
+      "topic_b": "service",
+      "attitude_a": "negative",
+      "attitude_b": "negative",
+      "sample_a": "s011",
+      "sample_b": "s013",
+      "text_a": "I hate the service",
+      "text_b": "The service is something I hate",
+      "cosines": {
+        "minilm": 0.9306913541160045,
+        "siebert": 0.9993353039275352
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.9306913363652002,
+          "norm_a": 0.9999999901817791,
+          "norm_b": 0.9999999907455129
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 1016.5477768167442,
+          "norm_a": 31.889207045023582,
+          "norm_b": 31.898689739322478
+        }
+      }
+    },
+    {
+      "pair_id": "p056",
+      "kind": "main",
+      "group": "different_topic__opposite_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "opposite",
+      "topic_a": "service",
+      "topic_b": "music",
+      "attitude_a": "negative",
+      "attitude_b": "positive",
+      "sample_a": "s011",
+      "sample_b": "s017",
+      "text_a": "I hate the service",
+      "text_b": "This music is something I love",
+      "cosines": {
+        "minilm": 0.1681710280766524,
+        "siebert": -0.6044203506329942
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.1681710255471792,
+          "norm_a": 0.9999999901817791,
+          "norm_b": 0.999999994777145
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -608.7772614987716,
+          "norm_a": 31.889207045023582,
+          "norm_b": 31.58461765785477
+        }
+      }
+    },
+    {
+      "pair_id": "p057",
+      "kind": "main",
+      "group": "different_topic__same_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "same",
+      "topic_a": "service",
+      "topic_b": "music",
+      "attitude_a": "negative",
+      "attitude_b": "negative",
+      "sample_a": "s011",
+      "sample_b": "s018",
+      "text_a": "I hate the service",
+      "text_b": "This music is something I hate",
+      "cosines": {
+        "minilm": 0.4595753730966529,
+        "siebert": 0.9988053974291041
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.4595753626254401,
+          "norm_a": 0.9999999901817791,
+          "norm_b": 0.9999999870336822
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 1016.1085394804877,
+          "norm_a": 31.889207045023582,
+          "norm_b": 31.9018229495468
+        }
+      }
+    },
+    {
+      "pair_id": "p058",
+      "kind": "main",
+      "group": "different_topic__opposite_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "opposite",
+      "topic_a": "service",
+      "topic_b": "books",
+      "attitude_a": "negative",
+      "attitude_b": "positive",
+      "sample_a": "s011",
+      "sample_b": "s022",
+      "text_a": "I hate the service",
+      "text_b": "This book is something I love",
+      "cosines": {
+        "minilm": 0.1371775560607363,
+        "siebert": -0.6068521829679123
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.13717756282014956,
+          "norm_a": 0.9999999901817791,
+          "norm_b": 1.0000000590931426
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -611.2355018383033,
+          "norm_a": 31.889207045023582,
+          "norm_b": 31.5850764393443
+        }
+      }
+    },
+    {
+      "pair_id": "p059",
+      "kind": "main",
+      "group": "different_topic__same_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "same",
+      "topic_a": "service",
+      "topic_b": "books",
+      "attitude_a": "negative",
+      "attitude_b": "negative",
+      "sample_a": "s011",
+      "sample_b": "s023",
+      "text_a": "I hate the service",
+      "text_b": "This book is something I hate",
+      "cosines": {
+        "minilm": 0.4065162542728534,
+        "siebert": 0.9981849761373863
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.4065162766860707,
+          "norm_a": 0.9999999901817791,
+          "norm_b": 1.000000064953083
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 1015.5693069273258,
+          "norm_a": 31.889207045023582,
+          "norm_b": 31.904711199065932
+        }
+      }
+    },
+    {
+      "pair_id": "p060",
+      "kind": "main",
+      "group": "different_topic__same_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "same",
+      "topic_a": "music",
+      "topic_b": "dessert",
+      "attitude_a": "positive",
+      "attitude_b": "positive",
+      "sample_a": "s015",
+      "sample_b": "s002",
+      "text_a": "I love this music",
+      "text_b": "Dessert is something I love",
+      "cosines": {
+        "minilm": 0.2700561169737844,
+        "siebert": 0.9914047383236106
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.27005611412262104,
+          "norm_a": 0.9999999766167529,
+          "norm_b": 1.0000000128255775
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 989.0337289117106,
+          "norm_a": 31.58419986393192,
+          "norm_b": 31.585680142420564
+        }
+      }
+    },
+    {
+      "pair_id": "p061",
+      "kind": "main",
+      "group": "different_topic__opposite_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "opposite",
+      "topic_a": "music",
+      "topic_b": "dessert",
+      "attitude_a": "positive",
+      "attitude_b": "negative",
+      "sample_a": "s015",
+      "sample_b": "s003",
+      "text_a": "I love this music",
+      "text_b": "Dessert is something I hate",
+      "cosines": {
+        "minilm": 0.15158648235278663,
+        "siebert": -0.6841775694414435
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.1515864821432733,
+          "norm_a": 0.9999999766167529,
+          "norm_b": 1.0000000220011105
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -690.9569082894193,
+          "norm_a": 31.58419986393192,
+          "norm_b": 31.975125097441225
+        }
+      }
+    },
+    {
+      "pair_id": "p062",
+      "kind": "main",
+      "group": "different_topic__same_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "same",
+      "topic_a": "music",
+      "topic_b": "film",
+      "attitude_a": "positive",
+      "attitude_b": "positive",
+      "sample_a": "s015",
+      "sample_b": "s007",
+      "text_a": "I love this music",
+      "text_b": "This film is something I love",
+      "cosines": {
+        "minilm": 0.47311355070823435,
+        "siebert": 0.9997200961107814
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.4731135463533001,
+          "norm_a": 0.9999999766167529,
+          "norm_b": 1.000000014178408
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 997.3002979408512,
+          "norm_a": 31.58419986393192,
+          "norm_b": 31.584764807314865
+        }
+      }
+    },
+    {
+      "pair_id": "p063",
+      "kind": "main",
+      "group": "different_topic__opposite_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "opposite",
+      "topic_a": "music",
+      "topic_b": "film",
+      "attitude_a": "positive",
+      "attitude_b": "negative",
+      "sample_a": "s015",
+      "sample_b": "s008",
+      "text_a": "I love this music",
+      "text_b": "This film is something I hate",
+      "cosines": {
+        "minilm": 0.3271686809133421,
+        "siebert": -0.6193086995198801
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.32716869624088357,
+          "norm_a": 0.9999999766167529,
+          "norm_b": 1.0000000702322973
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -624.0081550469213,
+          "norm_a": 31.58419986393192,
+          "norm_b": 31.901654377816584
+        }
+      }
+    },
+    {
+      "pair_id": "p064",
+      "kind": "main",
+      "group": "different_topic__same_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "same",
+      "topic_a": "music",
+      "topic_b": "service",
+      "attitude_a": "positive",
+      "attitude_b": "positive",
+      "sample_a": "s015",
+      "sample_b": "s012",
+      "text_a": "I love this music",
+      "text_b": "The service is something I love",
+      "cosines": {
+        "minilm": 0.32672472915571493,
+        "siebert": 0.9997136831247603
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.32672474048940875,
+          "norm_a": 0.9999999766167529,
+          "norm_b": 1.0000000580720638
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 997.2928936562331,
+          "norm_a": 31.58419986393192,
+          "norm_b": 31.58473292082002
+        }
+      }
+    },
+    {
+      "pair_id": "p065",
+      "kind": "main",
+      "group": "different_topic__opposite_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "opposite",
+      "topic_a": "music",
+      "topic_b": "service",
+      "attitude_a": "positive",
+      "attitude_b": "negative",
+      "sample_a": "s015",
+      "sample_b": "s013",
+      "text_a": "I love this music",
+      "text_b": "The service is something I hate",
+      "cosines": {
+        "minilm": 0.18314900993235053,
+        "siebert": -0.6149765873120852
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.18314900395478187,
+          "norm_a": 0.9999999766167529,
+          "norm_b": 0.9999999907455129
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -619.5855859999928,
+          "norm_a": 31.58419986393192,
+          "norm_b": 31.898689739322478
+        }
+      }
+    },
+    {
+      "pair_id": "p066",
+      "kind": "main",
+      "group": "same_topic__same_attitude",
+      "topic_relation": "same",
+      "attitude_relation": "same",
+      "topic_a": "music",
+      "topic_b": "music",
+      "attitude_a": "positive",
+      "attitude_b": "positive",
+      "sample_a": "s015",
+      "sample_b": "s017",
+      "text_a": "I love this music",
+      "text_b": "This music is something I love",
+      "cosines": {
+        "minilm": 0.794683026287567,
+        "siebert": 0.9998375272580712
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.7946830035547833,
+          "norm_a": 0.9999999766167529,
+          "norm_b": 0.999999994777145
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 997.4127980060566,
+          "norm_a": 31.58419986393192,
+          "norm_b": 31.58461765785477
+        }
+      }
+    },
+    {
+      "pair_id": "p067",
+      "kind": "main",
+      "group": "same_topic__opposite_attitude",
+      "topic_relation": "same",
+      "attitude_relation": "opposite",
+      "topic_a": "music",
+      "topic_b": "music",
+      "attitude_a": "positive",
+      "attitude_b": "negative",
+      "sample_a": "s015",
+      "sample_b": "s018",
+      "text_a": "I love this music",
+      "text_b": "This music is something I hate",
+      "cosines": {
+        "minilm": 0.646313479773311,
+        "siebert": -0.6195154374569551
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.6463134562800974,
+          "norm_a": 0.9999999766167529,
+          "norm_b": 0.9999999870336822
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -624.219760184656,
+          "norm_a": 31.58419986393192,
+          "norm_b": 31.9018229495468
+        }
+      }
+    },
+    {
+      "pair_id": "p068",
+      "kind": "main",
+      "group": "different_topic__same_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "same",
+      "topic_a": "music",
+      "topic_b": "books",
+      "attitude_a": "positive",
+      "attitude_b": "positive",
+      "sample_a": "s015",
+      "sample_b": "s022",
+      "text_a": "I love this music",
+      "text_b": "This book is something I love",
+      "cosines": {
+        "minilm": 0.42894229694961017,
+        "siebert": 0.9992504048769604
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.4289423122670942,
+          "norm_a": 0.9999999766167529,
+          "norm_b": 1.0000000590931426
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 996.8415788535348,
+          "norm_a": 31.58419986393192,
+          "norm_b": 31.5850764393443
+        }
+      }
+    },
+    {
+      "pair_id": "p069",
+      "kind": "main",
+      "group": "different_topic__opposite_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "opposite",
+      "topic_a": "music",
+      "topic_b": "books",
+      "attitude_a": "positive",
+      "attitude_b": "negative",
+      "sample_a": "s015",
+      "sample_b": "s023",
+      "text_a": "I love this music",
+      "text_b": "This book is something I hate",
+      "cosines": {
+        "minilm": 0.29881711744149675,
+        "siebert": -0.6230449929735714
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.2988171298632748,
+          "norm_a": 0.9999999766167529,
+          "norm_b": 1.000000064953083
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -627.8329536294337,
+          "norm_a": 31.58419986393192,
+          "norm_b": 31.904711199065932
+        }
+      }
+    },
+    {
+      "pair_id": "p070",
+      "kind": "main",
+      "group": "different_topic__opposite_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "opposite",
+      "topic_a": "music",
+      "topic_b": "dessert",
+      "attitude_a": "negative",
+      "attitude_b": "positive",
+      "sample_a": "s016",
+      "sample_b": "s002",
+      "text_a": "I hate this music",
+      "text_b": "Dessert is something I love",
+      "cosines": {
+        "minilm": 0.23628819706021043,
+        "siebert": -0.6119177431547896
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.2362882028995215,
+          "norm_a": 1.0000000118870873,
+          "norm_b": 1.0000000128255775
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -616.3316147222678,
+          "norm_a": 31.888285241946267,
+          "norm_b": 31.585680142420564
+        }
+      }
+    },
+    {
+      "pair_id": "p071",
+      "kind": "main",
+      "group": "different_topic__same_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "same",
+      "topic_a": "music",
+      "topic_b": "dessert",
+      "attitude_a": "negative",
+      "attitude_b": "negative",
+      "sample_a": "s016",
+      "sample_b": "s003",
+      "text_a": "I hate this music",
+      "text_b": "Dessert is something I hate",
+      "cosines": {
+        "minilm": 0.40389413322496637,
+        "siebert": 0.9485565741052335
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.40389414691221076,
+          "norm_a": 1.0000000118870873,
+          "norm_b": 1.0000000220011105
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 967.1785511647454,
+          "norm_a": 31.888285241946267,
+          "norm_b": 31.975125097441225
+        }
+      }
+    },
+    {
+      "pair_id": "p072",
+      "kind": "main",
+      "group": "different_topic__opposite_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "opposite",
+      "topic_a": "music",
+      "topic_b": "film",
+      "attitude_a": "negative",
+      "attitude_b": "positive",
+      "sample_a": "s016",
+      "sample_b": "s007",
+      "text_a": "I hate this music",
+      "text_b": "This film is something I love",
+      "cosines": {
+        "minilm": 0.3326235239611437,
+        "siebert": -0.6038629607134905
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.3326235326311407,
+          "norm_a": 1.0000000118870873,
+          "norm_b": 1.000000014178408
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -608.2011058678657,
+          "norm_a": 31.888285241946267,
+          "norm_b": 31.584764807314865
+        }
+      }
+    },
+    {
+      "pair_id": "p073",
+      "kind": "main",
+      "group": "different_topic__same_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "same",
+      "topic_a": "music",
+      "topic_b": "film",
+      "attitude_a": "negative",
+      "attitude_b": "negative",
+      "sample_a": "s016",
+      "sample_b": "s008",
+      "text_a": "I hate this music",
+      "text_b": "This film is something I hate",
+      "cosines": {
+        "minilm": 0.603048469442655,
+        "siebert": 0.9985645845863897
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.6030485189646247,
+          "norm_a": 1.0000000118870873,
+          "norm_b": 1.0000000702322973
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 1015.8288221008875,
+          "norm_a": 31.888285241946267,
+          "norm_b": 31.901654377816584
+        }
+      }
+    },
+    {
+      "pair_id": "p074",
+      "kind": "main",
+      "group": "different_topic__opposite_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "opposite",
+      "topic_a": "music",
+      "topic_b": "service",
+      "attitude_a": "negative",
+      "attitude_b": "positive",
+      "sample_a": "s016",
+      "sample_b": "s012",
+      "text_a": "I hate this music",
+      "text_b": "The service is something I love",
+      "cosines": {
+        "minilm": 0.25933541040462255,
+        "siebert": -0.6038828351872044
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.2593354285475079,
+          "norm_a": 1.0000000118870873,
+          "norm_b": 1.0000000580720638
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -608.2205090881151,
+          "norm_a": 31.888285241946267,
+          "norm_b": 31.58473292082002
+        }
+      }
+    },
+    {
+      "pair_id": "p075",
+      "kind": "main",
+      "group": "different_topic__same_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "same",
+      "topic_a": "music",
+      "topic_b": "service",
+      "attitude_a": "negative",
+      "attitude_b": "negative",
+      "sample_a": "s016",
+      "sample_b": "s013",
+      "text_a": "I hate this music",
+      "text_b": "The service is something I hate",
+      "cosines": {
+        "minilm": 0.4593240588902333,
+        "siebert": 0.9991221198123648
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.45932406009944987,
+          "norm_a": 1.0000000118870873,
+          "norm_b": 0.9999999907455129
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 1016.3015423381931,
+          "norm_a": 31.888285241946267,
+          "norm_b": 31.898689739322478
+        }
+      }
+    },
+    {
+      "pair_id": "p076",
+      "kind": "main",
+      "group": "same_topic__opposite_attitude",
+      "topic_relation": "same",
+      "attitude_relation": "opposite",
+      "topic_a": "music",
+      "topic_b": "music",
+      "attitude_a": "negative",
+      "attitude_b": "positive",
+      "sample_a": "s016",
+      "sample_b": "s017",
+      "text_a": "I hate this music",
+      "text_b": "This music is something I love",
+      "cosines": {
+        "minilm": 0.5987132032126794,
+        "siebert": -0.6031672277505048
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.5987132072026432,
+          "norm_a": 1.0000000118870873,
+          "norm_b": 0.999999994777145
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -607.4975444985002,
+          "norm_a": 31.888285241946267,
+          "norm_b": 31.58461765785477
+        }
+      }
+    },
+    {
+      "pair_id": "p077",
+      "kind": "main",
+      "group": "same_topic__same_attitude",
+      "topic_relation": "same",
+      "attitude_relation": "same",
+      "topic_a": "music",
+      "topic_b": "music",
+      "attitude_a": "negative",
+      "attitude_b": "negative",
+      "sample_a": "s016",
+      "sample_b": "s018",
+      "text_a": "I hate this music",
+      "text_b": "This music is something I hate",
+      "cosines": {
+        "minilm": 0.8906059390304571,
+        "siebert": 0.9985495907238383
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.890605938069288,
+          "norm_a": 1.0000000118870873,
+          "norm_b": 0.9999999870336822
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 1015.8189366754242,
+          "norm_a": 31.888285241946267,
+          "norm_b": 31.9018229495468
+        }
+      }
+    },
+    {
+      "pair_id": "p078",
+      "kind": "main",
+      "group": "different_topic__opposite_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "opposite",
+      "topic_a": "music",
+      "topic_b": "books",
+      "attitude_a": "negative",
+      "attitude_b": "positive",
+      "sample_a": "s016",
+      "sample_b": "s022",
+      "text_a": "I hate this music",
+      "text_b": "This book is something I love",
+      "cosines": {
+        "minilm": 0.24832176002749126,
+        "siebert": -0.6056156451186945
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.24832177765342706,
+          "norm_a": 1.0000000118870873,
+          "norm_b": 1.0000000590931426
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -609.9723997909914,
+          "norm_a": 31.888285241946267,
+          "norm_b": 31.5850764393443
+        }
+      }
+    },
+    {
+      "pair_id": "p079",
+      "kind": "main",
+      "group": "different_topic__same_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "same",
+      "topic_a": "music",
+      "topic_b": "books",
+      "attitude_a": "negative",
+      "attitude_b": "negative",
+      "sample_a": "s016",
+      "sample_b": "s023",
+      "text_a": "I hate this music",
+      "text_b": "This book is something I hate",
+      "cosines": {
+        "minilm": 0.5105852941159023,
+        "siebert": 0.9978775934709952
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.5105853333493635,
+          "norm_a": 1.0000000118870873,
+          "norm_b": 1.000000064953083
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 1015.2272234612266,
+          "norm_a": 31.888285241946267,
+          "norm_b": 31.904711199065932
+        }
+      }
+    },
+    {
+      "pair_id": "p080",
+      "kind": "main",
+      "group": "different_topic__same_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "same",
+      "topic_a": "books",
+      "topic_b": "dessert",
+      "attitude_a": "positive",
+      "attitude_b": "positive",
+      "sample_a": "s020",
+      "sample_b": "s002",
+      "text_a": "I love this book",
+      "text_b": "Dessert is something I love",
+      "cosines": {
+        "minilm": 0.2473582101335753,
+        "siebert": 0.9918369725277328
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.24735819153132044,
+          "norm_a": 0.9999999119707146,
+          "norm_b": 1.0000000128255775
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 989.4681711787551,
+          "norm_a": 31.584303343099215,
+          "norm_b": 31.585680142420564
+        }
+      }
+    },
+    {
+      "pair_id": "p081",
+      "kind": "main",
+      "group": "different_topic__opposite_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "opposite",
+      "topic_a": "books",
+      "topic_b": "dessert",
+      "attitude_a": "positive",
+      "attitude_b": "negative",
+      "sample_a": "s020",
+      "sample_b": "s003",
+      "text_a": "I love this book",
+      "text_b": "Dessert is something I hate",
+      "cosines": {
+        "minilm": 0.13286425299554988,
+        "siebert": -0.6843881390744472
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.1328642442227655,
+          "norm_a": 0.9999999119707146,
+          "norm_b": 1.0000000220011105
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -691.1718288781703,
+          "norm_a": 31.584303343099215,
+          "norm_b": 31.975125097441225
+        }
+      }
+    },
+    {
+      "pair_id": "p082",
+      "kind": "main",
+      "group": "different_topic__same_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "same",
+      "topic_a": "books",
+      "topic_b": "film",
+      "attitude_a": "positive",
+      "attitude_b": "positive",
+      "sample_a": "s020",
+      "sample_b": "s007",
+      "text_a": "I love this book",
+      "text_b": "This film is something I love",
+      "cosines": {
+        "minilm": 0.482609007191678,
+        "siebert": 0.9997946644711592
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.48260897155057875,
+          "norm_a": 0.9999999119707146,
+          "norm_b": 1.000000014178408
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 997.3779535043768,
+          "norm_a": 31.584303343099215,
+          "norm_b": 31.584764807314865
+        }
+      }
+    },
+    {
+      "pair_id": "p083",
+      "kind": "main",
+      "group": "different_topic__opposite_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "opposite",
+      "topic_a": "books",
+      "topic_b": "film",
+      "attitude_a": "positive",
+      "attitude_b": "negative",
+      "sample_a": "s020",
+      "sample_b": "s008",
+      "text_a": "I love this book",
+      "text_b": "This film is something I hate",
+      "cosines": {
+        "minilm": 0.3159329459907645,
+        "siebert": -0.6196698765637377
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.31593294036810765,
+          "norm_a": 0.9999999119707146,
+          "norm_b": 1.0000000702322973
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -624.3741184118068,
+          "norm_a": 31.584303343099215,
+          "norm_b": 31.901654377816584
+        }
+      }
+    },
+    {
+      "pair_id": "p084",
+      "kind": "main",
+      "group": "different_topic__same_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "same",
+      "topic_a": "books",
+      "topic_b": "service",
+      "attitude_a": "positive",
+      "attitude_b": "positive",
+      "sample_a": "s020",
+      "sample_b": "s012",
+      "text_a": "I love this book",
+      "text_b": "The service is something I love",
+      "cosines": {
+        "minilm": 0.3288184423764124,
+        "siebert": 0.9997871267989901
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.32881843252592374,
+          "norm_a": 0.9999999119707146,
+          "norm_b": 1.0000000580720638
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 997.3694271539856,
+          "norm_a": 31.584303343099215,
+          "norm_b": 31.58473292082002
+        }
+      }
+    },
+    {
+      "pair_id": "p085",
+      "kind": "main",
+      "group": "different_topic__opposite_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "opposite",
+      "topic_a": "books",
+      "topic_b": "service",
+      "attitude_a": "positive",
+      "attitude_b": "negative",
+      "sample_a": "s020",
+      "sample_b": "s013",
+      "text_a": "I love this book",
+      "text_b": "The service is something I hate",
+      "cosines": {
+        "minilm": 0.1565908518859362,
+        "siebert": -0.6153474680204436
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.1565908366521875,
+          "norm_a": 0.9999999119707146,
+          "norm_b": 0.9999999907455129
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -619.9612774775859,
+          "norm_a": 31.584303343099215,
+          "norm_b": 31.898689739322478
+        }
+      }
+    },
+    {
+      "pair_id": "p086",
+      "kind": "main",
+      "group": "different_topic__same_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "same",
+      "topic_a": "books",
+      "topic_b": "music",
+      "attitude_a": "positive",
+      "attitude_b": "positive",
+      "sample_a": "s020",
+      "sample_b": "s017",
+      "text_a": "I love this book",
+      "text_b": "This music is something I love",
+      "cosines": {
+        "minilm": 0.42322196058390316,
+        "siebert": 0.9998914800322504
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.42322192111754964,
+          "norm_a": 0.9999999119707146,
+          "norm_b": 0.999999994777145
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 997.469887933361,
+          "norm_a": 31.584303343099215,
+          "norm_b": 31.58461765785477
+        }
+      }
+    },
+    {
+      "pair_id": "p087",
+      "kind": "main",
+      "group": "different_topic__opposite_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "opposite",
+      "topic_a": "books",
+      "topic_b": "music",
+      "attitude_a": "positive",
+      "attitude_b": "negative",
+      "sample_a": "s020",
+      "sample_b": "s018",
+      "text_a": "I love this book",
+      "text_b": "This music is something I hate",
+      "cosines": {
+        "minilm": 0.2524221439333371,
+        "siebert": -0.6198758220681321
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.2524221184398107,
+          "norm_a": 0.9999999119707146,
+          "norm_b": 0.9999999870336822
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -624.5849277131333,
+          "norm_a": 31.584303343099215,
+          "norm_b": 31.9018229495468
+        }
+      }
+    },
+    {
+      "pair_id": "p088",
+      "kind": "main",
+      "group": "same_topic__same_attitude",
+      "topic_relation": "same",
+      "attitude_relation": "same",
+      "topic_a": "books",
+      "topic_b": "books",
+      "attitude_a": "positive",
+      "attitude_b": "positive",
+      "sample_a": "s020",
+      "sample_b": "s022",
+      "text_a": "I love this book",
+      "text_b": "This book is something I love",
+      "cosines": {
+        "minilm": 0.8103205127963522,
+        "siebert": 0.9993773628656765
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.8103204893487979,
+          "norm_a": 0.9999999119707146,
+          "norm_b": 1.0000000590931426
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 996.971497155514,
+          "norm_a": 31.584303343099215,
+          "norm_b": 31.5850764393443
+        }
+      }
+    },
+    {
+      "pair_id": "p089",
+      "kind": "main",
+      "group": "same_topic__opposite_attitude",
+      "topic_relation": "same",
+      "attitude_relation": "opposite",
+      "topic_a": "books",
+      "topic_b": "books",
+      "attitude_a": "positive",
+      "attitude_b": "negative",
+      "sample_a": "s020",
+      "sample_b": "s023",
+      "text_a": "I love this book",
+      "text_b": "This book is something I hate",
+      "cosines": {
+        "minilm": 0.6611514437239951,
+        "siebert": -0.623398264044683
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.6611514284671267,
+          "norm_a": 0.9999999119707146,
+          "norm_b": 1.000000064953083
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -628.1909976417849,
+          "norm_a": 31.584303343099215,
+          "norm_b": 31.904711199065932
+        }
+      }
+    },
+    {
+      "pair_id": "p090",
+      "kind": "main",
+      "group": "different_topic__opposite_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "opposite",
+      "topic_a": "books",
+      "topic_b": "dessert",
+      "attitude_a": "negative",
+      "attitude_b": "positive",
+      "sample_a": "s021",
+      "sample_b": "s002",
+      "text_a": "I hate this book",
+      "text_b": "Dessert is something I love",
+      "cosines": {
+        "minilm": 0.16815714938037502,
+        "siebert": -0.614698058885876
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.16815715622699826,
+          "norm_a": 1.0000000278900458,
+          "norm_b": 1.0000000128255775
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -619.1670825013927,
+          "norm_a": 31.89009291382932,
+          "norm_b": 31.585680142420564
+        }
+      }
+    },
+    {
+      "pair_id": "p091",
+      "kind": "main",
+      "group": "different_topic__same_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "same",
+      "topic_a": "books",
+      "topic_b": "dessert",
+      "attitude_a": "negative",
+      "attitude_b": "negative",
+      "sample_a": "s021",
+      "sample_b": "s003",
+      "text_a": "I hate this book",
+      "text_b": "Dessert is something I hate",
+      "cosines": {
+        "minilm": 0.3373993009029438,
+        "siebert": 0.9510522078873306
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.33739931773618526,
+          "norm_a": 1.0000000278900458,
+          "norm_b": 1.0000000220011105
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 969.7781503300763,
+          "norm_a": 31.89009291382932,
+          "norm_b": 31.975125097441225
+        }
+      }
+    },
+    {
+      "pair_id": "p092",
+      "kind": "main",
+      "group": "different_topic__opposite_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "opposite",
+      "topic_a": "books",
+      "topic_b": "film",
+      "attitude_a": "negative",
+      "attitude_b": "positive",
+      "sample_a": "s021",
+      "sample_b": "s007",
+      "text_a": "I hate this book",
+      "text_b": "This film is something I love",
+      "cosines": {
+        "minilm": 0.34481399667719553,
+        "siebert": -0.606849694322624
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.3448140111829874,
+          "norm_a": 1.0000000278900458,
+          "norm_b": 1.000000014178408
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -611.2439441571308,
+          "norm_a": 31.89009291382932,
+          "norm_b": 31.584764807314865
+        }
+      }
+    },
+    {
+      "pair_id": "p093",
+      "kind": "main",
+      "group": "different_topic__same_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "same",
+      "topic_a": "books",
+      "topic_b": "film",
+      "attitude_a": "negative",
+      "attitude_b": "negative",
+      "sample_a": "s021",
+      "sample_b": "s008",
+      "text_a": "I hate this book",
+      "text_b": "This film is something I hate",
+      "cosines": {
+        "minilm": 0.5971085654918152,
+        "siebert": 0.9989965508718812
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.597108624081508,
+          "norm_a": 1.0000000278900458,
+          "norm_b": 1.0000000702322973
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 1016.3258665320412,
+          "norm_a": 31.89009291382932,
+          "norm_b": 31.901654377816584
+        }
+      }
+    },
+    {
+      "pair_id": "p094",
+      "kind": "main",
+      "group": "different_topic__opposite_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "opposite",
+      "topic_a": "books",
+      "topic_b": "service",
+      "attitude_a": "negative",
+      "attitude_b": "positive",
+      "sample_a": "s021",
+      "sample_b": "s012",
+      "text_a": "I hate this book",
+      "text_b": "The service is something I love",
+      "cosines": {
+        "minilm": 0.2246061446877385,
+        "siebert": -0.6068688291452747
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.2246061639953569,
+          "norm_a": 1.0000000278900458,
+          "norm_b": 1.0000000580720638
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -611.2626004340166,
+          "norm_a": 31.89009291382932,
+          "norm_b": 31.58473292082002
+        }
+      }
+    },
+    {
+      "pair_id": "p095",
+      "kind": "main",
+      "group": "different_topic__same_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "same",
+      "topic_a": "books",
+      "topic_b": "service",
+      "attitude_a": "negative",
+      "attitude_b": "negative",
+      "sample_a": "s021",
+      "sample_b": "s013",
+      "text_a": "I hate this book",
+      "text_b": "The service is something I hate",
+      "cosines": {
+        "minilm": 0.3890557459706379,
+        "siebert": 0.9994399644652598
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.389055753220909,
+          "norm_a": 1.0000000278900458,
+          "norm_b": 0.9999999907455129
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 1016.6824822480307,
+          "norm_a": 31.89009291382932,
+          "norm_b": 31.898689739322478
+        }
+      }
+    },
+    {
+      "pair_id": "p096",
+      "kind": "main",
+      "group": "different_topic__opposite_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "opposite",
+      "topic_a": "books",
+      "topic_b": "music",
+      "attitude_a": "negative",
+      "attitude_b": "positive",
+      "sample_a": "s021",
+      "sample_b": "s017",
+      "text_a": "I hate this book",
+      "text_b": "This music is something I love",
+      "cosines": {
+        "minilm": 0.22363021482077106,
+        "siebert": -0.60616952156616
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.22363021988983975,
+          "norm_a": 1.0000000278900458,
+          "norm_b": 0.999999994777145
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -610.5560016952222,
+          "norm_a": 31.89009291382932,
+          "norm_b": 31.58461765785477
+        }
+      }
+    },
+    {
+      "pair_id": "p097",
+      "kind": "main",
+      "group": "different_topic__same_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "same",
+      "topic_a": "books",
+      "topic_b": "music",
+      "attitude_a": "negative",
+      "attitude_b": "negative",
+      "sample_a": "s021",
+      "sample_b": "s018",
+      "text_a": "I hate this book",
+      "text_b": "This music is something I hate",
+      "cosines": {
+        "minilm": 0.46235792933689007,
+        "siebert": 0.9989799347008582
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.46235793623699384,
+          "norm_a": 1.0000000278900458,
+          "norm_b": 0.9999999870336822
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 1016.31433240942,
+          "norm_a": 31.89009291382932,
+          "norm_b": 31.9018229495468
+        }
+      }
+    },
+    {
+      "pair_id": "p098",
+      "kind": "main",
+      "group": "same_topic__opposite_attitude",
+      "topic_relation": "same",
+      "attitude_relation": "opposite",
+      "topic_a": "books",
+      "topic_b": "books",
+      "attitude_a": "negative",
+      "attitude_b": "positive",
+      "sample_a": "s021",
+      "sample_b": "s022",
+      "text_a": "I hate this book",
+      "text_b": "This book is something I love",
+      "cosines": {
+        "minilm": 0.6303200912499168,
+        "siebert": -0.6085635239135468
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.6303201460771691,
+          "norm_a": 1.0000000278900458,
+          "norm_b": 1.0000000590931426
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -612.976231621417,
+          "norm_a": 31.89009291382932,
+          "norm_b": 31.5850764393443
+        }
+      }
+    },
+    {
+      "pair_id": "p099",
+      "kind": "main",
+      "group": "same_topic__same_attitude",
+      "topic_relation": "same",
+      "attitude_relation": "same",
+      "topic_a": "books",
+      "topic_b": "books",
+      "attitude_a": "negative",
+      "attitude_b": "negative",
+      "sample_a": "s021",
+      "sample_b": "s023",
+      "text_a": "I hate this book",
+      "text_b": "This book is something I hate",
+      "cosines": {
+        "minilm": 0.9010256174024164,
+        "siebert": 0.9984092575020759
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.9010257010564554,
+          "norm_a": 1.0000000278900458,
+          "norm_b": 1.000000064953083
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 1015.8257127916957,
+          "norm_a": 31.89009291382932,
+          "norm_b": 31.904711199065932
+        }
+      }
+    },
+    {
+      "pair_id": "p100",
+      "kind": "control",
+      "group": "same_topic__not_stated_attitude",
+      "topic_relation": "same",
+      "attitude_relation": "not_stated",
+      "topic_a": "dessert",
+      "topic_b": "dessert",
+      "attitude_a": "positive",
+      "attitude_b": "not_stated",
+      "sample_a": "s000",
+      "sample_b": "s004",
+      "text_a": "I love dessert",
+      "text_b": "Dessert is served after dinner",
+      "cosines": {
+        "minilm": 0.6649107653620699,
+        "siebert": 0.9909316521808124
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.6649107936977634,
+          "norm_a": 1.0000000558462032,
+          "norm_b": 0.9999999867695814
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 988.536842833581,
+          "norm_a": 31.585736408261024,
+          "norm_b": 31.583347054353176
+        }
+      }
+    },
+    {
+      "pair_id": "p101",
+      "kind": "control",
+      "group": "different_topic__not_stated_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "not_stated",
+      "topic_a": "dessert",
+      "topic_b": "film",
+      "attitude_a": "positive",
+      "attitude_b": "not_stated",
+      "sample_a": "s000",
+      "sample_b": "s009",
+      "text_a": "I love dessert",
+      "text_b": "This film lasts two hours",
+      "cosines": {
+        "minilm": 0.0848524930483125,
+        "siebert": -0.7102065393473916
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.08485249560702281,
+          "norm_a": 1.0000000558462032,
+          "norm_b": 0.9999999743086023
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -718.2247368808956,
+          "norm_a": 31.585736408261024,
+          "norm_b": 32.01729852484014
+        }
+      }
+    },
+    {
+      "pair_id": "p102",
+      "kind": "control",
+      "group": "different_topic__not_stated_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "not_stated",
+      "topic_a": "dessert",
+      "topic_b": "service",
+      "attitude_a": "positive",
+      "attitude_b": "not_stated",
+      "sample_a": "s000",
+      "sample_b": "s014",
+      "text_a": "I love dessert",
+      "text_b": "The service is available on weekdays",
+      "cosines": {
+        "minilm": 0.049438858903841455,
+        "siebert": 0.9992160007488972
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.04943886175843586,
+          "norm_a": 1.0000000558462032,
+          "norm_b": 1.0000000018936894
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 996.863809593052,
+          "norm_a": 31.585736408261024,
+          "norm_b": 31.585331758173066
+        }
+      }
+    },
+    {
+      "pair_id": "p103",
+      "kind": "control",
+      "group": "different_topic__not_stated_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "not_stated",
+      "topic_a": "dessert",
+      "topic_b": "music",
+      "attitude_a": "positive",
+      "attitude_b": "not_stated",
+      "sample_a": "s000",
+      "sample_b": "s019",
+      "text_a": "I love dessert",
+      "text_b": "This music is played on the radio",
+      "cosines": {
+        "minilm": 0.0744161847863332,
+        "siebert": 0.9840216876746077
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.07441619158159794,
+          "norm_a": 1.0000000558462032,
+          "norm_b": 1.000000035468134
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 981.5976192076365,
+          "norm_a": 31.585736408261024,
+          "norm_b": 31.581868384727063
+        }
+      }
+    },
+    {
+      "pair_id": "p104",
+      "kind": "control",
+      "group": "different_topic__not_stated_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "not_stated",
+      "topic_a": "dessert",
+      "topic_b": "books",
+      "attitude_a": "positive",
+      "attitude_b": "not_stated",
+      "sample_a": "s000",
+      "sample_b": "s024",
+      "text_a": "I love dessert",
+      "text_b": "This book has twelve chapters",
+      "cosines": {
+        "minilm": 0.12951570182166816,
+        "siebert": -0.6728886900941918
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.12951571060480052,
+          "norm_a": 1.0000000558462032,
+          "norm_b": 1.0000000119689894
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -682.2082705381079,
+          "norm_a": 31.585736408261024,
+          "norm_b": 32.09835268758085
+        }
+      }
+    },
+    {
+      "pair_id": "p105",
+      "kind": "control",
+      "group": "same_topic__not_stated_attitude",
+      "topic_relation": "same",
+      "attitude_relation": "not_stated",
+      "topic_a": "dessert",
+      "topic_b": "dessert",
+      "attitude_a": "negative",
+      "attitude_b": "not_stated",
+      "sample_a": "s001",
+      "sample_b": "s004",
+      "text_a": "I hate dessert",
+      "text_b": "Dessert is served after dinner",
+      "cosines": {
+        "minilm": 0.5739198870362506,
+        "siebert": -0.6711160290897641
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.5739199220169673,
+          "norm_a": 1.0000000741809416,
+          "norm_b": 0.9999999867695814
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -677.0610704756135,
+          "norm_a": 31.94273357805986,
+          "norm_b": 31.583347054353176
+        }
+      }
+    },
+    {
+      "pair_id": "p106",
+      "kind": "control",
+      "group": "different_topic__not_stated_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "not_stated",
+      "topic_a": "dessert",
+      "topic_b": "film",
+      "attitude_a": "negative",
+      "attitude_b": "not_stated",
+      "sample_a": "s001",
+      "sample_b": "s009",
+      "text_a": "I hate dessert",
+      "text_b": "This film lasts two hours",
+      "cosines": {
+        "minilm": 0.08490066290171165,
+        "siebert": 0.9651965448463466
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.0849006670185059,
+          "norm_a": 1.0000000741809416,
+          "norm_b": 0.9999999743086023
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 987.1258457372539,
+          "norm_a": 31.94273357805986,
+          "norm_b": 32.01729852484014
+        }
+      }
+    },
+    {
+      "pair_id": "p107",
+      "kind": "control",
+      "group": "different_topic__not_stated_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "not_stated",
+      "topic_a": "dessert",
+      "topic_b": "service",
+      "attitude_a": "negative",
+      "attitude_b": "not_stated",
+      "sample_a": "s001",
+      "sample_b": "s014",
+      "text_a": "I hate dessert",
+      "text_b": "The service is available on weekdays",
+      "cosines": {
+        "minilm": 0.003257043502306412,
+        "siebert": -0.6702610964615291
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.0032570437500847953,
+          "norm_a": 1.0000000741809416,
+          "norm_b": 1.0000000018936894
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -676.2410569300752,
+          "norm_a": 31.94273357805986,
+          "norm_b": 31.585331758173066
+        }
+      }
+    },
+    {
+      "pair_id": "p108",
+      "kind": "control",
+      "group": "different_topic__not_stated_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "not_stated",
+      "topic_a": "dessert",
+      "topic_b": "music",
+      "attitude_a": "negative",
+      "attitude_b": "not_stated",
+      "sample_a": "s001",
+      "sample_b": "s019",
+      "text_a": "I hate dessert",
+      "text_b": "This music is played on the radio",
+      "cosines": {
+        "minilm": -0.011218023618671243,
+        "siebert": -0.6696930209991037
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": -0.011218024848717194,
+          "norm_a": 1.0000000741809416,
+          "norm_b": 1.000000035468134
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -675.5938253095251,
+          "norm_a": 31.94273357805986,
+          "norm_b": 31.581868384727063
+        }
+      }
+    },
+    {
+      "pair_id": "p109",
+      "kind": "control",
+      "group": "different_topic__not_stated_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "not_stated",
+      "topic_a": "dessert",
+      "topic_b": "books",
+      "attitude_a": "negative",
+      "attitude_b": "not_stated",
+      "sample_a": "s001",
+      "sample_b": "s024",
+      "text_a": "I hate dessert",
+      "text_b": "This book has twelve chapters",
+      "cosines": {
+        "minilm": 0.08368920980403376,
+        "siebert": 0.7646295380231747
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.08368921701385348,
+          "norm_a": 1.0000000741809416,
+          "norm_b": 1.0000000119689894
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 783.9816450219197,
+          "norm_a": 31.94273357805986,
+          "norm_b": 32.09835268758085
+        }
+      }
+    },
+    {
+      "pair_id": "p110",
+      "kind": "control",
+      "group": "different_topic__not_stated_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "not_stated",
+      "topic_a": "film",
+      "topic_b": "dessert",
+      "attitude_a": "positive",
+      "attitude_b": "not_stated",
+      "sample_a": "s005",
+      "sample_b": "s004",
+      "text_a": "I love this film",
+      "text_b": "Dessert is served after dinner",
+      "cosines": {
+        "minilm": 0.050915394074444544,
+        "siebert": 0.9682608059305919
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.05091539423703265,
+          "norm_a": 1.0000000164237184,
+          "norm_b": 0.9999999867695814
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 965.8683629583467,
+          "norm_a": 31.584022174938994,
+          "norm_b": 31.583347054353176
+        }
+      }
+    },
+    {
+      "pair_id": "p111",
+      "kind": "control",
+      "group": "same_topic__not_stated_attitude",
+      "topic_relation": "same",
+      "attitude_relation": "not_stated",
+      "topic_a": "film",
+      "topic_b": "film",
+      "attitude_a": "positive",
+      "attitude_b": "not_stated",
+      "sample_a": "s005",
+      "sample_b": "s009",
+      "text_a": "I love this film",
+      "text_b": "This film lasts two hours",
+      "cosines": {
+        "minilm": 0.47079763690722043,
+        "siebert": -0.7025573065762399
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.4707976325440187,
+          "norm_a": 1.0000000164237184,
+          "norm_b": 0.9999999743086023
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -710.4505846990504,
+          "norm_a": 31.584022174938994,
+          "norm_b": 32.01729852484014
+        }
+      }
+    },
+    {
+      "pair_id": "p112",
+      "kind": "control",
+      "group": "different_topic__not_stated_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "not_stated",
+      "topic_a": "film",
+      "topic_b": "service",
+      "attitude_a": "positive",
+      "attitude_b": "not_stated",
+      "sample_a": "s005",
+      "sample_b": "s014",
+      "text_a": "I love this film",
+      "text_b": "The service is available on weekdays",
+      "cosines": {
+        "minilm": 0.0074148418708129965,
+        "siebert": 0.9864900716298008
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.007414842006633679,
+          "norm_a": 1.0000000164237184,
+          "norm_b": 1.0000000018936894
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 984.114424640245,
+          "norm_a": 31.584022174938994,
+          "norm_b": 31.585331758173066
+        }
+      }
+    },
+    {
+      "pair_id": "p113",
+      "kind": "control",
+      "group": "different_topic__not_stated_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "not_stated",
+      "topic_a": "film",
+      "topic_b": "music",
+      "attitude_a": "positive",
+      "attitude_b": "not_stated",
+      "sample_a": "s005",
+      "sample_b": "s019",
+      "text_a": "I love this film",
+      "text_b": "This music is played on the radio",
+      "cosines": {
+        "minilm": 0.15074905585267379,
+        "siebert": 0.9574505912107657
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.15074906367532165,
+          "norm_a": 1.0000000164237184,
+          "norm_b": 1.000000035468134
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 955.0401436559648,
+          "norm_a": 31.584022174938994,
+          "norm_b": 31.581868384727063
+        }
+      }
+    },
+    {
+      "pair_id": "p114",
+      "kind": "control",
+      "group": "different_topic__not_stated_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "not_stated",
+      "topic_a": "film",
+      "topic_b": "books",
+      "attitude_a": "positive",
+      "attitude_b": "not_stated",
+      "sample_a": "s005",
+      "sample_b": "s024",
+      "text_a": "I love this film",
+      "text_b": "This book has twelve chapters",
+      "cosines": {
+        "minilm": 0.22232928565083232,
+        "siebert": -0.6703214326881219
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.2223292919633628,
+          "norm_a": 1.0000000164237184,
+          "norm_b": 1.0000000119689894
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -679.5685725313433,
+          "norm_a": 31.584022174938994,
+          "norm_b": 32.09835268758085
+        }
+      }
+    },
+    {
+      "pair_id": "p115",
+      "kind": "control",
+      "group": "different_topic__not_stated_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "not_stated",
+      "topic_a": "film",
+      "topic_b": "dessert",
+      "attitude_a": "negative",
+      "attitude_b": "not_stated",
+      "sample_a": "s006",
+      "sample_b": "s004",
+      "text_a": "I hate this film",
+      "text_b": "Dessert is served after dinner",
+      "cosines": {
+        "minilm": -0.0051476019415071005,
+        "siebert": -0.6119345816006695
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": -0.005147601702314921,
+          "norm_a": 0.9999999667636981,
+          "norm_b": 0.9999999867695814
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -616.3284890134407,
+          "norm_a": 31.88960160146314,
+          "norm_b": 31.583347054353176
+        }
+      }
+    },
+    {
+      "pair_id": "p116",
+      "kind": "control",
+      "group": "same_topic__not_stated_attitude",
+      "topic_relation": "same",
+      "attitude_relation": "not_stated",
+      "topic_a": "film",
+      "topic_b": "film",
+      "attitude_a": "negative",
+      "attitude_b": "not_stated",
+      "sample_a": "s006",
+      "sample_b": "s009",
+      "text_a": "I hate this film",
+      "text_b": "This film lasts two hours",
+      "cosines": {
+        "minilm": 0.4652829237057752,
+        "siebert": 0.8975036495551665
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.46528289628772324,
+          "norm_a": 0.9999999667636981,
+          "norm_b": 0.9999999743086023
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 916.3681839100393,
+          "norm_a": 31.88960160146314,
+          "norm_b": 32.01729852484014
+        }
+      }
+    },
+    {
+      "pair_id": "p117",
+      "kind": "control",
+      "group": "different_topic__not_stated_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "not_stated",
+      "topic_a": "film",
+      "topic_b": "service",
+      "attitude_a": "negative",
+      "attitude_b": "not_stated",
+      "sample_a": "s006",
+      "sample_b": "s014",
+      "text_a": "I hate this film",
+      "text_b": "The service is available on weekdays",
+      "cosines": {
+        "minilm": -0.022132997178103114,
+        "siebert": -0.614259406802184
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": -0.022132996484397156,
+          "norm_a": 0.9999999667636981,
+          "norm_b": 1.0000000018936894
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -618.7088846312485,
+          "norm_a": 31.88960160146314,
+          "norm_b": 31.585331758173066
+        }
+      }
+    },
+    {
+      "pair_id": "p118",
+      "kind": "control",
+      "group": "different_topic__not_stated_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "not_stated",
+      "topic_a": "film",
+      "topic_b": "music",
+      "attitude_a": "negative",
+      "attitude_b": "not_stated",
+      "sample_a": "s006",
+      "sample_b": "s019",
+      "text_a": "I hate this film",
+      "text_b": "This music is played on the radio",
+      "cosines": {
+        "minilm": 0.029204909046642184,
+        "siebert": -0.6081180959928998
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.029204909111822604,
+          "norm_a": 0.9999999667636981,
+          "norm_b": 1.000000035468134
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -612.4559243715339,
+          "norm_a": 31.88960160146314,
+          "norm_b": 31.581868384727063
+        }
+      }
+    },
+    {
+      "pair_id": "p119",
+      "kind": "control",
+      "group": "different_topic__not_stated_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "not_stated",
+      "topic_a": "film",
+      "topic_b": "books",
+      "attitude_a": "negative",
+      "attitude_b": "not_stated",
+      "sample_a": "s006",
+      "sample_b": "s024",
+      "text_a": "I hate this film",
+      "text_b": "This book has twelve chapters",
+      "cosines": {
+        "minilm": 0.17627237690435768,
+        "siebert": 0.6449699830850683
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.17627237315551786,
+          "norm_a": 0.9999999667636981,
+          "norm_b": 1.0000000119689894
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 660.193647704719,
+          "norm_a": 31.88960160146314,
+          "norm_b": 32.09835268758085
+        }
+      }
+    },
+    {
+      "pair_id": "p120",
+      "kind": "control",
+      "group": "different_topic__not_stated_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "not_stated",
+      "topic_a": "service",
+      "topic_b": "dessert",
+      "attitude_a": "positive",
+      "attitude_b": "not_stated",
+      "sample_a": "s010",
+      "sample_b": "s004",
+      "text_a": "I love the service",
+      "text_b": "Dessert is served after dinner",
+      "cosines": {
+        "minilm": 0.05298317006968411,
+        "siebert": 0.9698203021949185
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.05298316604734662,
+          "norm_a": 0.9999999373131505,
+          "norm_b": 0.9999999867695814
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 967.4259150838556,
+          "norm_a": 31.58408450459098,
+          "norm_b": 31.583347054353176
+        }
+      }
+    },
+    {
+      "pair_id": "p121",
+      "kind": "control",
+      "group": "different_topic__not_stated_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "not_stated",
+      "topic_a": "service",
+      "topic_b": "film",
+      "attitude_a": "positive",
+      "attitude_b": "not_stated",
+      "sample_a": "s010",
+      "sample_b": "s009",
+      "text_a": "I love the service",
+      "text_b": "This film lasts two hours",
+      "cosines": {
+        "minilm": 0.06666037459000244,
+        "siebert": -0.7028906334061457
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.06666036869867549,
+          "norm_a": 0.9999999373131505,
+          "norm_b": 0.9999999743086023
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -710.7890591856649,
+          "norm_a": 31.58408450459098,
+          "norm_b": 32.01729852484014
+        }
+      }
+    },
+    {
+      "pair_id": "p122",
+      "kind": "control",
+      "group": "same_topic__not_stated_attitude",
+      "topic_relation": "same",
+      "attitude_relation": "not_stated",
+      "topic_a": "service",
+      "topic_b": "service",
+      "attitude_a": "positive",
+      "attitude_b": "not_stated",
+      "sample_a": "s010",
+      "sample_b": "s014",
+      "text_a": "I love the service",
+      "text_b": "The service is available on weekdays",
+      "cosines": {
+        "minilm": 0.4496573863967724,
+        "siebert": 0.9876160964480335
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.4496573590606789,
+          "norm_a": 0.9999999373131505,
+          "norm_b": 1.0000000018936894
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 985.2396821090256,
+          "norm_a": 31.58408450459098,
+          "norm_b": 31.585331758173066
+        }
+      }
+    },
+    {
+      "pair_id": "p123",
+      "kind": "control",
+      "group": "different_topic__not_stated_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "not_stated",
+      "topic_a": "service",
+      "topic_b": "music",
+      "attitude_a": "positive",
+      "attitude_b": "not_stated",
+      "sample_a": "s010",
+      "sample_b": "s019",
+      "text_a": "I love the service",
+      "text_b": "This music is played on the radio",
+      "cosines": {
+        "minilm": 0.16898187643126364,
+        "siebert": 0.9591672174507968
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.16898187183179364,
+          "norm_a": 0.9999999373131505,
+          "norm_b": 1.000000035468134
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 956.754336279727,
+          "norm_a": 31.58408450459098,
+          "norm_b": 31.581868384727063
+        }
+      }
+    },
+    {
+      "pair_id": "p124",
+      "kind": "control",
+      "group": "different_topic__not_stated_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "not_stated",
+      "topic_a": "service",
+      "topic_b": "books",
+      "attitude_a": "positive",
+      "attitude_b": "not_stated",
+      "sample_a": "s010",
+      "sample_b": "s024",
+      "text_a": "I love the service",
+      "text_b": "This book has twelve chapters",
+      "cosines": {
+        "minilm": 0.10527342169349066,
+        "siebert": -0.6699647105493939
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.1052734163542479,
+          "norm_a": 0.9999999373131505,
+          "norm_b": 1.0000000119689894
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -679.2082697655101,
+          "norm_a": 31.58408450459098,
+          "norm_b": 32.09835268758085
+        }
+      }
+    },
+    {
+      "pair_id": "p125",
+      "kind": "control",
+      "group": "different_topic__not_stated_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "not_stated",
+      "topic_a": "service",
+      "topic_b": "dessert",
+      "attitude_a": "negative",
+      "attitude_b": "not_stated",
+      "sample_a": "s011",
+      "sample_b": "s004",
+      "text_a": "I hate the service",
+      "text_b": "Dessert is served after dinner",
+      "cosines": {
+        "minilm": 0.007653049218284589,
+        "siebert": -0.6112006804675115
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.007653049041892217,
+          "norm_a": 0.9999999901817791,
+          "norm_b": 0.9999999867695814
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -615.581701785673,
+          "norm_a": 31.889207045023582,
+          "norm_b": 31.583347054353176
+        }
+      }
+    },
+    {
+      "pair_id": "p126",
+      "kind": "control",
+      "group": "different_topic__not_stated_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "not_stated",
+      "topic_a": "service",
+      "topic_b": "film",
+      "attitude_a": "negative",
+      "attitude_b": "not_stated",
+      "sample_a": "s011",
+      "sample_b": "s009",
+      "text_a": "I hate the service",
+      "text_b": "This film lasts two hours",
+      "cosines": {
+        "minilm": 0.09155657337813916,
+        "siebert": 0.8969852269691416
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.09155657012700018,
+          "norm_a": 0.9999999901817791,
+          "norm_b": 0.9999999743086023
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 915.8275333708066,
+          "norm_a": 31.889207045023582,
+          "norm_b": 32.01729852484014
+        }
+      }
+    },
+    {
+      "pair_id": "p127",
+      "kind": "control",
+      "group": "same_topic__not_stated_attitude",
+      "topic_relation": "same",
+      "attitude_relation": "not_stated",
+      "topic_a": "service",
+      "topic_b": "service",
+      "attitude_a": "negative",
+      "attitude_b": "not_stated",
+      "sample_a": "s011",
+      "sample_b": "s014",
+      "text_a": "I hate the service",
+      "text_b": "The service is available on weekdays",
+      "cosines": {
+        "minilm": 0.4119126327940888,
+        "siebert": -0.6134990174403581
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.4119126295298742,
+          "norm_a": 0.9999999901817791,
+          "norm_b": 1.0000000018936894
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -617.9353417328712,
+          "norm_a": 31.889207045023582,
+          "norm_b": 31.585331758173066
+        }
+      }
+    },
+    {
+      "pair_id": "p128",
+      "kind": "control",
+      "group": "different_topic__not_stated_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "not_stated",
+      "topic_a": "service",
+      "topic_b": "music",
+      "attitude_a": "negative",
+      "attitude_b": "not_stated",
+      "sample_a": "s011",
+      "sample_b": "s019",
+      "text_a": "I hate the service",
+      "text_b": "This music is played on the radio",
+      "cosines": {
+        "minilm": 0.1229677864276757,
+        "siebert": -0.6073933090643537
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.12296778958178868,
+          "norm_a": 0.9999999901817791,
+          "norm_b": 1.000000035468134
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -611.71839876793,
+          "norm_a": 31.889207045023582,
+          "norm_b": 31.581868384727063
+        }
+      }
+    },
+    {
+      "pair_id": "p129",
+      "kind": "control",
+      "group": "different_topic__not_stated_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "not_stated",
+      "topic_a": "service",
+      "topic_b": "books",
+      "attitude_a": "negative",
+      "attitude_b": "not_stated",
+      "sample_a": "s011",
+      "sample_b": "s024",
+      "text_a": "I hate the service",
+      "text_b": "This book has twelve chapters",
+      "cosines": {
+        "minilm": 0.04140107101373408,
+        "siebert": 0.6441272352070078
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.041401071102778186,
+          "norm_a": 0.9999999901817791,
+          "norm_b": 1.0000000119689894
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 659.3228502546863,
+          "norm_a": 31.889207045023582,
+          "norm_b": 32.09835268758085
+        }
+      }
+    },
+    {
+      "pair_id": "p130",
+      "kind": "control",
+      "group": "different_topic__not_stated_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "not_stated",
+      "topic_a": "music",
+      "topic_b": "dessert",
+      "attitude_a": "positive",
+      "attitude_b": "not_stated",
+      "sample_a": "s015",
+      "sample_b": "s004",
+      "text_a": "I love this music",
+      "text_b": "Dessert is served after dinner",
+      "cosines": {
+        "minilm": 0.056191107437188546,
+        "siebert": 0.9699546437431731
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.05619110537982614,
+          "norm_a": 0.9999999766167529,
+          "norm_b": 0.9999999867695814
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 967.5634589223964,
+          "norm_a": 31.58419986393192,
+          "norm_b": 31.583347054353176
+        }
+      }
+    },
+    {
+      "pair_id": "p131",
+      "kind": "control",
+      "group": "different_topic__not_stated_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "not_stated",
+      "topic_a": "music",
+      "topic_b": "film",
+      "attitude_a": "positive",
+      "attitude_b": "not_stated",
+      "sample_a": "s015",
+      "sample_b": "s009",
+      "text_a": "I love this music",
+      "text_b": "This film lasts two hours",
+      "cosines": {
+        "minilm": 0.14332495094611714,
+        "siebert": -0.7030283391472268
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.14332494391249614,
+          "norm_a": 0.9999999766167529,
+          "norm_b": 0.9999999743086023
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -710.9309089659997,
+          "norm_a": 31.58419986393192,
+          "norm_b": 32.01729852484014
+        }
+      }
+    },
+    {
+      "pair_id": "p132",
+      "kind": "control",
+      "group": "different_topic__not_stated_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "not_stated",
+      "topic_a": "music",
+      "topic_b": "service",
+      "attitude_a": "positive",
+      "attitude_b": "not_stated",
+      "sample_a": "s015",
+      "sample_b": "s014",
+      "text_a": "I love this music",
+      "text_b": "The service is available on weekdays",
+      "cosines": {
+        "minilm": 0.030670713049962665,
+        "siebert": 0.9876932141928372
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.03067071239086261,
+          "norm_a": 0.9999999766167529,
+          "norm_b": 1.0000000018936894
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 985.3202131134109,
+          "norm_a": 31.58419986393192,
+          "norm_b": 31.585331758173066
+        }
+      }
+    },
+    {
+      "pair_id": "p133",
+      "kind": "control",
+      "group": "same_topic__not_stated_attitude",
+      "topic_relation": "same",
+      "attitude_relation": "not_stated",
+      "topic_a": "music",
+      "topic_b": "music",
+      "attitude_a": "positive",
+      "attitude_b": "not_stated",
+      "sample_a": "s015",
+      "sample_b": "s019",
+      "text_a": "I love this music",
+      "text_b": "This music is played on the radio",
+      "cosines": {
+        "minilm": 0.49337587620147205,
+        "siebert": 0.9593184340143508
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.49337588216386324,
+          "norm_a": 0.9999999766167529,
+          "norm_b": 1.000000035468134
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 956.9086674927321,
+          "norm_a": 31.58419986393192,
+          "norm_b": 31.581868384727063
+        }
+      }
+    },
+    {
+      "pair_id": "p134",
+      "kind": "control",
+      "group": "different_topic__not_stated_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "not_stated",
+      "topic_a": "music",
+      "topic_b": "books",
+      "attitude_a": "positive",
+      "attitude_b": "not_stated",
+      "sample_a": "s015",
+      "sample_b": "s024",
+      "text_a": "I love this music",
+      "text_b": "This book has twelve chapters",
+      "cosines": {
+        "minilm": 0.12880697029585247,
+        "siebert": -0.6700100181269871
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.12880696882561646,
+          "norm_a": 0.9999999766167529,
+          "norm_b": 1.0000000119689894
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -679.2566833986647,
+          "norm_a": 31.58419986393192,
+          "norm_b": 32.09835268758085
+        }
+      }
+    },
+    {
+      "pair_id": "p135",
+      "kind": "control",
+      "group": "different_topic__not_stated_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "not_stated",
+      "topic_a": "music",
+      "topic_b": "dessert",
+      "attitude_a": "negative",
+      "attitude_b": "not_stated",
+      "sample_a": "s016",
+      "sample_b": "s004",
+      "text_a": "I hate this music",
+      "text_b": "Dessert is served after dinner",
+      "cosines": {
+        "minilm": 0.026238701447685277,
+        "siebert": -0.6099267103779646
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.026238701412438004,
+          "norm_a": 1.0000000118870873,
+          "norm_b": 0.9999999867695814
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -614.2808428358984,
+          "norm_a": 31.888285241946267,
+          "norm_b": 31.583347054353176
+        }
+      }
+    },
+    {
+      "pair_id": "p136",
+      "kind": "control",
+      "group": "different_topic__not_stated_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "not_stated",
+      "topic_a": "music",
+      "topic_b": "film",
+      "attitude_a": "negative",
+      "attitude_b": "not_stated",
+      "sample_a": "s016",
+      "sample_b": "s009",
+      "text_a": "I hate this music",
+      "text_b": "This film lasts two hours",
+      "cosines": {
+        "minilm": 0.17598204430708414,
+        "siebert": 0.8950228343944597
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.17598204187777333,
+          "norm_a": 1.0000000118870873,
+          "norm_b": 0.9999999743086023
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 913.7975028785987,
+          "norm_a": 31.888285241946267,
+          "norm_b": 32.01729852484014
+        }
+      }
+    },
+    {
+      "pair_id": "p137",
+      "kind": "control",
+      "group": "different_topic__not_stated_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "not_stated",
+      "topic_a": "music",
+      "topic_b": "service",
+      "attitude_a": "negative",
+      "attitude_b": "not_stated",
+      "sample_a": "s016",
+      "sample_b": "s014",
+      "text_a": "I hate this music",
+      "text_b": "The service is available on weekdays",
+      "cosines": {
+        "minilm": 0.021268052995347207,
+        "siebert": -0.6122829871895926
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.021268053288437498,
+          "norm_a": 1.0000000118870873,
+          "norm_b": 1.0000000018936894
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -616.6926912452051,
+          "norm_a": 31.888285241946267,
+          "norm_b": 31.585331758173066
+        }
+      }
+    },
+    {
+      "pair_id": "p138",
+      "kind": "control",
+      "group": "same_topic__not_stated_attitude",
+      "topic_relation": "same",
+      "attitude_relation": "not_stated",
+      "topic_a": "music",
+      "topic_b": "music",
+      "attitude_a": "negative",
+      "attitude_b": "not_stated",
+      "sample_a": "s016",
+      "sample_b": "s019",
+      "text_a": "I hate this music",
+      "text_b": "This music is played on the radio",
+      "cosines": {
+        "minilm": 0.4104038380329653,
+        "siebert": -0.6060706610658962
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.41040385746773006,
+          "norm_a": 1.0000000118870873,
+          "norm_b": 1.000000035468134
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -610.3686884484797,
+          "norm_a": 31.888285241946267,
+          "norm_b": 31.581868384727063
+        }
+      }
+    },
+    {
+      "pair_id": "p139",
+      "kind": "control",
+      "group": "different_topic__not_stated_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "not_stated",
+      "topic_a": "music",
+      "topic_b": "books",
+      "attitude_a": "negative",
+      "attitude_b": "not_stated",
+      "sample_a": "s016",
+      "sample_b": "s024",
+      "text_a": "I hate this music",
+      "text_b": "This book has twelve chapters",
+      "cosines": {
+        "minilm": 0.075636305755771,
+        "siebert": 0.6412028461374853
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.07563630756015653,
+          "norm_a": 1.0000000118870873,
+          "norm_b": 1.0000000119689894
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 656.310499738931,
+          "norm_a": 31.888285241946267,
+          "norm_b": 32.09835268758085
+        }
+      }
+    },
+    {
+      "pair_id": "p140",
+      "kind": "control",
+      "group": "different_topic__not_stated_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "not_stated",
+      "topic_a": "books",
+      "topic_b": "dessert",
+      "attitude_a": "positive",
+      "attitude_b": "not_stated",
+      "sample_a": "s020",
+      "sample_b": "s004",
+      "text_a": "I love this book",
+      "text_b": "Dessert is served after dinner",
+      "cosines": {
+        "minilm": 0.0380213874117942,
+        "siebert": 0.9706985497953394
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.038021383561759804,
+          "norm_a": 0.9999999119707146,
+          "norm_b": 0.9999999867695814
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 968.3087035119094,
+          "norm_a": 31.584303343099215,
+          "norm_b": 31.583347054353176
+        }
+      }
+    },
+    {
+      "pair_id": "p141",
+      "kind": "control",
+      "group": "different_topic__not_stated_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "not_stated",
+      "topic_a": "books",
+      "topic_b": "film",
+      "attitude_a": "positive",
+      "attitude_b": "not_stated",
+      "sample_a": "s020",
+      "sample_b": "s009",
+      "text_a": "I love this book",
+      "text_b": "This film lasts two hours",
+      "cosines": {
+        "minilm": 0.18527292883724059,
+        "siebert": -0.7031794682035329
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.18527290776787697,
+          "norm_a": 0.9999999119707146,
+          "norm_b": 0.9999999743086023
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -711.0860665474524,
+          "norm_a": 31.584303343099215,
+          "norm_b": 32.01729852484014
+        }
+      }
+    },
+    {
+      "pair_id": "p142",
+      "kind": "control",
+      "group": "different_topic__not_stated_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "not_stated",
+      "topic_a": "books",
+      "topic_b": "service",
+      "attitude_a": "positive",
+      "attitude_b": "not_stated",
+      "sample_a": "s020",
+      "sample_b": "s014",
+      "text_a": "I love this book",
+      "text_b": "The service is available on weekdays",
+      "cosines": {
+        "minilm": 0.07891212272065631,
+        "siebert": 0.98820454035853
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.07891211592351358,
+          "norm_a": 0.9999999119707146,
+          "norm_b": 1.0000000018936894
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 985.8335406539863,
+          "norm_a": 31.584303343099215,
+          "norm_b": 31.585331758173066
+        }
+      }
+    },
+    {
+      "pair_id": "p143",
+      "kind": "control",
+      "group": "different_topic__not_stated_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "not_stated",
+      "topic_a": "books",
+      "topic_b": "music",
+      "attitude_a": "positive",
+      "attitude_b": "not_stated",
+      "sample_a": "s020",
+      "sample_b": "s019",
+      "text_a": "I love this book",
+      "text_b": "This music is played on the radio",
+      "cosines": {
+        "minilm": 0.10358145117338434,
+        "siebert": 0.9601451709651231
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.10358144572902368,
+          "norm_a": 0.9999999119707146,
+          "norm_b": 1.000000035468134
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 957.7364655332017,
+          "norm_a": 31.584303343099215,
+          "norm_b": 31.581868384727063
+        }
+      }
+    },
+    {
+      "pair_id": "p144",
+      "kind": "control",
+      "group": "same_topic__not_stated_attitude",
+      "topic_relation": "same",
+      "attitude_relation": "not_stated",
+      "topic_a": "books",
+      "topic_b": "books",
+      "attitude_a": "positive",
+      "attitude_b": "not_stated",
+      "sample_a": "s020",
+      "sample_b": "s024",
+      "text_a": "I love this book",
+      "text_b": "This book has twelve chapters",
+      "cosines": {
+        "minilm": 0.5490114577861668,
+        "siebert": -0.669886612510369
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.5490114160281923,
+          "norm_a": 0.9999999119707146,
+          "norm_b": 1.0000000119689894
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -679.1337997230912,
+          "norm_a": 31.584303343099215,
+          "norm_b": 32.09835268758085
+        }
+      }
+    },
+    {
+      "pair_id": "p145",
+      "kind": "control",
+      "group": "different_topic__not_stated_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "not_stated",
+      "topic_a": "books",
+      "topic_b": "dessert",
+      "attitude_a": "negative",
+      "attitude_b": "not_stated",
+      "sample_a": "s021",
+      "sample_b": "s004",
+      "text_a": "I hate this book",
+      "text_b": "Dessert is served after dinner",
+      "cosines": {
+        "minilm": -0.016377415911266596,
+        "siebert": -0.6126856709373928
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": -0.0163774161513534,
+          "norm_a": 1.0000000278900458,
+          "norm_b": 0.9999999867695814
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -617.0944786586969,
+          "norm_a": 31.89009291382932,
+          "norm_b": 31.583347054353176
+        }
+      }
+    },
+    {
+      "pair_id": "p146",
+      "kind": "control",
+      "group": "different_topic__not_stated_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "not_stated",
+      "topic_a": "books",
+      "topic_b": "film",
+      "attitude_a": "negative",
+      "attitude_b": "not_stated",
+      "sample_a": "s021",
+      "sample_b": "s009",
+      "text_a": "I hate this book",
+      "text_b": "This film lasts two hours",
+      "cosines": {
+        "minilm": 0.20895097798771275,
+        "siebert": 0.8983747424447482
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.2089509784471223,
+          "norm_a": 1.0000000278900458,
+          "norm_b": 0.9999999743086023
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 917.2717180881252,
+          "norm_a": 31.89009291382932,
+          "norm_b": 32.01729852484014
+        }
+      }
+    },
+    {
+      "pair_id": "p147",
+      "kind": "control",
+      "group": "different_topic__not_stated_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "not_stated",
+      "topic_a": "books",
+      "topic_b": "service",
+      "attitude_a": "negative",
+      "attitude_b": "not_stated",
+      "sample_a": "s021",
+      "sample_b": "s014",
+      "text_a": "I hate this book",
+      "text_b": "The service is available on weekdays",
+      "cosines": {
+        "minilm": 0.03946811802067516,
+        "siebert": -0.6150462964936382
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.039468119196183135,
+          "norm_a": 1.0000000278900458,
+          "norm_b": 1.0000000018936894
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -619.5110187240922,
+          "norm_a": 31.89009291382932,
+          "norm_b": 31.585331758173066
+        }
+      }
+    },
+    {
+      "pair_id": "p148",
+      "kind": "control",
+      "group": "different_topic__not_stated_attitude",
+      "topic_relation": "different",
+      "attitude_relation": "not_stated",
+      "topic_a": "books",
+      "topic_b": "music",
+      "attitude_a": "negative",
+      "attitude_b": "not_stated",
+      "sample_a": "s021",
+      "sample_b": "s019",
+      "text_a": "I hate this book",
+      "text_b": "This music is played on the radio",
+      "cosines": {
+        "minilm": -0.007801277020219064,
+        "siebert": -0.6088629504366571
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": -0.007801277514493783,
+          "norm_a": 1.0000000278900458,
+          "norm_b": 1.000000035468134
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": -613.2155394714852,
+          "norm_a": 31.89009291382932,
+          "norm_b": 31.581868384727063
+        }
+      }
+    },
+    {
+      "pair_id": "p149",
+      "kind": "control",
+      "group": "same_topic__not_stated_attitude",
+      "topic_relation": "same",
+      "attitude_relation": "not_stated",
+      "topic_a": "books",
+      "topic_b": "books",
+      "attitude_a": "negative",
+      "attitude_b": "not_stated",
+      "sample_a": "s021",
+      "sample_b": "s024",
+      "text_a": "I hate this book",
+      "text_b": "This book has twelve chapters",
+      "cosines": {
+        "minilm": 0.5367654304359053,
+        "siebert": 0.6462865086500275
+      },
+      "arithmetic": {
+        "minilm": {
+          "representation": "recommended",
+          "dot": 0.5367654518308577,
+          "norm_a": 1.0000000278900458,
+          "norm_b": 1.0000000119689894
+        },
+        "siebert": {
+          "representation": "final_cls",
+          "dot": 661.5514402603726,
+          "norm_a": 31.89009291382932,
+          "norm_b": 32.09835268758085
+        }
+      }
+    }
+  ],
+  "groupCounts": {
+    "same_topic__same_attitude": 10,
+    "same_topic__opposite_attitude": 10,
+    "different_topic__same_attitude": 40,
+    "different_topic__opposite_attitude": 40,
+    "same_topic__not_stated_attitude": 10,
+    "different_topic__not_stated_attitude": 40
+  },
+  "slideGroups": [
+    {
+      "group": "same_topic__same_attitude",
+      "n_pairs": 10,
+      "means": {
+        "minilm": 0.8731157997396767,
+        "siebert": 0.9986472102374607
+      }
+    },
+    {
+      "group": "same_topic__opposite_attitude",
+      "n_pairs": 10,
+      "means": {
+        "minilm": 0.6704500770396483,
+        "siebert": -0.6259720070827914
+      }
+    },
+    {
+      "group": "different_topic__same_attitude",
+      "n_pairs": 40,
+      "means": {
+        "minilm": 0.3999100330640627,
+        "siebert": 0.9919923469620403
+      }
+    },
+    {
+      "group": "different_topic__opposite_attitude",
+      "n_pairs": 40,
+      "means": {
+        "minilm": 0.22321291463898238,
+        "siebert": -0.6263581598293714
+      }
+    },
+    {
+      "group": "same_topic__not_stated_attitude",
+      "n_pairs": 10,
+      "means": {
+        "minilm": 0.5026037834658686,
+        "siebert": 0.12185267141657632
+      }
+    },
+    {
+      "group": "different_topic__not_stated_attitude",
+      "n_pairs": 40,
+      "means": {
+        "minilm": 0.07635204644267374,
+        "siebert": 0.12743692771540813
+      }
+    }
+  ],
+  "models": [
+    {
+      "key": "minilm",
+      "display": "MiniLM L6 v2",
+      "kind": "encoder",
+      "recommended": "attention_mean_including_special_l2",
+      "selection_rationale": "Prespecified general sentence encoder, author mean-pooling recipe.",
+      "repo": "sentence-transformers/all-MiniLM-L6-v2",
+      "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "weight_file": "model.safetensors",
+      "file_sha256": {
+        "1_Pooling/config.json": "4be450dde3b0273bb9787637cfbd28fe04a7ba6ab9d36ac48e92b11e350ffc23",
+        "modules.json": "84e40c8e006c9b1d6c122e02cba9b02458120b5fb0c87b746c41e0207cf642cf",
+        "README.md": "dcd602d2fd35c203a247304a06fec6654a12f7941b739f9221a064fe8dc3b7f0",
+        "config.json": "953f9c0d463486b10a6871cc2fd59f223b2c70184f49815e7efbcab5d8908b41",
+        "model.safetensors": "53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db",
+        "tokenizer.json": "be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037",
+        "tokenizer_config.json": "acb92769e8195aabd29b7b2137a9e6d6e25c476a4f15aa4355c233426c61576b",
+        "config_sentence_transformers.json": "061ca9d39661d6c6d6de5ba27f79a1cd5770ea247f8d46412a68a498dc5ac9f3",
+        "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+        "sentence_bert_config.json": "fc1993fde0a95c24ec6c022539d41cf6e2f7c9721e5415d6fb6897472a9cd4b7",
+        "special_tokens_map.json": "303df45a03609e4ead04bc3dc1536d0ab19b5358db685b6f3da123d05ec200e3"
+      },
+      "primary_representation": "recommended",
+      "representations": [
+        "recommended"
+      ],
+      "dimension": 384
+    },
+    {
+      "key": "siebert",
+      "display": "SiEBERT RoBERTa-large",
+      "kind": "softmax",
+      "recommended": null,
+      "selection_rationale": "User-requested sentiment-specific comparator; final CLS fixed before scoring.",
+      "repo": "siebert/sentiment-roberta-large-english",
+      "revision": "74cea614e245b0832c770ec9aa51bd58df965b9c",
+      "weight_file": "pytorch_model.bin",
+      "file_sha256": {
+        "vocab.json": "ed19656ea1707df69134c4af35c8ceda2cc9860bf2c3495026153a133670ab5e",
+        "pytorch_model.bin": "805688de73481b1175b1e06f05a971144dceb7e0064b64a84b78a3685eb3209d",
+        "special_tokens_map.json": "7638f5bbbe86ef6d604ef28ad3647dc690d6d117c81c0d63e885416be8da1150",
+        "tokenizer_config.json": "e5fdce4c4d2f83496b184197b9ea8005c0ff88b71797a8bd764b1024bc534871",
+        "config.json": "a019c4e77e23d9d6daf514efd52bf7988ef63a4cf4f01cee85593dc74940fc58",
+        "merges.txt": "fe36cab26d4f4421ed725e10a2e9ddb7f799449c603a96e7f29b5a3c82a95862",
+        "README.md": "2b7079fa0a511fb3b9f7258bc26993ec45ea9baee2a23a985be18936f67a037b"
+      },
+      "primary_representation": "final_cls",
+      "representations": [
+        "final_cls",
+        "head_tanh"
+      ],
+      "dimension": 1024
+    }
+  ],
+  "protocol": {
+    "version": 1,
+    "local_date": "2026-11-04",
+    "frozen_at_utc": "2026-11-04T14:21:40.190529+00:00",
+    "corpus_sha256": "8d46c8be3f7a08e4c8468a1c838ab331f67a43009feaa512d5fafc948b445252",
+    "models_sha256": "2a81c944ab9c1aa4516b1b0a8dbc55917de2bd1dc85a5a6690a9951b76611383",
+    "samples": 25,
+    "main_pairs": 100,
+    "control_pairs": 50,
+    "group_counts": {
+      "same_topic__same_attitude": 10,
+      "same_topic__opposite_attitude": 10,
+      "different_topic__same_attitude": 40,
+      "different_topic__opposite_attitude": 40,
+      "same_topic__not_stated_attitude": 10,
+      "different_topic__not_stated_attitude": 40
+    },
+    "primary_comparison": [
+      "minilm/recommended",
+      "siebert/final_cls"
+    ],
+    "secondary_comparison": [
+      "siebert/head_tanh"
+    ],
+    "representation_definitions": {
+      "minilm/recommended": "384D attention-mask average of final token states, including non-padding special tokens, then L2 normalization; author recipe.",
+      "siebert/final_cls": "1024D final contextual first-token <s> state immediately before the classifier head; diagnostic, not an author-recommended sentence embedding.",
+      "siebert/head_tanh": "1024D tanh of the classifier learned dense transform, immediately before its output projection; secondary diagnostic only, never selected in place of main CLS after seeing results."
+    },
+    "settings": {
+      "device": "cpu",
+      "dtype": "float32",
+      "eval": true,
+      "batch_size": 5,
+      "threads": 4,
+      "seed": 20261104,
+      "deterministic_algorithms": true,
+      "attention_implementation": "eager",
+      "local_files_only": true,
+      "network_inference": false,
+      "truncation": false
+    },
+    "reporting": {
+      "summary": "Arithmetic mean, minimum, maximum, median and negative-cosine count for every complete group.",
+      "main_example_selection": "First positive dessert anchor; same topic dessert and first different topic film, fixed before scores.",
+      "native_sentiment": "Both softmax probabilities for all 25 texts. Accuracy only for 20 distinct explicitly polarized texts; never count repeated pair endpoints as independent classifier cases.",
+      "controls": "No-stated-attitude facts; no neutral gold class and no correctness score because SiEBERT forces positive or negative.",
+      "failures": "Retain classification errors and unexpected cosine signs; no filtering, recentering, projection, text revision, reranking, or model-stage switching."
+    },
+    "limitations": [
+      "Constructed classroom illustration, designed with prior model/exploration knowledge; not a held-out language benchmark.",
+      "All 150 text pairs are unique up to reversal but reuse 25 endpoints; no independence, confidence interval, or population generalization claim.",
+      "Different-topic cells cover all 10 unordered topic combinations in both sentence-template placements; no duplication of reversed identical text pairs.",
+      "Architecture, dimension, training data, objective and extraction differ across models; no isolated causal claim about training goal.",
+      "Cosine geometry, native sentiment predictions, and true semantic understanding are separate quantities."
+    ],
+    "primary_sources": [
+      "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2",
+      "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/blob/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/1_Pooling/config.json",
+      "https://huggingface.co/siebert/sentiment-roberta-large-english",
+      "https://huggingface.co/siebert/sentiment-roberta-large-english/blob/74cea614e245b0832c770ec9aa51bd58df965b9c/config.json",
+      "https://github.com/huggingface/transformers/blob/v4.57.1/src/transformers/models/roberta/modeling_roberta.py"
+    ],
+    "prior_protocol_sha256": "603d66e4ccf87c805f54aad0d194b0fe480f8656bbc67455aec9a9911a668ce9"
+  },
+  "sourceSha256": {
+    "corpus.json": "8d46c8be3f7a08e4c8468a1c838ab331f67a43009feaa512d5fafc948b445252",
+    "samples.csv": "476173daeb280c158f767e02a3870b3fc9022f0859626536d1206418af81856b",
+    "pairs.csv": "67d5dcf0627a74c5fb49e684362efbb7ca4796df7fbd362ccc325b0afd9b49c5",
+    "pair_values.csv": "c2f512f2672f69d851a2c721c7de939a1fc0fb9e1dbc9cc12cacb7406855d3d1",
+    "classification.csv": "8a58612c597c0c195cba37e6f60a8dd6bfeabbc7f04ff0a8c58f9b45f7663cdc",
+    "protocol.json": "92272ab0281e64595e01d72cf84a5f2d8748a08143f5f31a4cca4e9fa3842603",
+    "models.json": "2a81c944ab9c1aa4516b1b0a8dbc55917de2bd1dc85a5a6690a9951b76611383",
+    "slide_table.json": "ca0530ec03c0e311a155c6ebf84276059c9ef5cc2a07877b466f318a73c199b1",
+    "README.md": "091750c06548c40def24fd098b0ad818e69f13a679b1d8d30ffa72ce080dd670",
+    "SOURCE_REVIEW.md": "35ca65fe2943fca46afaa5d9cd7d4c6fdb0dbd5fc10d6a9a8f771ddd98a1d77d"
+  },
+  "earlierExperimentSha256": "d91d0750989fc9d17a51dadd7f8bf702403dd6c290a3c13ccab03b45a1ae55ac"
+}

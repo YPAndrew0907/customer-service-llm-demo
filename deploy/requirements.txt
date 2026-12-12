@@ -1,0 +1,9 @@
+# Lightweight production runtime. Full PyTorch inference remains available in
+# the local development environment; it is intentionally absent from this image.
+numpy==2.3.3
+fastapi==0.150.0
+uvicorn==0.54.0
+anyio==4.15.1
+pydantic==2.14.1
+huggingface-hub==0.36.0
+tokenizers==0.22.1

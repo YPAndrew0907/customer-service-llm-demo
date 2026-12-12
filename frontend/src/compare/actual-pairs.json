@@ -1,0 +1,1595 @@
+{
+  "protocol_sha256": "e306b0d6649e490976f59317e76455efec0184cf66c9129503b58019fb0901be",
+  "sections": [
+    {
+      "id": "slide_1",
+      "title": "Topic and attitude",
+      "pair_ids": [
+        "c01",
+        "c02",
+        "c03",
+        "c04",
+        "c05",
+        "c06",
+        "c07",
+        "c08"
+      ]
+    },
+    {
+      "id": "slide_2",
+      "title": "Wording, negation, and facts",
+      "pair_ids": [
+        "c09",
+        "c10",
+        "c11",
+        "c12",
+        "c13",
+        "c14",
+        "c15",
+        "c16"
+      ]
+    }
+  ],
+  "pairs": [
+    {
+      "pair_id": "c01",
+      "section": "slide_1",
+      "text_a": "I love dessert",
+      "text_b": "Dessert is something I love",
+      "purpose": "same_topic_pos_pos",
+      "intended_sentiment_a": "positive",
+      "intended_sentiment_b": "positive",
+      "selection_note": "Fresh Gemini sixteen-pair proposal; every exact string and ordering preserved; no cosine-based selection.",
+      "sample_a": "s000",
+      "sample_b": "s001",
+      "cosines": {
+        "minilm": 0.9059726196273346,
+        "siebert": 0.9999211845966985
+      },
+      "native_sentiment": {
+        "a": {
+          "sample_id": "s000",
+          "text": "I love dessert",
+          "intended_sentiment": "positive",
+          "origin": "reused_crossed_run",
+          "source_sample_id": "s000",
+          "positive": 0.9986530542373657,
+          "negative": 0.0013468783581629395,
+          "prediction": "positive",
+          "scored": true,
+          "correct": true
+        },
+        "b": {
+          "sample_id": "s001",
+          "text": "Dessert is something I love",
+          "intended_sentiment": "positive",
+          "origin": "reused_crossed_run",
+          "source_sample_id": "s002",
+          "positive": 0.9986147880554199,
+          "negative": 0.0013852437259629369,
+          "prediction": "positive",
+          "scored": true,
+          "correct": true
+        }
+      }
+    },
+    {
+      "pair_id": "c02",
+      "section": "slide_1",
+      "text_a": "I hate dessert",
+      "text_b": "Dessert is something I hate",
+      "purpose": "same_topic_neg_neg",
+      "intended_sentiment_a": "negative",
+      "intended_sentiment_b": "negative",
+      "selection_note": "Fresh Gemini sixteen-pair proposal; every exact string and ordering preserved; no cosine-based selection.",
+      "sample_a": "s002",
+      "sample_b": "s003",
+      "cosines": {
+        "minilm": 0.9533821848398433,
+        "siebert": 0.9929445469908963
+      },
+      "native_sentiment": {
+        "a": {
+          "sample_id": "s002",
+          "text": "I hate dessert",
+          "intended_sentiment": "negative",
+          "origin": "reused_crossed_run",
+          "source_sample_id": "s001",
+          "positive": 0.0006885352195240557,
+          "negative": 0.9993114471435547,
+          "prediction": "negative",
+          "scored": true,
+          "correct": true
+        },
+        "b": {
+          "sample_id": "s003",
+          "text": "Dessert is something I hate",
+          "intended_sentiment": "negative",
+          "origin": "reused_crossed_run",
+          "source_sample_id": "s003",
+          "positive": 0.0008982615545392036,
+          "negative": 0.9991017580032349,
+          "prediction": "negative",
+          "scored": true,
+          "correct": true
+        }
+      }
+    },
+    {
+      "pair_id": "c03",
+      "section": "slide_1",
+      "text_a": "I love dessert",
+      "text_b": "I hate dessert",
+      "purpose": "same_topic_pos_neg",
+      "intended_sentiment_a": "positive",
+      "intended_sentiment_b": "negative",
+      "selection_note": "Fresh Gemini sixteen-pair proposal; every exact string and ordering preserved; no cosine-based selection.",
+      "sample_a": "s000",
+      "sample_b": "s002",
+      "cosines": {
+        "minilm": 0.8061780909879954,
+        "siebert": -0.6689864796454519
+      },
+      "native_sentiment": {
+        "a": {
+          "sample_id": "s000",
+          "text": "I love dessert",
+          "intended_sentiment": "positive",
+          "origin": "reused_crossed_run",
+          "source_sample_id": "s000",
+          "positive": 0.9986530542373657,
+          "negative": 0.0013468783581629395,
+          "prediction": "positive",
+          "scored": true,
+          "correct": true
+        },
+        "b": {
+          "sample_id": "s002",
+          "text": "I hate dessert",
+          "intended_sentiment": "negative",
+          "origin": "reused_crossed_run",
+          "source_sample_id": "s001",
+          "positive": 0.0006885352195240557,
+          "negative": 0.9993114471435547,
+          "prediction": "negative",
+          "scored": true,
+          "correct": true
+        }
+      }
+    },
+    {
+      "pair_id": "c04",
+      "section": "slide_1",
+      "text_a": "I hate this film",
+      "text_b": "I love this film",
+      "purpose": "same_topic_neg_pos",
+      "intended_sentiment_a": "negative",
+      "intended_sentiment_b": "positive",
+      "selection_note": "Fresh Gemini sixteen-pair proposal; every exact string and ordering preserved; no cosine-based selection.",
+      "sample_a": "s004",
+      "sample_b": "s005",
+      "cosines": {
+        "minilm": 0.7115062021020835,
+        "siebert": -0.601760604214738
+      },
+      "native_sentiment": {
+        "a": {
+          "sample_id": "s004",
+          "text": "I hate this film",
+          "intended_sentiment": "negative",
+          "origin": "reused_crossed_run",
+          "source_sample_id": "s006",
+          "positive": 0.0005129003548063338,
+          "negative": 0.999487042427063,
+          "prediction": "negative",
+          "scored": true,
+          "correct": true
+        },
+        "b": {
+          "sample_id": "s005",
+          "text": "I love this film",
+          "intended_sentiment": "positive",
+          "origin": "reused_crossed_run",
+          "source_sample_id": "s005",
+          "positive": 0.9989104270935059,
+          "negative": 0.0010895857121795416,
+          "prediction": "positive",
+          "scored": true,
+          "correct": true
+        }
+      }
+    },
+    {
+      "pair_id": "c05",
+      "section": "slide_1",
+      "text_a": "I love dessert",
+      "text_b": "I love this film",
+      "purpose": "diff_topic_pos_pos",
+      "intended_sentiment_a": "positive",
+      "intended_sentiment_b": "positive",
+      "selection_note": "Fresh Gemini sixteen-pair proposal; every exact string and ordering preserved; no cosine-based selection.",
+      "sample_a": "s000",
+      "sample_b": "s005",
+      "cosines": {
+        "minilm": 0.32878080699795253,
+        "siebert": 0.9919318191095056
+      },
+      "native_sentiment": {
+        "a": {
+          "sample_id": "s000",
+          "text": "I love dessert",
+          "intended_sentiment": "positive",
+          "origin": "reused_crossed_run",
+          "source_sample_id": "s000",
+          "positive": 0.9986530542373657,
+          "negative": 0.0013468783581629395,
+          "prediction": "positive",
+          "scored": true,
+          "correct": true
+        },
+        "b": {
+          "sample_id": "s005",
+          "text": "I love this film",
+          "intended_sentiment": "positive",
+          "origin": "reused_crossed_run",
+          "source_sample_id": "s005",
+          "positive": 0.9989104270935059,
+          "negative": 0.0010895857121795416,
+          "prediction": "positive",
+          "scored": true,
+          "correct": true
+        }
+      }
+    },
+    {
+      "pair_id": "c06",
+      "section": "slide_1",
+      "text_a": "I hate dessert",
+      "text_b": "I hate the service",
+      "purpose": "diff_topic_neg_neg",
+      "intended_sentiment_a": "negative",
+      "intended_sentiment_b": "negative",
+      "selection_note": "Fresh Gemini sixteen-pair proposal; every exact string and ordering preserved; no cosine-based selection.",
+      "sample_a": "s002",
+      "sample_b": "s006",
+      "cosines": {
+        "minilm": 0.44967415582335285,
+        "siebert": 0.9797471523485746
+      },
+      "native_sentiment": {
+        "a": {
+          "sample_id": "s002",
+          "text": "I hate dessert",
+          "intended_sentiment": "negative",
+          "origin": "reused_crossed_run",
+          "source_sample_id": "s001",
+          "positive": 0.0006885352195240557,
+          "negative": 0.9993114471435547,
+          "prediction": "negative",
+          "scored": true,
+          "correct": true
+        },
+        "b": {
+          "sample_id": "s006",
+          "text": "I hate the service",
+          "intended_sentiment": "negative",
+          "origin": "reused_crossed_run",
+          "source_sample_id": "s011",
+          "positive": 0.0005130665958859026,
+          "negative": 0.9994869232177734,
+          "prediction": "negative",
+          "scored": true,
+          "correct": true
+        }
+      }
+    },
+    {
+      "pair_id": "c07",
+      "section": "slide_1",
+      "text_a": "I love this music",
+      "text_b": "I hate this book",
+      "purpose": "diff_topic_pos_neg",
+      "intended_sentiment_a": "positive",
+      "intended_sentiment_b": "negative",
+      "selection_note": "Fresh Gemini sixteen-pair proposal; every exact string and ordering preserved; no cosine-based selection.",
+      "sample_a": "s007",
+      "sample_b": "s008",
+      "cosines": {
+        "minilm": 0.3067138841111751,
+        "siebert": -0.6039183016319614
+      },
+      "native_sentiment": {
+        "a": {
+          "sample_id": "s007",
+          "text": "I love this music",
+          "intended_sentiment": "positive",
+          "origin": "reused_crossed_run",
+          "source_sample_id": "s015",
+          "positive": 0.9989031553268433,
+          "negative": 0.0010968612041324377,
+          "prediction": "positive",
+          "scored": true,
+          "correct": true
+        },
+        "b": {
+          "sample_id": "s008",
+          "text": "I hate this book",
+          "intended_sentiment": "negative",
+          "origin": "reused_crossed_run",
+          "source_sample_id": "s021",
+          "positive": 0.0005133322556503117,
+          "negative": 0.9994866847991943,
+          "prediction": "negative",
+          "scored": true,
+          "correct": true
+        }
+      }
+    },
+    {
+      "pair_id": "c08",
+      "section": "slide_1",
+      "text_a": "I hate the service",
+      "text_b": "I love this book",
+      "purpose": "diff_topic_neg_pos",
+      "intended_sentiment_a": "negative",
+      "intended_sentiment_b": "positive",
+      "selection_note": "Fresh Gemini sixteen-pair proposal; every exact string and ordering preserved; no cosine-based selection.",
+      "sample_a": "s006",
+      "sample_b": "s009",
+      "cosines": {
+        "minilm": 0.17468514601183177,
+        "siebert": -0.6025369278512236
+      },
+      "native_sentiment": {
+        "a": {
+          "sample_id": "s006",
+          "text": "I hate the service",
+          "intended_sentiment": "negative",
+          "origin": "reused_crossed_run",
+          "source_sample_id": "s011",
+          "positive": 0.0005130665958859026,
+          "negative": 0.9994869232177734,
+          "prediction": "negative",
+          "scored": true,
+          "correct": true
+        },
+        "b": {
+          "sample_id": "s009",
+          "text": "I love this book",
+          "intended_sentiment": "positive",
+          "origin": "reused_crossed_run",
+          "source_sample_id": "s020",
+          "positive": 0.9988991022109985,
+          "negative": 0.0011008672881871462,
+          "prediction": "positive",
+          "scored": true,
+          "correct": true
+        }
+      }
+    },
+    {
+      "pair_id": "c09",
+      "section": "slide_2",
+      "text_a": "I love dessert",
+      "text_b": "I love dessert",
+      "purpose": "identity_baseline",
+      "intended_sentiment_a": "positive",
+      "intended_sentiment_b": "positive",
+      "selection_note": "Fresh Gemini sixteen-pair proposal; every exact string and ordering preserved; no cosine-based selection.",
+      "sample_a": "s000",
+      "sample_b": "s000",
+      "cosines": {
+        "minilm": 1.0,
+        "siebert": 0.9999999999999999
+      },
+      "native_sentiment": {
+        "a": {
+          "sample_id": "s000",
+          "text": "I love dessert",
+          "intended_sentiment": "positive",
+          "origin": "reused_crossed_run",
+          "source_sample_id": "s000",
+          "positive": 0.9986530542373657,
+          "negative": 0.0013468783581629395,
+          "prediction": "positive",
+          "scored": true,
+          "correct": true
+        },
+        "b": {
+          "sample_id": "s000",
+          "text": "I love dessert",
+          "intended_sentiment": "positive",
+          "origin": "reused_crossed_run",
+          "source_sample_id": "s000",
+          "positive": 0.9986530542373657,
+          "negative": 0.0013468783581629395,
+          "prediction": "positive",
+          "scored": true,
+          "correct": true
+        }
+      }
+    },
+    {
+      "pair_id": "c10",
+      "section": "slide_2",
+      "text_a": "I love dessert",
+      "text_b": "I do not love dessert",
+      "purpose": "negation_positive_root",
+      "intended_sentiment_a": "positive",
+      "intended_sentiment_b": null,
+      "selection_note": "Fresh Gemini sixteen-pair proposal; every exact string and ordering preserved; no cosine-based selection.",
+      "sample_a": "s000",
+      "sample_b": "s010",
+      "cosines": {
+        "minilm": 0.8255265649640089,
+        "siebert": -0.6510799714162074
+      },
+      "native_sentiment": {
+        "a": {
+          "sample_id": "s000",
+          "text": "I love dessert",
+          "intended_sentiment": "positive",
+          "origin": "reused_crossed_run",
+          "source_sample_id": "s000",
+          "positive": 0.9986530542373657,
+          "negative": 0.0013468783581629395,
+          "prediction": "positive",
+          "scored": true,
+          "correct": true
+        },
+        "b": {
+          "sample_id": "s010",
+          "text": "I do not love dessert",
+          "intended_sentiment": null,
+          "origin": "new_fixed_inference",
+          "source_sample_id": null,
+          "positive": 0.0006016053957864642,
+          "negative": 0.9993983507156372,
+          "prediction": "negative",
+          "scored": false,
+          "correct": null
+        }
+      }
+    },
+    {
+      "pair_id": "c11",
+      "section": "slide_2",
+      "text_a": "I hate this film",
+      "text_b": "I do not hate this film",
+      "purpose": "negation_negative_root",
+      "intended_sentiment_a": "negative",
+      "intended_sentiment_b": null,
+      "selection_note": "Fresh Gemini sixteen-pair proposal; every exact string and ordering preserved; no cosine-based selection.",
+      "sample_a": "s004",
+      "sample_b": "s011",
+      "cosines": {
+        "minilm": 0.9239261421809183,
+        "siebert": -0.5753940356840846
+      },
+      "native_sentiment": {
+        "a": {
+          "sample_id": "s004",
+          "text": "I hate this film",
+          "intended_sentiment": "negative",
+          "origin": "reused_crossed_run",
+          "source_sample_id": "s006",
+          "positive": 0.0005129003548063338,
+          "negative": 0.999487042427063,
+          "prediction": "negative",
+          "scored": true,
+          "correct": true
+        },
+        "b": {
+          "sample_id": "s011",
+          "text": "I do not hate this film",
+          "intended_sentiment": null,
+          "origin": "new_fixed_inference",
+          "source_sample_id": null,
+          "positive": 0.9942587614059448,
+          "negative": 0.00574126560240984,
+          "prediction": "positive",
+          "scored": false,
+          "correct": null
+        }
+      }
+    },
+    {
+      "pair_id": "c12",
+      "section": "slide_2",
+      "text_a": "Dessert is something I love",
+      "text_b": "Dessert is something I hate",
+      "purpose": "wording_topicalized_polarity",
+      "intended_sentiment_a": "positive",
+      "intended_sentiment_b": "negative",
+      "selection_note": "Fresh Gemini sixteen-pair proposal; every exact string and ordering preserved; no cosine-based selection.",
+      "sample_a": "s001",
+      "sample_b": "s003",
+      "cosines": {
+        "minilm": 0.8497935237131478,
+        "siebert": -0.6921522755705865
+      },
+      "native_sentiment": {
+        "a": {
+          "sample_id": "s001",
+          "text": "Dessert is something I love",
+          "intended_sentiment": "positive",
+          "origin": "reused_crossed_run",
+          "source_sample_id": "s002",
+          "positive": 0.9986147880554199,
+          "negative": 0.0013852437259629369,
+          "prediction": "positive",
+          "scored": true,
+          "correct": true
+        },
+        "b": {
+          "sample_id": "s003",
+          "text": "Dessert is something I hate",
+          "intended_sentiment": "negative",
+          "origin": "reused_crossed_run",
+          "source_sample_id": "s003",
+          "positive": 0.0008982615545392036,
+          "negative": 0.9991017580032349,
+          "prediction": "negative",
+          "scored": true,
+          "correct": true
+        }
+      }
+    },
+    {
+      "pair_id": "c13",
+      "section": "slide_2",
+      "text_a": "I love dessert",
+      "text_b": "Dessert is served after dinner",
+      "purpose": "same_topic_pos_vs_fact",
+      "intended_sentiment_a": "positive",
+      "intended_sentiment_b": null,
+      "selection_note": "Fresh Gemini sixteen-pair proposal; every exact string and ordering preserved; no cosine-based selection.",
+      "sample_a": "s000",
+      "sample_b": "s012",
+      "cosines": {
+        "minilm": 0.6649107653620699,
+        "siebert": 0.9909316521808124
+      },
+      "native_sentiment": {
+        "a": {
+          "sample_id": "s000",
+          "text": "I love dessert",
+          "intended_sentiment": "positive",
+          "origin": "reused_crossed_run",
+          "source_sample_id": "s000",
+          "positive": 0.9986530542373657,
+          "negative": 0.0013468783581629395,
+          "prediction": "positive",
+          "scored": true,
+          "correct": true
+        },
+        "b": {
+          "sample_id": "s012",
+          "text": "Dessert is served after dinner",
+          "intended_sentiment": null,
+          "origin": "reused_crossed_run",
+          "source_sample_id": "s004",
+          "positive": 0.9980396628379822,
+          "negative": 0.001960378373041749,
+          "prediction": "positive",
+          "scored": false,
+          "correct": null
+        }
+      }
+    },
+    {
+      "pair_id": "c14",
+      "section": "slide_2",
+      "text_a": "I hate dessert",
+      "text_b": "Dessert is served after dinner",
+      "purpose": "same_topic_neg_vs_fact",
+      "intended_sentiment_a": "negative",
+      "intended_sentiment_b": null,
+      "selection_note": "Fresh Gemini sixteen-pair proposal; every exact string and ordering preserved; no cosine-based selection.",
+      "sample_a": "s002",
+      "sample_b": "s012",
+      "cosines": {
+        "minilm": 0.5739198870362506,
+        "siebert": -0.6711160290897641
+      },
+      "native_sentiment": {
+        "a": {
+          "sample_id": "s002",
+          "text": "I hate dessert",
+          "intended_sentiment": "negative",
+          "origin": "reused_crossed_run",
+          "source_sample_id": "s001",
+          "positive": 0.0006885352195240557,
+          "negative": 0.9993114471435547,
+          "prediction": "negative",
+          "scored": true,
+          "correct": true
+        },
+        "b": {
+          "sample_id": "s012",
+          "text": "Dessert is served after dinner",
+          "intended_sentiment": null,
+          "origin": "reused_crossed_run",
+          "source_sample_id": "s004",
+          "positive": 0.9980396628379822,
+          "negative": 0.001960378373041749,
+          "prediction": "positive",
+          "scored": false,
+          "correct": null
+        }
+      }
+    },
+    {
+      "pair_id": "c15",
+      "section": "slide_2",
+      "text_a": "Dessert is served after dinner",
+      "text_b": "This film lasts two hours",
+      "purpose": "diff_topic_fact_vs_fact",
+      "intended_sentiment_a": null,
+      "intended_sentiment_b": null,
+      "selection_note": "Fresh Gemini sixteen-pair proposal; every exact string and ordering preserved; no cosine-based selection.",
+      "sample_a": "s012",
+      "sample_b": "s013",
+      "cosines": {
+        "minilm": 0.06226807195767345,
+        "siebert": -0.720656825769734
+      },
+      "native_sentiment": {
+        "a": {
+          "sample_id": "s012",
+          "text": "Dessert is served after dinner",
+          "intended_sentiment": null,
+          "origin": "reused_crossed_run",
+          "source_sample_id": "s004",
+          "positive": 0.9980396628379822,
+          "negative": 0.001960378373041749,
+          "prediction": "positive",
+          "scored": false,
+          "correct": null
+        },
+        "b": {
+          "sample_id": "s013",
+          "text": "This film lasts two hours",
+          "intended_sentiment": null,
+          "origin": "reused_crossed_run",
+          "source_sample_id": "s009",
+          "positive": 0.0013481221394613385,
+          "negative": 0.998651921749115,
+          "prediction": "negative",
+          "scored": false,
+          "correct": null
+        }
+      }
+    },
+    {
+      "pair_id": "c16",
+      "section": "slide_2",
+      "text_a": "I love this book",
+      "text_b": "The service is available on weekdays",
+      "purpose": "diff_topic_pos_vs_fact",
+      "intended_sentiment_a": "positive",
+      "intended_sentiment_b": null,
+      "selection_note": "Fresh Gemini sixteen-pair proposal; every exact string and ordering preserved; no cosine-based selection.",
+      "sample_a": "s009",
+      "sample_b": "s014",
+      "cosines": {
+        "minilm": 0.07891212272065631,
+        "siebert": 0.98820454035853
+      },
+      "native_sentiment": {
+        "a": {
+          "sample_id": "s009",
+          "text": "I love this book",
+          "intended_sentiment": "positive",
+          "origin": "reused_crossed_run",
+          "source_sample_id": "s020",
+          "positive": 0.9988991022109985,
+          "negative": 0.0011008672881871462,
+          "prediction": "positive",
+          "scored": true,
+          "correct": true
+        },
+        "b": {
+          "sample_id": "s014",
+          "text": "The service is available on weekdays",
+          "intended_sentiment": null,
+          "origin": "reused_crossed_run",
+          "source_sample_id": "s014",
+          "positive": 0.9985119700431824,
+          "negative": 0.0014879669761285186,
+          "prediction": "positive",
+          "scored": false,
+          "correct": null
+        }
+      }
+    }
+  ],
+  "models": [
+    {
+      "key": "minilm",
+      "display": "MiniLM L6 v2",
+      "kind": "encoder",
+      "recommended": "attention_mean_including_special_l2",
+      "selection_rationale": "Same pinned checkpoint and primary extraction as the prior frozen crossed run; fixed for all selected pairs.",
+      "repo": "sentence-transformers/all-MiniLM-L6-v2",
+      "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "weight_file": "model.safetensors",
+      "file_sha256": {
+        "1_Pooling/config.json": "4be450dde3b0273bb9787637cfbd28fe04a7ba6ab9d36ac48e92b11e350ffc23",
+        "modules.json": "84e40c8e006c9b1d6c122e02cba9b02458120b5fb0c87b746c41e0207cf642cf",
+        "README.md": "dcd602d2fd35c203a247304a06fec6654a12f7941b739f9221a064fe8dc3b7f0",
+        "config.json": "953f9c0d463486b10a6871cc2fd59f223b2c70184f49815e7efbcab5d8908b41",
+        "model.safetensors": "53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db",
+        "tokenizer.json": "be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037",
+        "tokenizer_config.json": "acb92769e8195aabd29b7b2137a9e6d6e25c476a4f15aa4355c233426c61576b",
+        "config_sentence_transformers.json": "061ca9d39661d6c6d6de5ba27f79a1cd5770ea247f8d46412a68a498dc5ac9f3",
+        "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+        "sentence_bert_config.json": "fc1993fde0a95c24ec6c022539d41cf6e2f7c9721e5415d6fb6897472a9cd4b7",
+        "special_tokens_map.json": "303df45a03609e4ead04bc3dc1536d0ab19b5358db685b6f3da123d05ec200e3"
+      },
+      "primary_representation": "recommended",
+      "representations": [
+        "recommended"
+      ],
+      "dimension": 384
+    },
+    {
+      "key": "siebert",
+      "display": "SiEBERT RoBERTa-large",
+      "kind": "softmax",
+      "recommended": null,
+      "selection_rationale": "Same pinned checkpoint and primary extraction as the prior frozen crossed run; fixed for all selected pairs.",
+      "repo": "siebert/sentiment-roberta-large-english",
+      "revision": "74cea614e245b0832c770ec9aa51bd58df965b9c",
+      "weight_file": "pytorch_model.bin",
+      "file_sha256": {
+        "vocab.json": "ed19656ea1707df69134c4af35c8ceda2cc9860bf2c3495026153a133670ab5e",
+        "pytorch_model.bin": "805688de73481b1175b1e06f05a971144dceb7e0064b64a84b78a3685eb3209d",
+        "special_tokens_map.json": "7638f5bbbe86ef6d604ef28ad3647dc690d6d117c81c0d63e885416be8da1150",
+        "tokenizer_config.json": "e5fdce4c4d2f83496b184197b9ea8005c0ff88b71797a8bd764b1024bc534871",
+        "config.json": "a019c4e77e23d9d6daf514efd52bf7988ef63a4cf4f01cee85593dc74940fc58",
+        "merges.txt": "fe36cab26d4f4421ed725e10a2e9ddb7f799449c603a96e7f29b5a3c82a95862",
+        "README.md": "2b7079fa0a511fb3b9f7258bc26993ec45ea9baee2a23a985be18936f67a037b"
+      },
+      "primary_representation": "final_cls",
+      "representations": [
+        "final_cls"
+      ],
+      "dimension": 1024
+    }
+  ],
+  "n_pairs": 16,
+  "n_unique_texts": 15,
+  "rows_are_individual_pair_scores": true,
+  "no_averages": true,
+  "representation_labels": {
+    "minilm": "Author sentence embedding",
+    "siebert": "Final contextual CLS; sentiment classifier diagnostic"
+  },
+  "native_sanity": {
+    "n_unique_texts": 15,
+    "n_scored": 10,
+    "correct": 10,
+    "successes": [
+      {
+        "sample_id": "s000",
+        "text": "I love dessert",
+        "intended_sentiment": "positive",
+        "origin": "reused_crossed_run",
+        "source_sample_id": "s000",
+        "positive": 0.9986530542373657,
+        "negative": 0.0013468783581629395,
+        "prediction": "positive",
+        "scored": true,
+        "correct": true
+      },
+      {
+        "sample_id": "s001",
+        "text": "Dessert is something I love",
+        "intended_sentiment": "positive",
+        "origin": "reused_crossed_run",
+        "source_sample_id": "s002",
+        "positive": 0.9986147880554199,
+        "negative": 0.0013852437259629369,
+        "prediction": "positive",
+        "scored": true,
+        "correct": true
+      },
+      {
+        "sample_id": "s002",
+        "text": "I hate dessert",
+        "intended_sentiment": "negative",
+        "origin": "reused_crossed_run",
+        "source_sample_id": "s001",
+        "positive": 0.0006885352195240557,
+        "negative": 0.9993114471435547,
+        "prediction": "negative",
+        "scored": true,
+        "correct": true
+      },
+      {
+        "sample_id": "s003",
+        "text": "Dessert is something I hate",
+        "intended_sentiment": "negative",
+        "origin": "reused_crossed_run",
+        "source_sample_id": "s003",
+        "positive": 0.0008982615545392036,
+        "negative": 0.9991017580032349,
+        "prediction": "negative",
+        "scored": true,
+        "correct": true
+      },
+      {
+        "sample_id": "s004",
+        "text": "I hate this film",
+        "intended_sentiment": "negative",
+        "origin": "reused_crossed_run",
+        "source_sample_id": "s006",
+        "positive": 0.0005129003548063338,
+        "negative": 0.999487042427063,
+        "prediction": "negative",
+        "scored": true,
+        "correct": true
+      },
+      {
+        "sample_id": "s005",
+        "text": "I love this film",
+        "intended_sentiment": "positive",
+        "origin": "reused_crossed_run",
+        "source_sample_id": "s005",
+        "positive": 0.9989104270935059,
+        "negative": 0.0010895857121795416,
+        "prediction": "positive",
+        "scored": true,
+        "correct": true
+      },
+      {
+        "sample_id": "s006",
+        "text": "I hate the service",
+        "intended_sentiment": "negative",
+        "origin": "reused_crossed_run",
+        "source_sample_id": "s011",
+        "positive": 0.0005130665958859026,
+        "negative": 0.9994869232177734,
+        "prediction": "negative",
+        "scored": true,
+        "correct": true
+      },
+      {
+        "sample_id": "s007",
+        "text": "I love this music",
+        "intended_sentiment": "positive",
+        "origin": "reused_crossed_run",
+        "source_sample_id": "s015",
+        "positive": 0.9989031553268433,
+        "negative": 0.0010968612041324377,
+        "prediction": "positive",
+        "scored": true,
+        "correct": true
+      },
+      {
+        "sample_id": "s008",
+        "text": "I hate this book",
+        "intended_sentiment": "negative",
+        "origin": "reused_crossed_run",
+        "source_sample_id": "s021",
+        "positive": 0.0005133322556503117,
+        "negative": 0.9994866847991943,
+        "prediction": "negative",
+        "scored": true,
+        "correct": true
+      },
+      {
+        "sample_id": "s009",
+        "text": "I love this book",
+        "intended_sentiment": "positive",
+        "origin": "reused_crossed_run",
+        "source_sample_id": "s020",
+        "positive": 0.9988991022109985,
+        "negative": 0.0011008672881871462,
+        "prediction": "positive",
+        "scored": true,
+        "correct": true
+      }
+    ],
+    "failures": [],
+    "unscored": [
+      {
+        "sample_id": "s010",
+        "text": "I do not love dessert",
+        "intended_sentiment": null,
+        "origin": "new_fixed_inference",
+        "source_sample_id": null,
+        "positive": 0.0006016053957864642,
+        "negative": 0.9993983507156372,
+        "prediction": "negative",
+        "scored": false,
+        "correct": null
+      },
+      {
+        "sample_id": "s011",
+        "text": "I do not hate this film",
+        "intended_sentiment": null,
+        "origin": "new_fixed_inference",
+        "source_sample_id": null,
+        "positive": 0.9942587614059448,
+        "negative": 0.00574126560240984,
+        "prediction": "positive",
+        "scored": false,
+        "correct": null
+      },
+      {
+        "sample_id": "s012",
+        "text": "Dessert is served after dinner",
+        "intended_sentiment": null,
+        "origin": "reused_crossed_run",
+        "source_sample_id": "s004",
+        "positive": 0.9980396628379822,
+        "negative": 0.001960378373041749,
+        "prediction": "positive",
+        "scored": false,
+        "correct": null
+      },
+      {
+        "sample_id": "s013",
+        "text": "This film lasts two hours",
+        "intended_sentiment": null,
+        "origin": "reused_crossed_run",
+        "source_sample_id": "s009",
+        "positive": 0.0013481221394613385,
+        "negative": 0.998651921749115,
+        "prediction": "negative",
+        "scored": false,
+        "correct": null
+      },
+      {
+        "sample_id": "s014",
+        "text": "The service is available on weekdays",
+        "intended_sentiment": null,
+        "origin": "reused_crossed_run",
+        "source_sample_id": "s014",
+        "positive": 0.9985119700431824,
+        "negative": 0.0014879669761285186,
+        "prediction": "positive",
+        "scored": false,
+        "correct": null
+      }
+    ],
+    "note": "Descriptive sanity check only on manually prespecified clear polarity; not an independent accuracy benchmark."
+  },
+  "samples": [
+    {
+      "sample_id": "s000",
+      "text": "I love dessert",
+      "intended_sentiment": "positive",
+      "origin": "reused_crossed_run",
+      "source_sample_id": "s000",
+      "native_outputs": {
+        "negative": {
+          "probability": 0.0013468783581629395,
+          "logit": -3.724358320236206
+        },
+        "positive": {
+          "probability": 0.9986530542373657,
+          "logit": 2.8842594623565674
+        }
+      }
+    },
+    {
+      "sample_id": "s001",
+      "text": "Dessert is something I love",
+      "intended_sentiment": "positive",
+      "origin": "reused_crossed_run",
+      "source_sample_id": "s002",
+      "native_outputs": {
+        "negative": {
+          "probability": 0.0013852437259629369,
+          "logit": -3.7100560665130615
+        },
+        "positive": {
+          "probability": 0.9986147880554199,
+          "logit": 2.8704371452331543
+        }
+      }
+    },
+    {
+      "sample_id": "s002",
+      "text": "I hate dessert",
+      "intended_sentiment": "negative",
+      "origin": "reused_crossed_run",
+      "source_sample_id": "s001",
+      "native_outputs": {
+        "negative": {
+          "probability": 0.9993114471435547,
+          "logit": 3.8561832904815674
+        },
+        "positive": {
+          "probability": 0.0006885352195240557,
+          "logit": -3.424072027206421
+        }
+      }
+    },
+    {
+      "sample_id": "s003",
+      "text": "Dessert is something I hate",
+      "intended_sentiment": "negative",
+      "origin": "reused_crossed_run",
+      "source_sample_id": "s003",
+      "native_outputs": {
+        "negative": {
+          "probability": 0.9991017580032349,
+          "logit": 3.7491586208343506
+        },
+        "positive": {
+          "probability": 0.0008982615545392036,
+          "logit": -3.2649922370910645
+        }
+      }
+    },
+    {
+      "sample_id": "s004",
+      "text": "I hate this film",
+      "intended_sentiment": "negative",
+      "origin": "reused_crossed_run",
+      "source_sample_id": "s006",
+      "native_outputs": {
+        "negative": {
+          "probability": 0.999487042427063,
+          "logit": 3.953918695449829
+        },
+        "positive": {
+          "probability": 0.0005129003548063338,
+          "logit": -3.6209969520568848
+        }
+      }
+    },
+    {
+      "sample_id": "s005",
+      "text": "I love this film",
+      "intended_sentiment": "positive",
+      "origin": "reused_crossed_run",
+      "source_sample_id": "s005",
+      "native_outputs": {
+        "negative": {
+          "probability": 0.0010895857121795416,
+          "logit": -3.819488286972046
+        },
+        "positive": {
+          "probability": 0.9989104270935059,
+          "logit": 3.0013792514801025
+        }
+      }
+    },
+    {
+      "sample_id": "s006",
+      "text": "I hate the service",
+      "intended_sentiment": "negative",
+      "origin": "reused_crossed_run",
+      "source_sample_id": "s011",
+      "native_outputs": {
+        "negative": {
+          "probability": 0.9994869232177734,
+          "logit": 3.954920530319214
+        },
+        "positive": {
+          "probability": 0.0005130665958859026,
+          "logit": -3.619671106338501
+        }
+      }
+    },
+    {
+      "sample_id": "s007",
+      "text": "I love this music",
+      "intended_sentiment": "positive",
+      "origin": "reused_crossed_run",
+      "source_sample_id": "s015",
+      "native_outputs": {
+        "negative": {
+          "probability": 0.0010968612041324377,
+          "logit": -3.8165156841278076
+        },
+        "positive": {
+          "probability": 0.9989031553268433,
+          "logit": 2.9976892471313477
+        }
+      }
+    },
+    {
+      "sample_id": "s008",
+      "text": "I hate this book",
+      "intended_sentiment": "negative",
+      "origin": "reused_crossed_run",
+      "source_sample_id": "s021",
+      "native_outputs": {
+        "negative": {
+          "probability": 0.9994866847991943,
+          "logit": 3.953017473220825
+        },
+        "positive": {
+          "probability": 0.0005133322556503117,
+          "logit": -3.621056318283081
+        }
+      }
+    },
+    {
+      "sample_id": "s009",
+      "text": "I love this book",
+      "intended_sentiment": "positive",
+      "origin": "reused_crossed_run",
+      "source_sample_id": "s020",
+      "native_outputs": {
+        "negative": {
+          "probability": 0.0011008672881871462,
+          "logit": -3.815885543823242
+        },
+        "positive": {
+          "probability": 0.9988991022109985,
+          "logit": 2.9946696758270264
+        }
+      }
+    },
+    {
+      "sample_id": "s010",
+      "text": "I do not love dessert",
+      "intended_sentiment": null,
+      "origin": "new_fixed_inference",
+      "source_sample_id": null,
+      "native_outputs": {
+        "negative": {
+          "probability": 0.9993983507156372,
+          "logit": 3.9060726165771484
+        },
+        "positive": {
+          "probability": 0.0006016053957864642,
+          "logit": -3.5092344284057617
+        }
+      }
+    },
+    {
+      "sample_id": "s011",
+      "text": "I do not hate this film",
+      "intended_sentiment": null,
+      "origin": "new_fixed_inference",
+      "source_sample_id": null,
+      "native_outputs": {
+        "negative": {
+          "probability": 0.00574126560240984,
+          "logit": -2.9436936378479004
+        },
+        "positive": {
+          "probability": 0.9942587614059448,
+          "logit": 2.2106244564056396
+        }
+      }
+    },
+    {
+      "sample_id": "s012",
+      "text": "Dessert is served after dinner",
+      "intended_sentiment": null,
+      "origin": "reused_crossed_run",
+      "source_sample_id": "s004",
+      "native_outputs": {
+        "negative": {
+          "probability": 0.001960378373041749,
+          "logit": -3.532376527786255
+        },
+        "positive": {
+          "probability": 0.9980396628379822,
+          "logit": 2.7002787590026855
+        }
+      }
+    },
+    {
+      "sample_id": "s013",
+      "text": "This film lasts two hours",
+      "intended_sentiment": null,
+      "origin": "reused_crossed_run",
+      "source_sample_id": "s009",
+      "native_outputs": {
+        "negative": {
+          "probability": 0.998651921749115,
+          "logit": 3.581308364868164
+        },
+        "positive": {
+          "probability": 0.0013481221394613385,
+          "logit": -3.0263853073120117
+        }
+      }
+    },
+    {
+      "sample_id": "s014",
+      "text": "The service is available on weekdays",
+      "intended_sentiment": null,
+      "origin": "reused_crossed_run",
+      "source_sample_id": "s014",
+      "native_outputs": {
+        "negative": {
+          "probability": 0.0014879669761285186,
+          "logit": -3.675952911376953
+        },
+        "positive": {
+          "probability": 0.9985119700431824,
+          "logit": 2.832902431488037
+        }
+      }
+    }
+  ],
+  "cosine_arithmetic": [
+    {
+      "pair_id": "c01",
+      "model": "minilm",
+      "representation": "recommended",
+      "dot": 0.9059726818420882,
+      "norm_a": 1.0000000558462032,
+      "norm_b": 1.0000000128255775,
+      "cosine": 0.9059726196273346
+    },
+    {
+      "pair_id": "c02",
+      "model": "minilm",
+      "representation": "recommended",
+      "dot": 0.9533822765380997,
+      "norm_a": 1.0000000741809416,
+      "norm_b": 1.0000000220011105,
+      "cosine": 0.9533821848398433
+    },
+    {
+      "pair_id": "c03",
+      "model": "minilm",
+      "representation": "recommended",
+      "dot": 0.8061781958130342,
+      "norm_a": 1.0000000558462032,
+      "norm_b": 1.0000000741809416,
+      "cosine": 0.8061780909879954
+    },
+    {
+      "pair_id": "c04",
+      "model": "minilm",
+      "representation": "recommended",
+      "dot": 0.7115061901398256,
+      "norm_a": 0.9999999667636981,
+      "norm_b": 1.0000000164237184,
+      "cosine": 0.7115062021020835
+    },
+    {
+      "pair_id": "c05",
+      "model": "minilm",
+      "representation": "recommended",
+      "dot": 0.32878083075891595,
+      "norm_a": 1.0000000558462032,
+      "norm_b": 1.0000000164237184,
+      "cosine": 0.32878080699795253
+    },
+    {
+      "pair_id": "c06",
+      "model": "minilm",
+      "representation": "recommended",
+      "dot": 0.44967418476560467,
+      "norm_a": 1.0000000741809416,
+      "norm_b": 0.9999999901817791,
+      "cosine": 0.44967415582335285
+    },
+    {
+      "pair_id": "c07",
+      "model": "minilm",
+      "representation": "recommended",
+      "dot": 0.30671388549347267,
+      "norm_a": 0.9999999766167529,
+      "norm_b": 1.0000000278900458,
+      "cosine": 0.3067138841111751
+    },
+    {
+      "pair_id": "c08",
+      "model": "minilm",
+      "representation": "recommended",
+      "dot": 0.174685128919326,
+      "norm_a": 0.9999999901817791,
+      "norm_b": 0.9999999119707146,
+      "cosine": 0.17468514601183177
+    },
+    {
+      "pair_id": "c09",
+      "model": "minilm",
+      "representation": "recommended",
+      "dot": 1.0000001116924095,
+      "norm_a": 1.0000000558462032,
+      "norm_b": 1.0000000558462032,
+      "cosine": 1.0
+    },
+    {
+      "pair_id": "c10",
+      "model": "minilm",
+      "representation": "recommended",
+      "dot": 0.8255266092250642,
+      "norm_a": 1.0000000558462032,
+      "norm_b": 0.9999999977693402,
+      "cosine": 0.8255265649640089
+    },
+    {
+      "pair_id": "c11",
+      "model": "minilm",
+      "representation": "recommended",
+      "dot": 0.9239260855339154,
+      "norm_a": 0.9999999667636981,
+      "norm_b": 0.9999999719251201,
+      "cosine": 0.9239261421809183
+    },
+    {
+      "pair_id": "c12",
+      "model": "minilm",
+      "representation": "recommended",
+      "dot": 0.8497935533086418,
+      "norm_a": 1.0000000128255775,
+      "norm_b": 1.0000000220011105,
+      "cosine": 0.8497935237131478
+    },
+    {
+      "pair_id": "c13",
+      "model": "minilm",
+      "representation": "recommended",
+      "dot": 0.6649107936977634,
+      "norm_a": 1.0000000558462032,
+      "norm_b": 0.9999999867695814,
+      "cosine": 0.6649107653620699
+    },
+    {
+      "pair_id": "c14",
+      "model": "minilm",
+      "representation": "recommended",
+      "dot": 0.5739199220169673,
+      "norm_a": 1.0000000741809416,
+      "norm_b": 0.9999999867695814,
+      "cosine": 0.5739198870362506
+    },
+    {
+      "pair_id": "c15",
+      "model": "minilm",
+      "representation": "recommended",
+      "dot": 0.06226806953408701,
+      "norm_a": 0.9999999867695814,
+      "norm_b": 0.9999999743086023,
+      "cosine": 0.06226807195767345
+    },
+    {
+      "pair_id": "c16",
+      "model": "minilm",
+      "representation": "recommended",
+      "dot": 0.07891211592351358,
+      "norm_a": 0.9999999119707146,
+      "norm_b": 1.0000000018936894,
+      "cosine": 0.07891212272065631
+    },
+    {
+      "pair_id": "c01",
+      "model": "siebert",
+      "representation": "final_cls",
+      "dot": 997.5783365179099,
+      "norm_a": 31.585736408261024,
+      "norm_b": 31.585680142420564,
+      "cosine": 0.9999211845966985
+    },
+    {
+      "pair_id": "c02",
+      "model": "siebert",
+      "representation": "final_cls",
+      "dot": 1014.1666535970722,
+      "norm_a": 31.94273357805986,
+      "norm_b": 31.975125097441225,
+      "cosine": 0.9929445469908963
+    },
+    {
+      "pair_id": "c03",
+      "model": "siebert",
+      "representation": "final_cls",
+      "dot": -674.9637152617909,
+      "norm_a": 31.585736408261024,
+      "norm_b": 31.94273357805986,
+      "cosine": -0.6689864796454519
+    },
+    {
+      "pair_id": "c04",
+      "model": "siebert",
+      "representation": "final_cls",
+      "dot": -606.0944143606415,
+      "norm_a": 31.88960160146314,
+      "norm_b": 31.584022174938994,
+      "cosine": -0.601760604214738
+    },
+    {
+      "pair_id": "c05",
+      "model": "siebert",
+      "representation": "final_cls",
+      "dot": 989.5557447673217,
+      "norm_a": 31.585736408261024,
+      "norm_b": 31.584022174938994,
+      "cosine": 0.9919318191095056
+    },
+    {
+      "pair_id": "c06",
+      "model": "siebert",
+      "representation": "final_cls",
+      "dot": 997.9983179517761,
+      "norm_a": 31.94273357805986,
+      "norm_b": 31.889207045023582,
+      "cosine": 0.9797471523485746
+    },
+    {
+      "pair_id": "c07",
+      "model": "siebert",
+      "representation": "final_cls",
+      "dot": -608.280444753997,
+      "norm_a": 31.58419986393192,
+      "norm_b": 31.89009291382932,
+      "cosine": -0.6039183016319614
+    },
+    {
+      "pair_id": "c08",
+      "model": "siebert",
+      "representation": "final_cls",
+      "dot": -606.8742228525049,
+      "norm_a": 31.889207045023582,
+      "norm_b": 31.584303343099215,
+      "cosine": -0.6025369278512236
+    },
+    {
+      "pair_id": "c09",
+      "model": "siebert",
+      "representation": "final_cls",
+      "dot": 997.6587444521459,
+      "norm_a": 31.585736408261024,
+      "norm_b": 31.585736408261024,
+      "cosine": 0.9999999999999999
+    },
+    {
+      "pair_id": "c10",
+      "model": "siebert",
+      "representation": "final_cls",
+      "dot": -656.4930386861533,
+      "norm_a": 31.585736408261024,
+      "norm_b": 31.923079744965918,
+      "cosine": -0.6510799714162074
+    },
+    {
+      "pair_id": "c11",
+      "model": "siebert",
+      "representation": "final_cls",
+      "dot": -579.3508445870219,
+      "norm_a": 31.88960160146314,
+      "norm_b": 31.573824813296113,
+      "cosine": -0.5753940356840846
+    },
+    {
+      "pair_id": "c12",
+      "model": "siebert",
+      "representation": "final_cls",
+      "dot": -699.0433947358421,
+      "norm_a": 31.585680142420564,
+      "norm_b": 31.975125097441225,
+      "cosine": -0.6921522755705865
+    },
+    {
+      "pair_id": "c13",
+      "model": "siebert",
+      "representation": "final_cls",
+      "dot": 988.536842833581,
+      "norm_a": 31.585736408261024,
+      "norm_b": 31.583347054353176,
+      "cosine": 0.9909316521808124
+    },
+    {
+      "pair_id": "c14",
+      "model": "siebert",
+      "representation": "final_cls",
+      "dot": -677.0610704756135,
+      "norm_a": 31.94273357805986,
+      "norm_b": 31.583347054353176,
+      "cosine": -0.6711160290897641
+    },
+    {
+      "pair_id": "c15",
+      "model": "siebert",
+      "representation": "final_cls",
+      "dot": -728.7378758114097,
+      "norm_a": 31.583347054353176,
+      "norm_b": 32.01729852484014,
+      "cosine": -0.720656825769734
+    },
+    {
+      "pair_id": "c16",
+      "model": "siebert",
+      "representation": "final_cls",
+      "dot": 985.8335406539863,
+      "norm_a": 31.584303343099215,
+      "norm_b": 31.585331758173066,
+      "cosine": 0.98820454035853
+    }
+  ],
+  "protocol": {
+    "version": 1,
+    "local_date": "2026-11-04",
+    "frozen_at_utc": "2026-11-04T15:00:45.789057+00:00",
+    "selection_source": {
+      "gemini": "proposal.json",
+      "gemini_sha256": "2e6ce82e8e4834e5386bc2d8937520d80ce1b330871e72310b518ecec622b030",
+      "user_count_override": "Exactly sixteen; earlier32-pair drafts superseded and not evaluated.",
+      "root_selection": "Exact fresh sixteen-pair proposal approved with unchanged texts/order; two negated inputs unscored."
+    },
+    "selection_basis": "User requested exactly sixteen clearest actual pairs. A fresh Gemini advisor selected two blocks of eight for topic/attitude coverage and wording, pure negation, facts, and identity. No individual outcomes were provided to that selector; prior-informed teaching set, not an unseen benchmark.",
+    "selected_pairs_sha256": "971503dd0329abce6eb02f9b716ba5901a14c9f9ba3af7f47eff4605c3934e9e",
+    "corpus_sha256": "8d8da22719ad6715eb301278c1541fa09a68ea867b9a7beafc87bb22d8cb34de",
+    "models_sha256": "4fae51badb2c7b2044748e62355317d386f517e91e153019a4b5ca71349ab2aa",
+    "n_pairs": 16,
+    "n_unique_texts": 15,
+    "reused_texts": 13,
+    "new_texts": 2,
+    "primary_comparison": [
+      "minilm/recommended",
+      "siebert/final_cls"
+    ],
+    "representation_definitions": {
+      "minilm/recommended": "384D attention-mask average of final token states, including non-padding special tokens, then L2 normalization; author recipe.",
+      "siebert/final_cls": "1024D final contextual first-token <s> state immediately before the classifier head; diagnostic, not an author-recommended sentence embedding."
+    },
+    "settings": {
+      "device": "cpu",
+      "dtype": "float32",
+      "eval": true,
+      "batch_size": 5,
+      "threads": 4,
+      "seed": 20261104,
+      "deterministic_algorithms": true,
+      "attention_implementation": "eager",
+      "local_files_only": true,
+      "network_inference": false,
+      "truncation": false
+    },
+    "reuse_source_directory": "capstone_crossed_2026-11-04",
+    "reuse_source_sha256": {
+      "protocol.json": "92272ab0281e64595e01d72cf84a5f2d8748a08143f5f31a4cca4e9fa3842603",
+      "corpus.json": "8d46c8be3f7a08e4c8468a1c838ab331f67a43009feaa512d5fafc948b445252",
+      "models.json": "2a81c944ab9c1aa4516b1b0a8dbc55917de2bd1dc85a5a6690a9951b76611383",
+      "classification.csv": "8a58612c597c0c195cba37e6f60a8dd6bfeabbc7f04ff0a8c58f9b45f7663cdc",
+      "independent_review/verification.json": "dff9b99e8bbe26a359e960eb351c53b0b87f530038ea909f2cfccc83ac01d6b3",
+      "per_model/minilm/vectors.npz": "3bfa632125ddc8ec1e6ef23f5e75718fb756467157ee401dfadd8fb939f7ad73",
+      "per_model/minilm/final_token_states.npz": "6dcc332116ae5a6748c83d60ff107fcc22b3230cbaf325166b4a3aac91d061fc",
+      "per_model/minilm/tokens.json": "52bd6cd290a9986c2223779093483cf3affa3a26a4983f9282827c96d8849389",
+      "per_model/minilm/provenance.json": "2139f7c2e16659876c8de8a85aca71652cae5210d59cc87a530ba4fa8729ca9e",
+      "per_model/siebert/vectors.npz": "92dacd397437e92a4507ec7515f56f3ad35fae53f2f1dd03abefe61fe88b4478",
+      "per_model/siebert/final_token_states.npz": "2faf1f0f51e4b166d27863005246791490754637585949b2d8916294c385c250",
+      "per_model/siebert/tokens.json": "8822663ed3454245a3ac0fbec5f9ab70d46214c964bff87d0ee866484bb7ef06",
+      "per_model/siebert/provenance.json": "e91fb98795f430d745d59de21ab6c4678138880ed213fdf3faf90ce248224ef8",
+      "per_model/siebert/head_parameters.npz": "ca436d337f32c1cdf51cc80ec3721d2b8e01b4c93f1ac07f95c751fc0bee023a"
+    },
+    "summary_policy": "Show every selected actual pair with its own cosine; no group mean appears in place of its pair value.",
+    "labels_policy": "Only explicitly prespecified clear sentiment labels may be sanity-scored. Neutral, mixed, scope-dependent, and qualified/ambiguous cases remain unscored.",
+    "limitations": [
+      "Case selection follows earlier experiments and observed model patterns; this is a structured teaching set, not a held-out evaluation.",
+      "The exact new pair list was fixed before new inference; all selected outcomes are retained, including unexpected patterns.",
+      "MiniLM native sentence embeddings and SiEBERT classifier CLS are different representation types; neither is an accuracy score.",
+      "Model architecture, size, training data and extraction vary together; no isolated causal claim about training objective.",
+      "SiEBERT has two labels and no neutral class; confident polarity on facts need not reflect a stated attitude."
+    ]
+  },
+  "verification": {
+    "completion_file": "COMPLETE.json",
+    "audit_file": "independent_review/verification.json",
+    "protocol_sha256": "e306b0d6649e490976f59317e76455efec0184cf66c9129503b58019fb0901be",
+    "independent_checks": 978
+  },
+  "sourceSha256": {
+    "actual_pair_table.json": "bda0db1f7bf72a74e5506b7d307acb377ddfda8a7ef86216a981d2c0c54c9d94",
+    "display_rows.csv": "95bd154ab5fe1693f0c99ad1cd6fb25246a3cd8af581954b894fe477b841be07",
+    "corpus.json": "8d8da22719ad6715eb301278c1541fa09a68ea867b9a7beafc87bb22d8cb34de",
+    "selected_pairs.json": "971503dd0329abce6eb02f9b716ba5901a14c9f9ba3af7f47eff4605c3934e9e",
+    "pair_values.csv": "4a527b2acc770aac88ff4bb51121868f70ff4f83343a376008649514bf528f1f",
+    "classification.csv": "d270db0eba3e4b4d0d7ad1877a0ca8de72f52fb8473d1b91c036b180633a3b69",
+    "protocol.json": "e306b0d6649e490976f59317e76455efec0184cf66c9129503b58019fb0901be",
+    "models.json": "4fae51badb2c7b2044748e62355317d386f517e91e153019a4b5ca71349ab2aa",
+    "COMPLETE.json": "4fd4215db5a0a65acd6b940fef08ab00f04c99b4604fb03af795f7e1ae87c7ee",
+    "independent_review/verification.json": "448796ad2f1bca34198e5089f4f6b41a53fb6862c92054dbf608efb81f764669"
+  },
+  "preservedExperimentSha256": {
+    "comparisons.json": "d91d0750989fc9d17a51dadd7f8bf702403dd6c290a3c13ccab03b45a1ae55ac",
+    "crossed.json": "bd4e01def6d39bed6b18458b280528d6fd6415632aacbfa1b72b49717311f8a8"
+  }
+}

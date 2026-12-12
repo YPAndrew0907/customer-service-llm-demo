@@ -1,0 +1,40 @@
+.crossed-page { width: min(960px, 100%); }
+.crossed-title { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 10px 20px; margin: 24px 0 20px; }
+.crossed-title h1 { font-size: 29px; line-height: 1.2; font-weight: 600; letter-spacing: -.025em; margin: 0; }
+.crossed-title > a { font-size: 14px; }
+.crossed-pair { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 28px; padding: 14px 0; border-top: 1px solid #39404d; border-bottom: 1px solid #39404d; }
+.crossed-sentence { min-width: 0; }
+.crossed-words { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 6px; margin-top: 5px; font-size: 22px; line-height: 1.45; }
+.crossed-words select { field-sizing: content; min-width: 0; max-width: 100%; color: var(--text); background: var(--bg); border: 0; border-bottom: 1px solid var(--blue); border-radius: 0; padding: 0 3px 2px; font: inherit; line-height: inherit; cursor: pointer; }
+.crossed-words option { background: var(--panel); font-size: 17px; }
+.crossed-page .comparison-change-note { margin-bottom: 18px; }
+.crossed-results > h2 { margin-bottom: 12px; }
+.crossed-cosines { max-width: 680px; }
+.crossed-cosines tbody th, .crossed-cosines tbody td { padding-top: 8px; padding-bottom: 8px; }
+.crossed-native { color: var(--text); font-size: 15px; margin: 14px 0 10px; }
+.native-value { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.crossed-results .comparison-definition { max-width: 680px; margin: 0; }
+.crossed-results .comparison-scope { margin-top: 8px; margin-bottom: 16px; }
+.crossed-details { border-top: 1px solid var(--gridStrong); }
+.crossed-details[open] { padding-bottom: 14px; }
+.control-choice { display: flex; align-items: center; gap: 10px; margin: 14px 0; font-size: 13px; }
+.control-choice select { color: var(--text); background: var(--panel); border: 1px solid #39404d; border-radius: 3px; padding: 5px 8px; font: inherit; }
+.control-pair { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 28px; }
+.control-pair p { margin: 4px 0; }
+.control-text { display: block; color: var(--text); font-size: 18px; line-height: 1.4; margin-top: 4px; overflow-wrap: anywhere; }
+.crossed-page .native-labels { max-width: 760px; }
+.crossed-page .native-labels .model-purpose { max-width: 400px; line-height: 1.4; overflow-wrap: anywhere; }
+.crossed-page .native-labels td.number { font-size: 14px; }
+@media (max-width: 800px) {
+  .crossed-pair { gap: 20px; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); }
+  .crossed-words { font-size: 20px; }
+}
+@media (max-width: 620px) {
+  .crossed-title { margin-top: 20px; }
+  .crossed-title h1 { font-size: 27px; }
+  .crossed-pair, .control-pair { grid-template-columns: 1fr; gap: 15px; }
+  .crossed-words { font-size: 21px; }
+  .crossed-native { font-size: 14px; line-height: 1.7; }
+  .crossed-page .native-labels { font-size: 14px; }
+  .crossed-page .native-labels td.number { padding-left: 8px; font-size: 13px; }
+}

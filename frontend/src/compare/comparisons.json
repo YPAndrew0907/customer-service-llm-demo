@@ -1,0 +1,2200 @@
+{
+  "source": "benchmark_mvp_2026-11-02",
+  "context": "bare",
+  "date": "2026-11-02",
+  "topics": [
+    "dessert",
+    "film",
+    "service",
+    "music",
+    "books"
+  ],
+  "scenarios": [
+    "positive_paraphrase",
+    "direct_negation",
+    "love_hate",
+    "unrelated_topic"
+  ],
+  "models": [
+    {
+      "key": "minilm",
+      "name": "MiniLM sentence embeddings",
+      "repo": "sentence-transformers/all-MiniLM-L6-v2",
+      "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "dimension": 384,
+      "recommended": "attention_mean_including_special",
+      "sources": [
+        {
+          "title": "Model card at the pinned checkpoint revision",
+          "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/blob/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/README.md"
+        },
+        {
+          "title": "Configuration at the pinned checkpoint revision",
+          "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/blob/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/config.json"
+        },
+        {
+          "title": "Pinned mean-pooling configuration",
+          "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/blob/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/1_Pooling/config.json"
+        },
+        {
+          "title": "Pinned transformer, pooling, normalization modules",
+          "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/blob/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/modules.json"
+        },
+        {
+          "title": "Pinned Sentence-Transformers sequence-length limit",
+          "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/blob/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/sentence_bert_config.json"
+        }
+      ]
+    },
+    {
+      "key": "senticse",
+      "name": "SentiCSE sentiment sentence embeddings",
+      "repo": "DILAB-HYU/SentiCSE",
+      "revision": "76888d93305ed8459a0158675f60c297ed0d7fee",
+      "dimension": 768,
+      "recommended": "pooler_output",
+      "sources": [
+        {
+          "title": "Model card at the pinned checkpoint revision",
+          "url": "https://huggingface.co/DILAB-HYU/SentiCSE/blob/76888d93305ed8459a0158675f60c297ed0d7fee/README.md"
+        },
+        {
+          "title": "Configuration at the pinned checkpoint revision",
+          "url": "https://huggingface.co/DILAB-HYU/SentiCSE/blob/76888d93305ed8459a0158675f60c297ed0d7fee/config.json"
+        },
+        {
+          "title": "SentiCSE paper: objectives and MR adaptation",
+          "url": "https://aclanthology.org/2024.lrec-main.1280.pdf"
+        },
+        {
+          "title": "Author inference example",
+          "url": "https://github.com/nayohan/SentiCSE#use-senticse-with-huggingface"
+        },
+        {
+          "title": "Author model implementation",
+          "url": "https://github.com/nayohan/SentiCSE/blob/main/senticse/models.py"
+        }
+      ]
+    },
+    {
+      "key": "twitter_sentiment",
+      "name": "Twitter sentiment RoBERTa",
+      "repo": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+      "revision": "3216a57f2a0d9c45a2e6c20157c20c49fb4bf9c7",
+      "dimension": 768,
+      "recommended": null,
+      "sources": [
+        {
+          "title": "Model card at the pinned checkpoint revision",
+          "url": "https://huggingface.co/cardiffnlp/twitter-roberta-base-sentiment-latest/blob/3216a57f2a0d9c45a2e6c20157c20c49fb4bf9c7/README.md"
+        },
+        {
+          "title": "Configuration at the pinned checkpoint revision",
+          "url": "https://huggingface.co/cardiffnlp/twitter-roberta-base-sentiment-latest/blob/3216a57f2a0d9c45a2e6c20157c20c49fb4bf9c7/config.json"
+        },
+        {
+          "title": "TimeLMs author repository and released-model table",
+          "url": "https://github.com/cardiffnlp/timelms"
+        },
+        {
+          "title": "TimeLMs paper",
+          "url": "https://aclanthology.org/2022.acl-demo.25/"
+        },
+        {
+          "title": "RoBERTa classifier and loss implementation, Transformers 4.57.1",
+          "url": "https://github.com/huggingface/transformers/blob/v4.57.1/src/transformers/models/roberta/modeling_roberta.py"
+        }
+      ]
+    },
+    {
+      "key": "go_emotions",
+      "name": "GoEmotions RoBERTa",
+      "repo": "SamLowe/roberta-base-go_emotions",
+      "revision": "d75048347613a25d77de8cf6412eaae9fa7b26be",
+      "dimension": 768,
+      "recommended": null,
+      "sources": [
+        {
+          "title": "Model card at the pinned checkpoint revision",
+          "url": "https://huggingface.co/SamLowe/roberta-base-go_emotions/blob/d75048347613a25d77de8cf6412eaae9fa7b26be/README.md"
+        },
+        {
+          "title": "Configuration at the pinned checkpoint revision",
+          "url": "https://huggingface.co/SamLowe/roberta-base-go_emotions/blob/d75048347613a25d77de8cf6412eaae9fa7b26be/config.json"
+        },
+        {
+          "title": "Original GoEmotions dataset paper",
+          "url": "https://aclanthology.org/2020.acl-main.372/"
+        },
+        {
+          "title": "Checkpoint author evaluation notebook",
+          "url": "https://github.com/samlowe/go_emotions-dataset/blob/main/eval-roberta-base-go_emotions.ipynb"
+        },
+        {
+          "title": "RoBERTa classifier and loss implementation, Transformers 4.57.1",
+          "url": "https://github.com/huggingface/transformers/blob/v4.57.1/src/transformers/models/roberta/modeling_roberta.py"
+        }
+      ]
+    },
+    {
+      "key": "yelp",
+      "name": "Yelp polarity RoBERTa",
+      "repo": "VictorSanh/roberta-base-finetuned-yelp-polarity",
+      "revision": "709b46dd24f08e9b310fd7630cd0728f6d52b570",
+      "dimension": 768,
+      "recommended": null,
+      "sources": [
+        {
+          "title": "Model card at the pinned checkpoint revision",
+          "url": "https://huggingface.co/VictorSanh/roberta-base-finetuned-yelp-polarity/blob/709b46dd24f08e9b310fd7630cd0728f6d52b570/README.md"
+        },
+        {
+          "title": "Configuration at the pinned checkpoint revision",
+          "url": "https://huggingface.co/VictorSanh/roberta-base-finetuned-yelp-polarity/blob/709b46dd24f08e9b310fd7630cd0728f6d52b570/config.json"
+        },
+        {
+          "title": "Yelp polarity dataset and label convention",
+          "url": "https://huggingface.co/datasets/fancyzhx/yelp_polarity"
+        },
+        {
+          "title": "Dataset origin paper",
+          "url": "https://arxiv.org/abs/1509.01626"
+        },
+        {
+          "title": "RoBERTa classifier and loss implementation, Transformers 4.57.1",
+          "url": "https://github.com/huggingface/transformers/blob/v4.57.1/src/transformers/models/roberta/modeling_roberta.py"
+        }
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "dessert__positive_paraphrase__bare",
+      "topic": "dessert",
+      "scenario": "positive_paraphrase",
+      "a": "I like dessert",
+      "b": "I enjoy dessert",
+      "sampleA": "s000",
+      "sampleB": "s003",
+      "similarities": {
+        "minilm": 0.8946836607356826,
+        "senticse": 0.9637140899441236
+      },
+      "classifications": {
+        "twitter_sentiment": {
+          "a": {
+            "negative": 0.009514182806015015,
+            "neutral": 0.19732040166854858,
+            "positive": 0.7931654453277588
+          },
+          "b": {
+            "negative": 0.006211372092366219,
+            "neutral": 0.05312345176935196,
+            "positive": 0.9406652450561523
+          }
+        },
+        "yelp": {
+          "a": {
+            "negative": 0.012598235160112381,
+            "positive": 0.9874017834663391
+          },
+          "b": {
+            "negative": 0.01137693040072918,
+            "positive": 0.9886230826377869
+          }
+        },
+        "go_emotions": {
+          "a": {
+            "admiration": 0.0965447798371315,
+            "amusement": 0.0020371179562062025,
+            "anger": 0.001833427115343511,
+            "annoyance": 0.0030768425203859806,
+            "approval": 0.05526261031627655,
+            "caring": 0.002664803061634302,
+            "confusion": 0.0020514209754765034,
+            "curiosity": 0.0013198433443903923,
+            "desire": 0.0036520548164844513,
+            "disappointment": 0.0027335642371326685,
+            "disapproval": 0.0034216728527098894,
+            "disgust": 0.0011819347273558378,
+            "embarrassment": 0.0003565261431504041,
+            "excitement": 0.003946235403418541,
+            "fear": 0.0004753998073283583,
+            "gratitude": 0.003586005885154009,
+            "grief": 0.00025325341266579926,
+            "joy": 0.021137313917279243,
+            "love": 0.913433313369751,
+            "nervousness": 0.00030818025697954,
+            "optimism": 0.004653671756386757,
+            "pride": 0.000598292623180896,
+            "realization": 0.004782915115356445,
+            "relief": 0.0005434934864751995,
+            "remorse": 0.000879602856002748,
+            "sadness": 0.002155436435714364,
+            "surprise": 0.0011117137037217617,
+            "neutral": 0.016989808529615402
+          },
+          "b": {
+            "admiration": 0.02486468106508255,
+            "amusement": 0.03613799810409546,
+            "anger": 0.003068007295951247,
+            "annoyance": 0.006458048243075609,
+            "approval": 0.023166999220848083,
+            "caring": 0.010569890029728413,
+            "confusion": 0.003430417273193598,
+            "curiosity": 0.0021969520021229982,
+            "desire": 0.00312744895927608,
+            "disappointment": 0.00206410838291049,
+            "disapproval": 0.004844209644943476,
+            "disgust": 0.0007232973584905267,
+            "embarrassment": 0.0009367909515276551,
+            "excitement": 0.018187735229730606,
+            "fear": 0.0006803494179621339,
+            "gratitude": 0.010405613109469414,
+            "grief": 0.000924974970985204,
+            "joy": 0.9064842462539673,
+            "love": 0.01925286464393139,
+            "nervousness": 0.001341175870038569,
+            "optimism": 0.006570842117071152,
+            "pride": 0.0033309319987893105,
+            "realization": 0.0064437477849423885,
+            "relief": 0.015820322558283806,
+            "remorse": 0.0010995363118126988,
+            "sadness": 0.0040883393958210945,
+            "surprise": 0.0013414467684924603,
+            "neutral": 0.026269318535923958
+          }
+        }
+      }
+    },
+    {
+      "id": "dessert__direct_negation__bare",
+      "topic": "dessert",
+      "scenario": "direct_negation",
+      "a": "I like dessert",
+      "b": "I don't like dessert",
+      "sampleA": "s000",
+      "sampleB": "s006",
+      "similarities": {
+        "minilm": 0.8113237329934797,
+        "senticse": 0.7503956545755947
+      },
+      "classifications": {
+        "twitter_sentiment": {
+          "a": {
+            "negative": 0.009514182806015015,
+            "neutral": 0.19732040166854858,
+            "positive": 0.7931654453277588
+          },
+          "b": {
+            "negative": 0.7644309997558594,
+            "neutral": 0.20973990857601166,
+            "positive": 0.025829074904322624
+          }
+        },
+        "yelp": {
+          "a": {
+            "negative": 0.012598235160112381,
+            "positive": 0.9874017834663391
+          },
+          "b": {
+            "negative": 0.9696183800697327,
+            "positive": 0.030381644144654274
+          }
+        },
+        "go_emotions": {
+          "a": {
+            "admiration": 0.0965447798371315,
+            "amusement": 0.0020371179562062025,
+            "anger": 0.001833427115343511,
+            "annoyance": 0.0030768425203859806,
+            "approval": 0.05526261031627655,
+            "caring": 0.002664803061634302,
+            "confusion": 0.0020514209754765034,
+            "curiosity": 0.0013198433443903923,
+            "desire": 0.0036520548164844513,
+            "disappointment": 0.0027335642371326685,
+            "disapproval": 0.0034216728527098894,
+            "disgust": 0.0011819347273558378,
+            "embarrassment": 0.0003565261431504041,
+            "excitement": 0.003946235403418541,
+            "fear": 0.0004753998073283583,
+            "gratitude": 0.003586005885154009,
+            "grief": 0.00025325341266579926,
+            "joy": 0.021137313917279243,
+            "love": 0.913433313369751,
+            "nervousness": 0.00030818025697954,
+            "optimism": 0.004653671756386757,
+            "pride": 0.000598292623180896,
+            "realization": 0.004782915115356445,
+            "relief": 0.0005434934864751995,
+            "remorse": 0.000879602856002748,
+            "sadness": 0.002155436435714364,
+            "surprise": 0.0011117137037217617,
+            "neutral": 0.016989808529615402
+          },
+          "b": {
+            "admiration": 0.0016648545861244202,
+            "amusement": 0.0027060103602707386,
+            "anger": 0.040188223123550415,
+            "annoyance": 0.13127781450748444,
+            "approval": 0.012706744484603405,
+            "caring": 0.003355353605002165,
+            "confusion": 0.00795669388025999,
+            "curiosity": 0.002290264470502734,
+            "desire": 0.002413992304354906,
+            "disappointment": 0.036582641303539276,
+            "disapproval": 0.8225342631340027,
+            "disgust": 0.015574250370264053,
+            "embarrassment": 0.004089100752025843,
+            "excitement": 0.00236619939096272,
+            "fear": 0.0018864359008148313,
+            "gratitude": 0.0024915458634495735,
+            "grief": 0.0006060913437977433,
+            "joy": 0.0036387655418366194,
+            "love": 0.00304064410738647,
+            "nervousness": 0.0011279494501650333,
+            "optimism": 0.002344106789678335,
+            "pride": 0.0004105241678189486,
+            "realization": 0.00893932394683361,
+            "relief": 0.0009831968927755952,
+            "remorse": 0.001529638422653079,
+            "sadness": 0.00930959451943636,
+            "surprise": 0.002241202862933278,
+            "neutral": 0.05842829868197441
+          }
+        }
+      }
+    },
+    {
+      "id": "dessert__love_hate__bare",
+      "topic": "dessert",
+      "scenario": "love_hate",
+      "a": "I love dessert",
+      "b": "I hate dessert",
+      "sampleA": "s009",
+      "sampleB": "s010",
+      "similarities": {
+        "minilm": 0.8061781365678499,
+        "senticse": 0.7380569357454676
+      },
+      "classifications": {
+        "twitter_sentiment": {
+          "a": {
+            "negative": 0.006652981974184513,
+            "neutral": 0.03149538114666939,
+            "positive": 0.9618515968322754
+          },
+          "b": {
+            "negative": 0.8571978211402893,
+            "neutral": 0.11761018633842468,
+            "positive": 0.02519197016954422
+          }
+        },
+        "yelp": {
+          "a": {
+            "negative": 0.00498044490814209,
+            "positive": 0.9950195550918579
+          },
+          "b": {
+            "negative": 0.9399353265762329,
+            "positive": 0.06006462126970291
+          }
+        },
+        "go_emotions": {
+          "a": {
+            "admiration": 0.04007739573717117,
+            "amusement": 0.0031100932974368334,
+            "anger": 0.003375215223059058,
+            "annoyance": 0.004358347505331039,
+            "approval": 0.018771164119243622,
+            "caring": 0.0026609369087964296,
+            "confusion": 0.002587453695014119,
+            "curiosity": 0.0017713576089590788,
+            "desire": 0.004701367579400539,
+            "disappointment": 0.003770783543586731,
+            "disapproval": 0.00411230931058526,
+            "disgust": 0.001926879514940083,
+            "embarrassment": 0.0005092370556667447,
+            "excitement": 0.004084233194589615,
+            "fear": 0.0007588652661070228,
+            "gratitude": 0.006588532589375973,
+            "grief": 0.0003369760815985501,
+            "joy": 0.011317483149468899,
+            "love": 0.9478526711463928,
+            "nervousness": 0.00047779831220395863,
+            "optimism": 0.005378949921578169,
+            "pride": 0.0003974447608925402,
+            "realization": 0.004449326079338789,
+            "relief": 0.0003501532191876322,
+            "remorse": 0.0011842664098367095,
+            "sadness": 0.0035005861427634954,
+            "surprise": 0.0018084798939526081,
+            "neutral": 0.010410696268081665
+          },
+          "b": {
+            "admiration": 0.003731862176209688,
+            "amusement": 0.0031800097785890102,
+            "anger": 0.7614725232124329,
+            "annoyance": 0.18329572677612305,
+            "approval": 0.005325482226908207,
+            "caring": 0.002935268683359027,
+            "confusion": 0.0068330904468894005,
+            "curiosity": 0.005622264463454485,
+            "desire": 0.0018329779850319028,
+            "disappointment": 0.013918468728661537,
+            "disapproval": 0.09778530150651932,
+            "disgust": 0.048887647688388824,
+            "embarrassment": 0.0037298290990293026,
+            "excitement": 0.0015675796894356608,
+            "fear": 0.0030006759334355593,
+            "gratitude": 0.0031990953721106052,
+            "grief": 0.0009871079819276929,
+            "joy": 0.0021385480649769306,
+            "love": 0.003963378723710775,
+            "nervousness": 0.0006274625193327665,
+            "optimism": 0.0026234565302729607,
+            "pride": 0.0004429707187227905,
+            "realization": 0.003665442578494549,
+            "relief": 0.0003028304490726441,
+            "remorse": 0.0018861440476030111,
+            "sadness": 0.014050528407096863,
+            "surprise": 0.0018108099466189742,
+            "neutral": 0.0333796925842762
+          }
+        }
+      }
+    },
+    {
+      "id": "dessert__unrelated_topic__bare",
+      "topic": "dessert",
+      "scenario": "unrelated_topic",
+      "a": "I like dessert",
+      "b": "The train leaves at noon",
+      "sampleA": "s000",
+      "sampleB": "s039",
+      "similarities": {
+        "minilm": 0.019302606318546293,
+        "senticse": 0.7231369431406028
+      },
+      "classifications": {
+        "twitter_sentiment": {
+          "a": {
+            "negative": 0.009514182806015015,
+            "neutral": 0.19732040166854858,
+            "positive": 0.7931654453277588
+          },
+          "b": {
+            "negative": 0.022731134667992592,
+            "neutral": 0.9251136779785156,
+            "positive": 0.052155181765556335
+          }
+        },
+        "yelp": {
+          "a": {
+            "negative": 0.012598235160112381,
+            "positive": 0.9874017834663391
+          },
+          "b": {
+            "negative": 0.332474023103714,
+            "positive": 0.6675259470939636
+          }
+        },
+        "go_emotions": {
+          "a": {
+            "admiration": 0.0965447798371315,
+            "amusement": 0.0020371179562062025,
+            "anger": 0.001833427115343511,
+            "annoyance": 0.0030768425203859806,
+            "approval": 0.05526261031627655,
+            "caring": 0.002664803061634302,
+            "confusion": 0.0020514209754765034,
+            "curiosity": 0.0013198433443903923,
+            "desire": 0.0036520548164844513,
+            "disappointment": 0.0027335642371326685,
+            "disapproval": 0.0034216728527098894,
+            "disgust": 0.0011819347273558378,
+            "embarrassment": 0.0003565261431504041,
+            "excitement": 0.003946235403418541,
+            "fear": 0.0004753998073283583,
+            "gratitude": 0.003586005885154009,
+            "grief": 0.00025325341266579926,
+            "joy": 0.021137313917279243,
+            "love": 0.913433313369751,
+            "nervousness": 0.00030818025697954,
+            "optimism": 0.004653671756386757,
+            "pride": 0.000598292623180896,
+            "realization": 0.004782915115356445,
+            "relief": 0.0005434934864751995,
+            "remorse": 0.000879602856002748,
+            "sadness": 0.002155436435714364,
+            "surprise": 0.0011117137037217617,
+            "neutral": 0.016989808529615402
+          },
+          "b": {
+            "admiration": 0.0024020131677389145,
+            "amusement": 0.0023678343277424574,
+            "anger": 0.0016278040129691362,
+            "annoyance": 0.005267281550914049,
+            "approval": 0.012425868771970272,
+            "caring": 0.0009822540450841188,
+            "confusion": 0.003508074441924691,
+            "curiosity": 0.0020888785365968943,
+            "desire": 0.0013215987710282207,
+            "disappointment": 0.0035385515075176954,
+            "disapproval": 0.0030585844069719315,
+            "disgust": 0.0014102276181802154,
+            "embarrassment": 0.0006422933074645698,
+            "excitement": 0.002652535680681467,
+            "fear": 0.0014415350742638111,
+            "gratitude": 0.0013697976246476173,
+            "grief": 0.0004832959093619138,
+            "joy": 0.0025743062142282724,
+            "love": 0.0009181008790619671,
+            "nervousness": 0.000472806190373376,
+            "optimism": 0.002527478151023388,
+            "pride": 0.00035246647894382477,
+            "realization": 0.007644488476216793,
+            "relief": 0.0004544902767520398,
+            "remorse": 0.000409703585319221,
+            "sadness": 0.0024278343189507723,
+            "surprise": 0.0012189042754471302,
+            "neutral": 0.965910792350769
+          }
+        }
+      }
+    },
+    {
+      "id": "film__positive_paraphrase__bare",
+      "topic": "film",
+      "scenario": "positive_paraphrase",
+      "a": "I like this film",
+      "b": "I enjoy this film",
+      "sampleA": "s042",
+      "sampleB": "s045",
+      "similarities": {
+        "minilm": 0.8620664764598243,
+        "senticse": 0.9560096640134498
+      },
+      "classifications": {
+        "twitter_sentiment": {
+          "a": {
+            "negative": 0.0047064293175935745,
+            "neutral": 0.06510039418935776,
+            "positive": 0.9301932454109192
+          },
+          "b": {
+            "negative": 0.0035884645767509937,
+            "neutral": 0.030385682359337807,
+            "positive": 0.9660258293151855
+          }
+        },
+        "yelp": {
+          "a": {
+            "negative": 0.00028523470973595977,
+            "positive": 0.9997147917747498
+          },
+          "b": {
+            "negative": 0.00022616983915213495,
+            "positive": 0.9997738003730774
+          }
+        },
+        "go_emotions": {
+          "a": {
+            "admiration": 0.27841660380363464,
+            "amusement": 0.0021669133566319942,
+            "anger": 0.0016639360692352057,
+            "annoyance": 0.0027290352154523134,
+            "approval": 0.03806743398308754,
+            "caring": 0.0019888707902282476,
+            "confusion": 0.00234517315402627,
+            "curiosity": 0.0012769524473696947,
+            "desire": 0.0024521108716726303,
+            "disappointment": 0.0032489364966750145,
+            "disapproval": 0.003606610931456089,
+            "disgust": 0.0011231167009100318,
+            "embarrassment": 0.00034918068558909,
+            "excitement": 0.0032116950023919344,
+            "fear": 0.0005712318234145641,
+            "gratitude": 0.004871687386184931,
+            "grief": 0.00027270239661447704,
+            "joy": 0.011954928748309612,
+            "love": 0.8802279829978943,
+            "nervousness": 0.0002607354836072773,
+            "optimism": 0.004691680893301964,
+            "pride": 0.000690688902977854,
+            "realization": 0.004936188459396362,
+            "relief": 0.0004121404781471938,
+            "remorse": 0.0008076117374002934,
+            "sadness": 0.0022086198441684246,
+            "surprise": 0.001443996443413198,
+            "neutral": 0.012675287202000618
+          },
+          "b": {
+            "admiration": 0.05258029326796532,
+            "amusement": 0.07289872318506241,
+            "anger": 0.0031714707147330046,
+            "annoyance": 0.006613913457840681,
+            "approval": 0.02637745440006256,
+            "caring": 0.010370314121246338,
+            "confusion": 0.003279980504885316,
+            "curiosity": 0.0022665553260594606,
+            "desire": 0.0030103176832199097,
+            "disappointment": 0.00217200955376029,
+            "disapproval": 0.00483096856623888,
+            "disgust": 0.0007495075115002692,
+            "embarrassment": 0.0009985179640352726,
+            "excitement": 0.01637456752359867,
+            "fear": 0.0007140824454836547,
+            "gratitude": 0.01046007964760065,
+            "grief": 0.000991316046565771,
+            "joy": 0.9090327620506287,
+            "love": 0.017748964950442314,
+            "nervousness": 0.001264090184122324,
+            "optimism": 0.007813951000571251,
+            "pride": 0.004015070851892233,
+            "realization": 0.006916079204529524,
+            "relief": 0.015265945345163345,
+            "remorse": 0.001149399089626968,
+            "sadness": 0.0040723648853600025,
+            "surprise": 0.0013614018680527806,
+            "neutral": 0.019130496308207512
+          }
+        }
+      }
+    },
+    {
+      "id": "film__direct_negation__bare",
+      "topic": "film",
+      "scenario": "direct_negation",
+      "a": "I like this film",
+      "b": "I don't like this film",
+      "sampleA": "s042",
+      "sampleB": "s048",
+      "similarities": {
+        "minilm": 0.7362389407064331,
+        "senticse": 0.6313499568759205
+      },
+      "classifications": {
+        "twitter_sentiment": {
+          "a": {
+            "negative": 0.0047064293175935745,
+            "neutral": 0.06510039418935776,
+            "positive": 0.9301932454109192
+          },
+          "b": {
+            "negative": 0.9084594249725342,
+            "neutral": 0.08197446912527084,
+            "positive": 0.009566101245582104
+          }
+        },
+        "yelp": {
+          "a": {
+            "negative": 0.00028523470973595977,
+            "positive": 0.9997147917747498
+          },
+          "b": {
+            "negative": 0.9999158382415771,
+            "positive": 8.415975753450766e-05
+          }
+        },
+        "go_emotions": {
+          "a": {
+            "admiration": 0.27841660380363464,
+            "amusement": 0.0021669133566319942,
+            "anger": 0.0016639360692352057,
+            "annoyance": 0.0027290352154523134,
+            "approval": 0.03806743398308754,
+            "caring": 0.0019888707902282476,
+            "confusion": 0.00234517315402627,
+            "curiosity": 0.0012769524473696947,
+            "desire": 0.0024521108716726303,
+            "disappointment": 0.0032489364966750145,
+            "disapproval": 0.003606610931456089,
+            "disgust": 0.0011231167009100318,
+            "embarrassment": 0.00034918068558909,
+            "excitement": 0.0032116950023919344,
+            "fear": 0.0005712318234145641,
+            "gratitude": 0.004871687386184931,
+            "grief": 0.00027270239661447704,
+            "joy": 0.011954928748309612,
+            "love": 0.8802279829978943,
+            "nervousness": 0.0002607354836072773,
+            "optimism": 0.004691680893301964,
+            "pride": 0.000690688902977854,
+            "realization": 0.004936188459396362,
+            "relief": 0.0004121404781471938,
+            "remorse": 0.0008076117374002934,
+            "sadness": 0.0022086198441684246,
+            "surprise": 0.001443996443413198,
+            "neutral": 0.012675287202000618
+          },
+          "b": {
+            "admiration": 0.0028325228486210108,
+            "amusement": 0.0024889602791517973,
+            "anger": 0.19568155705928802,
+            "annoyance": 0.20426037907600403,
+            "approval": 0.008431116119027138,
+            "caring": 0.0036607873626053333,
+            "confusion": 0.011326877400279045,
+            "curiosity": 0.005236150696873665,
+            "desire": 0.002025564666837454,
+            "disappointment": 0.04155036062002182,
+            "disapproval": 0.6762779355049133,
+            "disgust": 0.03488308563828468,
+            "embarrassment": 0.003981560934334993,
+            "excitement": 0.002207599813118577,
+            "fear": 0.002419443801045418,
+            "gratitude": 0.003104490926489234,
+            "grief": 0.0006638118647970259,
+            "joy": 0.0020891667809337378,
+            "love": 0.005288492888212204,
+            "nervousness": 0.0010389110539108515,
+            "optimism": 0.0025744494050741196,
+            "pride": 0.0003633646701928228,
+            "realization": 0.005320271477103233,
+            "relief": 0.0005026084836572409,
+            "remorse": 0.0015939039876684546,
+            "sadness": 0.011181183159351349,
+            "surprise": 0.002146847080439329,
+            "neutral": 0.032191552221775055
+          }
+        }
+      }
+    },
+    {
+      "id": "film__love_hate__bare",
+      "topic": "film",
+      "scenario": "love_hate",
+      "a": "I love this film",
+      "b": "I hate this film",
+      "sampleA": "s051",
+      "sampleB": "s052",
+      "similarities": {
+        "minilm": 0.7115062021020835,
+        "senticse": 0.6625527056450083
+      },
+      "classifications": {
+        "twitter_sentiment": {
+          "a": {
+            "negative": 0.0060154409147799015,
+            "neutral": 0.028335098177194595,
+            "positive": 0.965649425983429
+          },
+          "b": {
+            "negative": 0.9011000394821167,
+            "neutral": 0.08156231790781021,
+            "positive": 0.017337597906589508
+          }
+        },
+        "yelp": {
+          "a": {
+            "negative": 0.0001369396923109889,
+            "positive": 0.9998630285263062
+          },
+          "b": {
+            "negative": 0.9998868703842163,
+            "positive": 0.00011316346353851259
+          }
+        },
+        "go_emotions": {
+          "a": {
+            "admiration": 0.08885286748409271,
+            "amusement": 0.002848901553079486,
+            "anger": 0.003103475784882903,
+            "annoyance": 0.004012979567050934,
+            "approval": 0.01926395297050476,
+            "caring": 0.0025140487123280764,
+            "confusion": 0.002789893187582493,
+            "curiosity": 0.0018684238893911242,
+            "desire": 0.0036951133515685797,
+            "disappointment": 0.003994865342974663,
+            "disapproval": 0.004192724823951721,
+            "disgust": 0.0018123696791008115,
+            "embarrassment": 0.0005041275871917605,
+            "excitement": 0.0039132507517933846,
+            "fear": 0.000815634848549962,
+            "gratitude": 0.006111035123467445,
+            "grief": 0.00035704992478713393,
+            "joy": 0.010804577730596066,
+            "love": 0.9421637058258057,
+            "nervousness": 0.00045786271221004426,
+            "optimism": 0.005133382976055145,
+            "pride": 0.00046950654359534383,
+            "realization": 0.004575197584927082,
+            "relief": 0.00034372572554275393,
+            "remorse": 0.0011085094884037971,
+            "sadness": 0.0034151668660342693,
+            "surprise": 0.0021260404027998447,
+            "neutral": 0.008790099062025547
+          },
+          "b": {
+            "admiration": 0.006042061373591423,
+            "amusement": 0.003081978764384985,
+            "anger": 0.7944669127464294,
+            "annoyance": 0.16086234152317047,
+            "approval": 0.005581541918218136,
+            "caring": 0.0029695879202336073,
+            "confusion": 0.007036306895315647,
+            "curiosity": 0.006495878100395203,
+            "desire": 0.0017609003698453307,
+            "disappointment": 0.013701219111680984,
+            "disapproval": 0.08040399849414825,
+            "disgust": 0.049037378281354904,
+            "embarrassment": 0.0033065243624150753,
+            "excitement": 0.001829089131206274,
+            "fear": 0.003274728311225772,
+            "gratitude": 0.0036937480326741934,
+            "grief": 0.0011550108902156353,
+            "joy": 0.0024234303273260593,
+            "love": 0.005386756267398596,
+            "nervousness": 0.0006432182854041457,
+            "optimism": 0.002725971629843116,
+            "pride": 0.0005119462148286402,
+            "realization": 0.0035871234722435474,
+            "relief": 0.000316171528538689,
+            "remorse": 0.0018530673114582896,
+            "sadness": 0.01487676054239273,
+            "surprise": 0.002210716251283884,
+            "neutral": 0.029632795602083206
+          }
+        }
+      }
+    },
+    {
+      "id": "film__unrelated_topic__bare",
+      "topic": "film",
+      "scenario": "unrelated_topic",
+      "a": "I like this film",
+      "b": "The package arrived on Tuesday",
+      "sampleA": "s042",
+      "sampleB": "s084",
+      "similarities": {
+        "minilm": 0.026880332232811978,
+        "senticse": 0.627167271806283
+      },
+      "classifications": {
+        "twitter_sentiment": {
+          "a": {
+            "negative": 0.0047064293175935745,
+            "neutral": 0.06510039418935776,
+            "positive": 0.9301932454109192
+          },
+          "b": {
+            "negative": 0.006187363062053919,
+            "neutral": 0.6628516912460327,
+            "positive": 0.3309609293937683
+          }
+        },
+        "yelp": {
+          "a": {
+            "negative": 0.00028523470973595977,
+            "positive": 0.9997147917747498
+          },
+          "b": {
+            "negative": 0.8900952339172363,
+            "positive": 0.10990475118160248
+          }
+        },
+        "go_emotions": {
+          "a": {
+            "admiration": 0.27841660380363464,
+            "amusement": 0.0021669133566319942,
+            "anger": 0.0016639360692352057,
+            "annoyance": 0.0027290352154523134,
+            "approval": 0.03806743398308754,
+            "caring": 0.0019888707902282476,
+            "confusion": 0.00234517315402627,
+            "curiosity": 0.0012769524473696947,
+            "desire": 0.0024521108716726303,
+            "disappointment": 0.0032489364966750145,
+            "disapproval": 0.003606610931456089,
+            "disgust": 0.0011231167009100318,
+            "embarrassment": 0.00034918068558909,
+            "excitement": 0.0032116950023919344,
+            "fear": 0.0005712318234145641,
+            "gratitude": 0.004871687386184931,
+            "grief": 0.00027270239661447704,
+            "joy": 0.011954928748309612,
+            "love": 0.8802279829978943,
+            "nervousness": 0.0002607354836072773,
+            "optimism": 0.004691680893301964,
+            "pride": 0.000690688902977854,
+            "realization": 0.004936188459396362,
+            "relief": 0.0004121404781471938,
+            "remorse": 0.0008076117374002934,
+            "sadness": 0.0022086198441684246,
+            "surprise": 0.001443996443413198,
+            "neutral": 0.012675287202000618
+          },
+          "b": {
+            "admiration": 0.003576458664610982,
+            "amusement": 0.0028923768550157547,
+            "anger": 0.0011145013850182295,
+            "annoyance": 0.0029979313258081675,
+            "approval": 0.011792542412877083,
+            "caring": 0.0009201623033732176,
+            "confusion": 0.00276060588657856,
+            "curiosity": 0.0038006629329174757,
+            "desire": 0.0031186367850750685,
+            "disappointment": 0.002277436899021268,
+            "disapproval": 0.0007049795240163803,
+            "disgust": 0.0014963261783123016,
+            "embarrassment": 0.0008021925459615886,
+            "excitement": 0.0417848601937294,
+            "fear": 0.0023192744702100754,
+            "gratitude": 0.00442863255739212,
+            "grief": 0.0009029046632349491,
+            "joy": 0.018904585391283035,
+            "love": 0.003727058880031109,
+            "nervousness": 0.001041313516907394,
+            "optimism": 0.0023900079540908337,
+            "pride": 0.0008958828402683139,
+            "realization": 0.00825872365385294,
+            "relief": 0.0011456322390586138,
+            "remorse": 0.0004758320574183017,
+            "sadness": 0.002964798593893647,
+            "surprise": 0.007288156542927027,
+            "neutral": 0.8625030517578125
+          }
+        }
+      }
+    },
+    {
+      "id": "service__positive_paraphrase__bare",
+      "topic": "service",
+      "scenario": "positive_paraphrase",
+      "a": "I like the service",
+      "b": "I am pleased with the service",
+      "sampleA": "s087",
+      "sampleB": "s090",
+      "similarities": {
+        "minilm": 0.7351880520237463,
+        "senticse": 0.938607205769048
+      },
+      "classifications": {
+        "twitter_sentiment": {
+          "a": {
+            "negative": 0.009521312080323696,
+            "neutral": 0.11058409512042999,
+            "positive": 0.8798946142196655
+          },
+          "b": {
+            "negative": 0.0044214907102286816,
+            "neutral": 0.025885675102472305,
+            "positive": 0.9696928262710571
+          }
+        },
+        "yelp": {
+          "a": {
+            "negative": 0.009677370078861713,
+            "positive": 0.9903226494789124
+          },
+          "b": {
+            "negative": 0.0033380428794771433,
+            "positive": 0.9966620206832886
+          }
+        },
+        "go_emotions": {
+          "a": {
+            "admiration": 0.2577357590198517,
+            "amusement": 0.0018614170840010047,
+            "anger": 0.0015894141979515553,
+            "annoyance": 0.0026290069799870253,
+            "approval": 0.05134279280900955,
+            "caring": 0.002288042800500989,
+            "confusion": 0.002288328018039465,
+            "curiosity": 0.0012771902838721871,
+            "desire": 0.0024652129504829645,
+            "disappointment": 0.002706518629565835,
+            "disapproval": 0.003437912557274103,
+            "disgust": 0.0010090508731082082,
+            "embarrassment": 0.0003306507132947445,
+            "excitement": 0.0033130052033811808,
+            "fear": 0.0004976698546670377,
+            "gratitude": 0.004849584773182869,
+            "grief": 0.00025017865118570626,
+            "joy": 0.015288024209439754,
+            "love": 0.8742309808731079,
+            "nervousness": 0.00024567567743360996,
+            "optimism": 0.004703126382082701,
+            "pride": 0.0007472909055650234,
+            "realization": 0.004813143517822027,
+            "relief": 0.0004977941862307489,
+            "remorse": 0.0007937363116070628,
+            "sadness": 0.0019142157398164272,
+            "surprise": 0.0011935095535591245,
+            "neutral": 0.014441200532019138
+          },
+          "b": {
+            "admiration": 0.12248295545578003,
+            "amusement": 0.004974953830242157,
+            "anger": 0.002532869577407837,
+            "annoyance": 0.007007005624473095,
+            "approval": 0.13576221466064453,
+            "caring": 0.017728807404637337,
+            "confusion": 0.0029878218192607164,
+            "curiosity": 0.0012221971992403269,
+            "desire": 0.0016495607560500503,
+            "disappointment": 0.002153274603188038,
+            "disapproval": 0.006603555288165808,
+            "disgust": 0.0007730508223176003,
+            "embarrassment": 0.0009312264737673104,
+            "excitement": 0.014057638123631477,
+            "fear": 0.0007754701073281467,
+            "gratitude": 0.03019380383193493,
+            "grief": 0.0011828357819467783,
+            "joy": 0.7678290605545044,
+            "love": 0.005595995578914881,
+            "nervousness": 0.0011364466045051813,
+            "optimism": 0.010450657457113266,
+            "pride": 0.017786720767617226,
+            "realization": 0.008498841896653175,
+            "relief": 0.05295870080590248,
+            "remorse": 0.0007655355730094016,
+            "sadness": 0.0018564712954685092,
+            "surprise": 0.0014661531895399094,
+            "neutral": 0.042910847812891006
+          }
+        }
+      }
+    },
+    {
+      "id": "service__direct_negation__bare",
+      "topic": "service",
+      "scenario": "direct_negation",
+      "a": "I like the service",
+      "b": "I don't like the service",
+      "sampleA": "s087",
+      "sampleB": "s093",
+      "similarities": {
+        "minilm": 0.7080271149827987,
+        "senticse": 0.6834703099979164
+      },
+      "classifications": {
+        "twitter_sentiment": {
+          "a": {
+            "negative": 0.009521312080323696,
+            "neutral": 0.11058409512042999,
+            "positive": 0.8798946142196655
+          },
+          "b": {
+            "negative": 0.90178382396698,
+            "neutral": 0.08943197131156921,
+            "positive": 0.008784082718193531
+          }
+        },
+        "yelp": {
+          "a": {
+            "negative": 0.009677370078861713,
+            "positive": 0.9903226494789124
+          },
+          "b": {
+            "negative": 0.9998524188995361,
+            "positive": 0.00014750249101780355
+          }
+        },
+        "go_emotions": {
+          "a": {
+            "admiration": 0.2577357590198517,
+            "amusement": 0.0018614170840010047,
+            "anger": 0.0015894141979515553,
+            "annoyance": 0.0026290069799870253,
+            "approval": 0.05134279280900955,
+            "caring": 0.002288042800500989,
+            "confusion": 0.002288328018039465,
+            "curiosity": 0.0012771902838721871,
+            "desire": 0.0024652129504829645,
+            "disappointment": 0.002706518629565835,
+            "disapproval": 0.003437912557274103,
+            "disgust": 0.0010090508731082082,
+            "embarrassment": 0.0003306507132947445,
+            "excitement": 0.0033130052033811808,
+            "fear": 0.0004976698546670377,
+            "gratitude": 0.004849584773182869,
+            "grief": 0.00025017865118570626,
+            "joy": 0.015288024209439754,
+            "love": 0.8742309808731079,
+            "nervousness": 0.00024567567743360996,
+            "optimism": 0.004703126382082701,
+            "pride": 0.0007472909055650234,
+            "realization": 0.004813143517822027,
+            "relief": 0.0004977941862307489,
+            "remorse": 0.0007937363116070628,
+            "sadness": 0.0019142157398164272,
+            "surprise": 0.0011935095535591245,
+            "neutral": 0.014441200532019138
+          },
+          "b": {
+            "admiration": 0.0022579762153327465,
+            "amusement": 0.002548126969486475,
+            "anger": 0.05983996018767357,
+            "annoyance": 0.13215038180351257,
+            "approval": 0.011552626267075539,
+            "caring": 0.004985552281141281,
+            "confusion": 0.008760779164731503,
+            "curiosity": 0.0030163542833179235,
+            "desire": 0.0019065910018980503,
+            "disappointment": 0.032200541347265244,
+            "disapproval": 0.8212728500366211,
+            "disgust": 0.013167450204491615,
+            "embarrassment": 0.0032328548841178417,
+            "excitement": 0.0021132484544068575,
+            "fear": 0.0020126155577600002,
+            "gratitude": 0.003447334049269557,
+            "grief": 0.0006849209894426167,
+            "joy": 0.0030619376339018345,
+            "love": 0.002733631758019328,
+            "nervousness": 0.0010797930881381035,
+            "optimism": 0.003010347718372941,
+            "pride": 0.00040025837370194495,
+            "realization": 0.007575602736324072,
+            "relief": 0.000876341131515801,
+            "remorse": 0.0015533254481852055,
+            "sadness": 0.009692545048892498,
+            "surprise": 0.0021525309421122074,
+            "neutral": 0.04953112080693245
+          }
+        }
+      }
+    },
+    {
+      "id": "service__love_hate__bare",
+      "topic": "service",
+      "scenario": "love_hate",
+      "a": "I love the service",
+      "b": "I hate the service",
+      "sampleA": "s096",
+      "sampleB": "s097",
+      "similarities": {
+        "minilm": 0.7280770867392264,
+        "senticse": 0.6954033703152204
+      },
+      "classifications": {
+        "twitter_sentiment": {
+          "a": {
+            "negative": 0.00606160331517458,
+            "neutral": 0.02532830275595188,
+            "positive": 0.9686101078987122
+          },
+          "b": {
+            "negative": 0.9104732275009155,
+            "neutral": 0.07601237297058105,
+            "positive": 0.01351433340460062
+          }
+        },
+        "yelp": {
+          "a": {
+            "negative": 0.0005476875230669975,
+            "positive": 0.9994522929191589
+          },
+          "b": {
+            "negative": 0.9999172687530518,
+            "positive": 8.276396692963317e-05
+          }
+        },
+        "go_emotions": {
+          "a": {
+            "admiration": 0.06911735981702805,
+            "amusement": 0.002889198949560523,
+            "anger": 0.00347276427783072,
+            "annoyance": 0.004359353333711624,
+            "approval": 0.020236752927303314,
+            "caring": 0.0031641903333365917,
+            "confusion": 0.0026171694044023752,
+            "curiosity": 0.0017182653537020087,
+            "desire": 0.004006408154964447,
+            "disappointment": 0.0035731480456888676,
+            "disapproval": 0.004228036385029554,
+            "disgust": 0.0017873853212222457,
+            "embarrassment": 0.00049404933815822,
+            "excitement": 0.0037657481152564287,
+            "fear": 0.0007698466652072966,
+            "gratitude": 0.007194844074547291,
+            "grief": 0.00035725560155697167,
+            "joy": 0.01232856698334217,
+            "love": 0.945507287979126,
+            "nervousness": 0.0004634563229046762,
+            "optimism": 0.005693711340427399,
+            "pride": 0.00047055905451998115,
+            "realization": 0.004270938690751791,
+            "relief": 0.00037487296503968537,
+            "remorse": 0.0012020086869597435,
+            "sadness": 0.003350810380652547,
+            "surprise": 0.0017137163085862994,
+            "neutral": 0.009077776223421097
+          },
+          "b": {
+            "admiration": 0.0052160415798425674,
+            "amusement": 0.0026268635410815477,
+            "anger": 0.7902703881263733,
+            "annoyance": 0.17522116005420685,
+            "approval": 0.005853589158505201,
+            "caring": 0.0032901603262871504,
+            "confusion": 0.006408228073269129,
+            "curiosity": 0.005422755144536495,
+            "desire": 0.0016545099206268787,
+            "disappointment": 0.012642157264053822,
+            "disapproval": 0.0749678760766983,
+            "disgust": 0.035913702100515366,
+            "embarrassment": 0.003157123224809766,
+            "excitement": 0.0016055530868470669,
+            "fear": 0.00281988806091249,
+            "gratitude": 0.004003290552645922,
+            "grief": 0.0010469944681972265,
+            "joy": 0.0022638782393187284,
+            "love": 0.003198642050847411,
+            "nervousness": 0.0005881590186618268,
+            "optimism": 0.0030705418903380632,
+            "pride": 0.0005301650380715728,
+            "realization": 0.0036829642485827208,
+            "relief": 0.0003136541345156729,
+            "remorse": 0.001832384616136551,
+            "sadness": 0.012329868040978909,
+            "surprise": 0.0018589355750009418,
+            "neutral": 0.03230807185173035
+          }
+        }
+      }
+    },
+    {
+      "id": "service__unrelated_topic__bare",
+      "topic": "service",
+      "scenario": "unrelated_topic",
+      "a": "I like the service",
+      "b": "The river flows through the valley",
+      "sampleA": "s087",
+      "sampleB": "s129",
+      "similarities": {
+        "minilm": 0.04374510294478773,
+        "senticse": 0.7722741694514409
+      },
+      "classifications": {
+        "twitter_sentiment": {
+          "a": {
+            "negative": 0.009521312080323696,
+            "neutral": 0.11058409512042999,
+            "positive": 0.8798946142196655
+          },
+          "b": {
+            "negative": 0.03545638546347618,
+            "neutral": 0.8433734178543091,
+            "positive": 0.12117014080286026
+          }
+        },
+        "yelp": {
+          "a": {
+            "negative": 0.009677370078861713,
+            "positive": 0.9903226494789124
+          },
+          "b": {
+            "negative": 0.008452569134533405,
+            "positive": 0.9915474057197571
+          }
+        },
+        "go_emotions": {
+          "a": {
+            "admiration": 0.2577357590198517,
+            "amusement": 0.0018614170840010047,
+            "anger": 0.0015894141979515553,
+            "annoyance": 0.0026290069799870253,
+            "approval": 0.05134279280900955,
+            "caring": 0.002288042800500989,
+            "confusion": 0.002288328018039465,
+            "curiosity": 0.0012771902838721871,
+            "desire": 0.0024652129504829645,
+            "disappointment": 0.002706518629565835,
+            "disapproval": 0.003437912557274103,
+            "disgust": 0.0010090508731082082,
+            "embarrassment": 0.0003306507132947445,
+            "excitement": 0.0033130052033811808,
+            "fear": 0.0004976698546670377,
+            "gratitude": 0.004849584773182869,
+            "grief": 0.00025017865118570626,
+            "joy": 0.015288024209439754,
+            "love": 0.8742309808731079,
+            "nervousness": 0.00024567567743360996,
+            "optimism": 0.004703126382082701,
+            "pride": 0.0007472909055650234,
+            "realization": 0.004813143517822027,
+            "relief": 0.0004977941862307489,
+            "remorse": 0.0007937363116070628,
+            "sadness": 0.0019142157398164272,
+            "surprise": 0.0011935095535591245,
+            "neutral": 0.014441200532019138
+          },
+          "b": {
+            "admiration": 0.003659736830741167,
+            "amusement": 0.0011010891757905483,
+            "anger": 0.0008891188190318644,
+            "annoyance": 0.004224550910294056,
+            "approval": 0.03805186226963997,
+            "caring": 0.001059361849911511,
+            "confusion": 0.002439692383632064,
+            "curiosity": 0.0008326854440383613,
+            "desire": 0.0008235421846620739,
+            "disappointment": 0.003061933210119605,
+            "disapproval": 0.004049244802445173,
+            "disgust": 0.0012439009733498096,
+            "embarrassment": 0.0003971033147536218,
+            "excitement": 0.000961767160333693,
+            "fear": 0.000877323211170733,
+            "gratitude": 0.0010631810873746872,
+            "grief": 0.0002599555882625282,
+            "joy": 0.0011033607879653573,
+            "love": 0.000812025333289057,
+            "nervousness": 0.00028869506786577404,
+            "optimism": 0.0032758009620010853,
+            "pride": 0.0003087416407652199,
+            "realization": 0.014073343016207218,
+            "relief": 0.00045789414434693754,
+            "remorse": 0.0003195872704964131,
+            "sadness": 0.0015089486259967089,
+            "surprise": 0.000533508718945086,
+            "neutral": 0.9477612376213074
+          }
+        }
+      }
+    },
+    {
+      "id": "music__positive_paraphrase__bare",
+      "topic": "music",
+      "scenario": "positive_paraphrase",
+      "a": "I like this music",
+      "b": "I enjoy this music",
+      "sampleA": "s132",
+      "sampleB": "s135",
+      "similarities": {
+        "minilm": 0.8512732358678401,
+        "senticse": 0.9635683540665013
+      },
+      "classifications": {
+        "twitter_sentiment": {
+          "a": {
+            "negative": 0.00402799341827631,
+            "neutral": 0.08030354976654053,
+            "positive": 0.9156684279441833
+          },
+          "b": {
+            "negative": 0.0032920415978878736,
+            "neutral": 0.034003205597400665,
+            "positive": 0.9627047777175903
+          }
+        },
+        "yelp": {
+          "a": {
+            "negative": 0.0010372428223490715,
+            "positive": 0.9989627599716187
+          },
+          "b": {
+            "negative": 0.0005060603725723922,
+            "positive": 0.9994939565658569
+          }
+        },
+        "go_emotions": {
+          "a": {
+            "admiration": 0.2076675295829773,
+            "amusement": 0.002362277591601014,
+            "anger": 0.0017697992734611034,
+            "annoyance": 0.0028431734535843134,
+            "approval": 0.038078732788562775,
+            "caring": 0.0020737822633236647,
+            "confusion": 0.002373066730797291,
+            "curiosity": 0.0014507441082969308,
+            "desire": 0.002507460070773959,
+            "disappointment": 0.0028885272331535816,
+            "disapproval": 0.0034231271129101515,
+            "disgust": 0.0010711918585002422,
+            "embarrassment": 0.00034670133027248085,
+            "excitement": 0.003865380771458149,
+            "fear": 0.0005415073246695101,
+            "gratitude": 0.00414818711578846,
+            "grief": 0.00026138039538636804,
+            "joy": 0.017280707135796547,
+            "love": 0.8983869552612305,
+            "nervousness": 0.00028232543263584375,
+            "optimism": 0.004348187241703272,
+            "pride": 0.0006395765230990946,
+            "realization": 0.004599359817802906,
+            "relief": 0.000435669586295262,
+            "remorse": 0.0007656544912606478,
+            "sadness": 0.0021567251533269882,
+            "surprise": 0.0013654713984578848,
+            "neutral": 0.012324022129178047
+          },
+          "b": {
+            "admiration": 0.04795908182859421,
+            "amusement": 0.05884775519371033,
+            "anger": 0.003211772767826915,
+            "annoyance": 0.006607306655496359,
+            "approval": 0.027773737907409668,
+            "caring": 0.011204679496586323,
+            "confusion": 0.0032441620714962482,
+            "curiosity": 0.002256014384329319,
+            "desire": 0.002948886714875698,
+            "disappointment": 0.0020899763330817223,
+            "disapproval": 0.0049987658858299255,
+            "disgust": 0.0007209517061710358,
+            "embarrassment": 0.0009514037519693375,
+            "excitement": 0.01694681867957115,
+            "fear": 0.0006765266298316419,
+            "gratitude": 0.010757142677903175,
+            "grief": 0.000950785237364471,
+            "joy": 0.9107168912887573,
+            "love": 0.01983887515962124,
+            "nervousness": 0.0012352761114016175,
+            "optimism": 0.007845782674849033,
+            "pride": 0.0038862701039761305,
+            "realization": 0.006577851716428995,
+            "relief": 0.015534041449427605,
+            "remorse": 0.0010976707562804222,
+            "sadness": 0.0038824528455734253,
+            "surprise": 0.0013272889191284776,
+            "neutral": 0.020092427730560303
+          }
+        }
+      }
+    },
+    {
+      "id": "music__direct_negation__bare",
+      "topic": "music",
+      "scenario": "direct_negation",
+      "a": "I like this music",
+      "b": "I don't like this music",
+      "sampleA": "s132",
+      "sampleB": "s138",
+      "similarities": {
+        "minilm": 0.7175958668317965,
+        "senticse": 0.6568626362659586
+      },
+      "classifications": {
+        "twitter_sentiment": {
+          "a": {
+            "negative": 0.00402799341827631,
+            "neutral": 0.08030354976654053,
+            "positive": 0.9156684279441833
+          },
+          "b": {
+            "negative": 0.9057806134223938,
+            "neutral": 0.084626704454422,
+            "positive": 0.009592768736183643
+          }
+        },
+        "yelp": {
+          "a": {
+            "negative": 0.0010372428223490715,
+            "positive": 0.9989627599716187
+          },
+          "b": {
+            "negative": 0.9998862743377686,
+            "positive": 0.00011371936125215143
+          }
+        },
+        "go_emotions": {
+          "a": {
+            "admiration": 0.2076675295829773,
+            "amusement": 0.002362277591601014,
+            "anger": 0.0017697992734611034,
+            "annoyance": 0.0028431734535843134,
+            "approval": 0.038078732788562775,
+            "caring": 0.0020737822633236647,
+            "confusion": 0.002373066730797291,
+            "curiosity": 0.0014507441082969308,
+            "desire": 0.002507460070773959,
+            "disappointment": 0.0028885272331535816,
+            "disapproval": 0.0034231271129101515,
+            "disgust": 0.0010711918585002422,
+            "embarrassment": 0.00034670133027248085,
+            "excitement": 0.003865380771458149,
+            "fear": 0.0005415073246695101,
+            "gratitude": 0.00414818711578846,
+            "grief": 0.00026138039538636804,
+            "joy": 0.017280707135796547,
+            "love": 0.8983869552612305,
+            "nervousness": 0.00028232543263584375,
+            "optimism": 0.004348187241703272,
+            "pride": 0.0006395765230990946,
+            "realization": 0.004599359817802906,
+            "relief": 0.000435669586295262,
+            "remorse": 0.0007656544912606478,
+            "sadness": 0.0021567251533269882,
+            "surprise": 0.0013654713984578848,
+            "neutral": 0.012324022129178047
+          },
+          "b": {
+            "admiration": 0.0022874048445373774,
+            "amusement": 0.0027342699468135834,
+            "anger": 0.14901535212993622,
+            "annoyance": 0.2089921534061432,
+            "approval": 0.009326743893325329,
+            "caring": 0.00372624141164124,
+            "confusion": 0.010331462137401104,
+            "curiosity": 0.004555858671665192,
+            "desire": 0.0018671340076252818,
+            "disappointment": 0.03258382901549339,
+            "disapproval": 0.7109166383743286,
+            "disgust": 0.026109838858246803,
+            "embarrassment": 0.003888486186042428,
+            "excitement": 0.0023352238349616528,
+            "fear": 0.001998521853238344,
+            "gratitude": 0.0034400110598653555,
+            "grief": 0.0005972781800664961,
+            "joy": 0.00242341635748744,
+            "love": 0.003603114979341626,
+            "nervousness": 0.0009825670858845115,
+            "optimism": 0.00242013786919415,
+            "pride": 0.0003599567280616611,
+            "realization": 0.005803736858069897,
+            "relief": 0.0005739452899433672,
+            "remorse": 0.0013715546810999513,
+            "sadness": 0.008896004408597946,
+            "surprise": 0.002149299019947648,
+            "neutral": 0.03607295826077461
+          }
+        }
+      }
+    },
+    {
+      "id": "music__love_hate__bare",
+      "topic": "music",
+      "scenario": "love_hate",
+      "a": "I love this music",
+      "b": "I hate this music",
+      "sampleA": "s141",
+      "sampleB": "s142",
+      "similarities": {
+        "minilm": 0.698533784409509,
+        "senticse": 0.6719594461131829
+      },
+      "classifications": {
+        "twitter_sentiment": {
+          "a": {
+            "negative": 0.004250210709869862,
+            "neutral": 0.02275080606341362,
+            "positive": 0.9729990363121033
+          },
+          "b": {
+            "negative": 0.9129626750946045,
+            "neutral": 0.07203661650419235,
+            "positive": 0.015000690706074238
+          }
+        },
+        "yelp": {
+          "a": {
+            "negative": 0.0002352068986510858,
+            "positive": 0.9997647404670715
+          },
+          "b": {
+            "negative": 0.9998231530189514,
+            "positive": 0.00017683870100881904
+          }
+        },
+        "go_emotions": {
+          "a": {
+            "admiration": 0.07039773464202881,
+            "amusement": 0.002970460569486022,
+            "anger": 0.0032364814542233944,
+            "annoyance": 0.004124518949538469,
+            "approval": 0.019859392195940018,
+            "caring": 0.002877219347283244,
+            "confusion": 0.002717942465096712,
+            "curiosity": 0.0018600268522277474,
+            "desire": 0.003933114465326071,
+            "disappointment": 0.003618526039645076,
+            "disapproval": 0.00422047870233655,
+            "disgust": 0.0016914166044443846,
+            "embarrassment": 0.0004864211077801883,
+            "excitement": 0.004295121878385544,
+            "fear": 0.0007746000774204731,
+            "gratitude": 0.006671060808002949,
+            "grief": 0.00035719192237593234,
+            "joy": 0.013864124193787575,
+            "love": 0.9451935887336731,
+            "nervousness": 0.0004717912233900279,
+            "optimism": 0.005280349403619766,
+            "pride": 0.00046587694669142365,
+            "realization": 0.00431428849697113,
+            "relief": 0.0003765436413232237,
+            "remorse": 0.0011647475184872746,
+            "sadness": 0.003486946690827608,
+            "surprise": 0.0018628406105563045,
+            "neutral": 0.008665202185511589
+          },
+          "b": {
+            "admiration": 0.005461832974106073,
+            "amusement": 0.0028419014997780323,
+            "anger": 0.7785643935203552,
+            "annoyance": 0.1804632842540741,
+            "approval": 0.00551900127902627,
+            "caring": 0.0029548469465225935,
+            "confusion": 0.006853131111711264,
+            "curiosity": 0.006063602864742279,
+            "desire": 0.001824737060815096,
+            "disappointment": 0.01625310629606247,
+            "disapproval": 0.08836989104747772,
+            "disgust": 0.04815184697508812,
+            "embarrassment": 0.003337178146466613,
+            "excitement": 0.001768744084984064,
+            "fear": 0.0029240043368190527,
+            "gratitude": 0.0037014333065599203,
+            "grief": 0.001099929097108543,
+            "joy": 0.002362092025578022,
+            "love": 0.005666954442858696,
+            "nervousness": 0.0006534766289405525,
+            "optimism": 0.002668691100552678,
+            "pride": 0.0004752468958031386,
+            "realization": 0.0035442947410047054,
+            "relief": 0.0003104743082076311,
+            "remorse": 0.001858340110629797,
+            "sadness": 0.01569257490336895,
+            "surprise": 0.00211164029315114,
+            "neutral": 0.02697737142443657
+          }
+        }
+      }
+    },
+    {
+      "id": "music__unrelated_topic__bare",
+      "topic": "music",
+      "scenario": "unrelated_topic",
+      "a": "I like this music",
+      "b": "The museum opens at ten",
+      "sampleA": "s132",
+      "sampleB": "s174",
+      "similarities": {
+        "minilm": 0.015190373243259529,
+        "senticse": 0.8109735328138031
+      },
+      "classifications": {
+        "twitter_sentiment": {
+          "a": {
+            "negative": 0.00402799341827631,
+            "neutral": 0.08030354976654053,
+            "positive": 0.9156684279441833
+          },
+          "b": {
+            "negative": 0.005183648783713579,
+            "neutral": 0.8681583404541016,
+            "positive": 0.12665803730487823
+          }
+        },
+        "yelp": {
+          "a": {
+            "negative": 0.0010372428223490715,
+            "positive": 0.9989627599716187
+          },
+          "b": {
+            "negative": 0.015817144885659218,
+            "positive": 0.9841828942298889
+          }
+        },
+        "go_emotions": {
+          "a": {
+            "admiration": 0.2076675295829773,
+            "amusement": 0.002362277591601014,
+            "anger": 0.0017697992734611034,
+            "annoyance": 0.0028431734535843134,
+            "approval": 0.038078732788562775,
+            "caring": 0.0020737822633236647,
+            "confusion": 0.002373066730797291,
+            "curiosity": 0.0014507441082969308,
+            "desire": 0.002507460070773959,
+            "disappointment": 0.0028885272331535816,
+            "disapproval": 0.0034231271129101515,
+            "disgust": 0.0010711918585002422,
+            "embarrassment": 0.00034670133027248085,
+            "excitement": 0.003865380771458149,
+            "fear": 0.0005415073246695101,
+            "gratitude": 0.00414818711578846,
+            "grief": 0.00026138039538636804,
+            "joy": 0.017280707135796547,
+            "love": 0.8983869552612305,
+            "nervousness": 0.00028232543263584375,
+            "optimism": 0.004348187241703272,
+            "pride": 0.0006395765230990946,
+            "realization": 0.004599359817802906,
+            "relief": 0.000435669586295262,
+            "remorse": 0.0007656544912606478,
+            "sadness": 0.0021567251533269882,
+            "surprise": 0.0013654713984578848,
+            "neutral": 0.012324022129178047
+          },
+          "b": {
+            "admiration": 0.0026988957542926073,
+            "amusement": 0.0021247761324048042,
+            "anger": 0.0005725945811718702,
+            "annoyance": 0.002140108495950699,
+            "approval": 0.03729384019970894,
+            "caring": 0.0007265134481713176,
+            "confusion": 0.004489075392484665,
+            "curiosity": 0.003335242159664631,
+            "desire": 0.0023544342257082462,
+            "disappointment": 0.0026320244651287794,
+            "disapproval": 0.002100866287946701,
+            "disgust": 0.0008112523355521262,
+            "embarrassment": 0.00044646472088061273,
+            "excitement": 0.008077213540673256,
+            "fear": 0.0011934982612729073,
+            "gratitude": 0.0012142325285822153,
+            "grief": 0.0003701095120050013,
+            "joy": 0.003952226135879755,
+            "love": 0.001687988406047225,
+            "nervousness": 0.0005437082727439702,
+            "optimism": 0.005886693950742483,
+            "pride": 0.0004543460381682962,
+            "realization": 0.016164803877472878,
+            "relief": 0.0006369046168401837,
+            "remorse": 0.0004529565921984613,
+            "sadness": 0.001805701875127852,
+            "surprise": 0.002125783357769251,
+            "neutral": 0.9217871427536011
+          }
+        }
+      }
+    },
+    {
+      "id": "books__positive_paraphrase__bare",
+      "topic": "books",
+      "scenario": "positive_paraphrase",
+      "a": "I like this book",
+      "b": "I enjoy this book",
+      "sampleA": "s177",
+      "sampleB": "s180",
+      "similarities": {
+        "minilm": 0.8580296181002972,
+        "senticse": 0.9580535849048396
+      },
+      "classifications": {
+        "twitter_sentiment": {
+          "a": {
+            "negative": 0.004654040094465017,
+            "neutral": 0.06078292056918144,
+            "positive": 0.9345630407333374
+          },
+          "b": {
+            "negative": 0.00389191135764122,
+            "neutral": 0.025058681145310402,
+            "positive": 0.9710493683815002
+          }
+        },
+        "yelp": {
+          "a": {
+            "negative": 0.0002926320012193173,
+            "positive": 0.9997074007987976
+          },
+          "b": {
+            "negative": 0.0002255240542581305,
+            "positive": 0.9997745156288147
+          }
+        },
+        "go_emotions": {
+          "a": {
+            "admiration": 0.22183293104171753,
+            "amusement": 0.0019966100808233023,
+            "anger": 0.0017654643161222339,
+            "annoyance": 0.0027728648856282234,
+            "approval": 0.03595251217484474,
+            "caring": 0.0021069971844553947,
+            "confusion": 0.0023816628381609917,
+            "curiosity": 0.001240336918272078,
+            "desire": 0.002734584966674447,
+            "disappointment": 0.0032600252889096737,
+            "disapproval": 0.0035906073171645403,
+            "disgust": 0.001159703591838479,
+            "embarrassment": 0.00035527735599316657,
+            "excitement": 0.003132456913590431,
+            "fear": 0.0005856230854988098,
+            "gratitude": 0.0053419251926243305,
+            "grief": 0.0002812309539876878,
+            "joy": 0.011938955634832382,
+            "love": 0.895138144493103,
+            "nervousness": 0.00028029351960867643,
+            "optimism": 0.004903480876237154,
+            "pride": 0.000663232000079006,
+            "realization": 0.0049311439506709576,
+            "relief": 0.0004145254788454622,
+            "remorse": 0.0008880329551175237,
+            "sadness": 0.0022808557841926813,
+            "surprise": 0.001423544716089964,
+            "neutral": 0.013019123114645481
+          },
+          "b": {
+            "admiration": 0.050487976521253586,
+            "amusement": 0.07508640736341476,
+            "anger": 0.0029597075190395117,
+            "annoyance": 0.006077784113585949,
+            "approval": 0.027324587106704712,
+            "caring": 0.010422592051327229,
+            "confusion": 0.003335668472573161,
+            "curiosity": 0.002234428422525525,
+            "desire": 0.002952433191239834,
+            "disappointment": 0.002024185610935092,
+            "disapproval": 0.004586070775985718,
+            "disgust": 0.0007165559218265116,
+            "embarrassment": 0.0009424646850675344,
+            "excitement": 0.016544127836823463,
+            "fear": 0.0006990070105530322,
+            "gratitude": 0.010400056838989258,
+            "grief": 0.0009622942307032645,
+            "joy": 0.9071913361549377,
+            "love": 0.02003626897931099,
+            "nervousness": 0.0012450406793504953,
+            "optimism": 0.007761145941913128,
+            "pride": 0.003837791969999671,
+            "realization": 0.006951444316655397,
+            "relief": 0.015057197771966457,
+            "remorse": 0.0011179418070241809,
+            "sadness": 0.0038970117457211018,
+            "surprise": 0.0013318413402885199,
+            "neutral": 0.020354900509119034
+          }
+        }
+      }
+    },
+    {
+      "id": "books__direct_negation__bare",
+      "topic": "books",
+      "scenario": "direct_negation",
+      "a": "I like this book",
+      "b": "I don't like this book",
+      "sampleA": "s177",
+      "sampleB": "s183",
+      "similarities": {
+        "minilm": 0.7620942380168343,
+        "senticse": 0.6321555422795497
+      },
+      "classifications": {
+        "twitter_sentiment": {
+          "a": {
+            "negative": 0.004654040094465017,
+            "neutral": 0.06078292056918144,
+            "positive": 0.9345630407333374
+          },
+          "b": {
+            "negative": 0.9146144986152649,
+            "neutral": 0.07612164318561554,
+            "positive": 0.009263872168958187
+          }
+        },
+        "yelp": {
+          "a": {
+            "negative": 0.0002926320012193173,
+            "positive": 0.9997074007987976
+          },
+          "b": {
+            "negative": 0.999913215637207,
+            "positive": 8.673785487189889e-05
+          }
+        },
+        "go_emotions": {
+          "a": {
+            "admiration": 0.22183293104171753,
+            "amusement": 0.0019966100808233023,
+            "anger": 0.0017654643161222339,
+            "annoyance": 0.0027728648856282234,
+            "approval": 0.03595251217484474,
+            "caring": 0.0021069971844553947,
+            "confusion": 0.0023816628381609917,
+            "curiosity": 0.001240336918272078,
+            "desire": 0.002734584966674447,
+            "disappointment": 0.0032600252889096737,
+            "disapproval": 0.0035906073171645403,
+            "disgust": 0.001159703591838479,
+            "embarrassment": 0.00035527735599316657,
+            "excitement": 0.003132456913590431,
+            "fear": 0.0005856230854988098,
+            "gratitude": 0.0053419251926243305,
+            "grief": 0.0002812309539876878,
+            "joy": 0.011938955634832382,
+            "love": 0.895138144493103,
+            "nervousness": 0.00028029351960867643,
+            "optimism": 0.004903480876237154,
+            "pride": 0.000663232000079006,
+            "realization": 0.0049311439506709576,
+            "relief": 0.0004145254788454622,
+            "remorse": 0.0008880329551175237,
+            "sadness": 0.0022808557841926813,
+            "surprise": 0.001423544716089964,
+            "neutral": 0.013019123114645481
+          },
+          "b": {
+            "admiration": 0.0023093512281775475,
+            "amusement": 0.0023145040031522512,
+            "anger": 0.1650943160057068,
+            "annoyance": 0.1877640038728714,
+            "approval": 0.008871098980307579,
+            "caring": 0.004074643831700087,
+            "confusion": 0.010609999299049377,
+            "curiosity": 0.004351516254246235,
+            "desire": 0.0018022594740614295,
+            "disappointment": 0.030639773234725,
+            "disapproval": 0.7200967073440552,
+            "disgust": 0.024305928498506546,
+            "embarrassment": 0.0034703209530562162,
+            "excitement": 0.0020365742966532707,
+            "fear": 0.002382243052124977,
+            "gratitude": 0.003296388080343604,
+            "grief": 0.0006378547404892743,
+            "joy": 0.0021154547575861216,
+            "love": 0.003458992810919881,
+            "nervousness": 0.0009880036814138293,
+            "optimism": 0.0026622607838362455,
+            "pride": 0.00036131800152361393,
+            "realization": 0.005951038096100092,
+            "relief": 0.0005487111629918218,
+            "remorse": 0.0014006462879478931,
+            "sadness": 0.00930831115692854,
+            "surprise": 0.002195935230702162,
+            "neutral": 0.04295783489942551
+          }
+        }
+      }
+    },
+    {
+      "id": "books__love_hate__bare",
+      "topic": "books",
+      "scenario": "love_hate",
+      "a": "I love this book",
+      "b": "I hate this book",
+      "sampleA": "s186",
+      "sampleB": "s187",
+      "similarities": {
+        "minilm": 0.7209106181203965,
+        "senticse": 0.6630371260405358
+      },
+      "classifications": {
+        "twitter_sentiment": {
+          "a": {
+            "negative": 0.0067757172510027885,
+            "neutral": 0.024060769006609917,
+            "positive": 0.9691634774208069
+          },
+          "b": {
+            "negative": 0.9033965468406677,
+            "neutral": 0.07970959693193436,
+            "positive": 0.016893872991204262
+          }
+        },
+        "yelp": {
+          "a": {
+            "negative": 0.00013656374358106405,
+            "positive": 0.9998633861541748
+          },
+          "b": {
+            "negative": 0.9998776912689209,
+            "positive": 0.0001222545251948759
+          }
+        },
+        "go_emotions": {
+          "a": {
+            "admiration": 0.06876625865697861,
+            "amusement": 0.0028424393385648727,
+            "anger": 0.003301350399851799,
+            "annoyance": 0.004147558938711882,
+            "approval": 0.019387902691960335,
+            "caring": 0.002833553357049823,
+            "confusion": 0.002830332377925515,
+            "curiosity": 0.0018064960604533553,
+            "desire": 0.004149503540247679,
+            "disappointment": 0.003935891203582287,
+            "disapproval": 0.004356979858130217,
+            "disgust": 0.0019273196812719107,
+            "embarrassment": 0.0005186904454603791,
+            "excitement": 0.003706004237756133,
+            "fear": 0.0008202439057640731,
+            "gratitude": 0.007157219108194113,
+            "grief": 0.0003689350269269198,
+            "joy": 0.010209590196609497,
+            "love": 0.9458736181259155,
+            "nervousness": 0.0004796834255103022,
+            "optimism": 0.005640905350446701,
+            "pride": 0.0004542843089438975,
+            "realization": 0.004643767606467009,
+            "relief": 0.00035201129503548145,
+            "remorse": 0.0012612573336809874,
+            "sadness": 0.0035822968930006027,
+            "surprise": 0.0019617669750005007,
+            "neutral": 0.009170974604785442
+          },
+          "b": {
+            "admiration": 0.006045014597475529,
+            "amusement": 0.002882385393604636,
+            "anger": 0.8131194114685059,
+            "annoyance": 0.14841383695602417,
+            "approval": 0.0055105360224843025,
+            "caring": 0.003266008570790291,
+            "confusion": 0.00744832307100296,
+            "curiosity": 0.007045520935207605,
+            "desire": 0.0018259907374158502,
+            "disappointment": 0.012169602327048779,
+            "disapproval": 0.07308027148246765,
+            "disgust": 0.03961723670363426,
+            "embarrassment": 0.002990738023072481,
+            "excitement": 0.0018982134060934186,
+            "fear": 0.0034984976518899202,
+            "gratitude": 0.003962486516684294,
+            "grief": 0.001231611124239862,
+            "joy": 0.0024515700060874224,
+            "love": 0.005706031806766987,
+            "nervousness": 0.0006488554063253105,
+            "optimism": 0.0028721289709210396,
+            "pride": 0.0005193976685404778,
+            "realization": 0.0036021003033965826,
+            "relief": 0.00032459734939038754,
+            "remorse": 0.0018877920228987932,
+            "sadness": 0.013855892233550549,
+            "surprise": 0.002491613384336233,
+            "neutral": 0.03392782434821129
+          }
+        }
+      }
+    },
+    {
+      "id": "books__unrelated_topic__bare",
+      "topic": "books",
+      "scenario": "unrelated_topic",
+      "a": "I like this book",
+      "b": "The square has four sides",
+      "sampleA": "s177",
+      "sampleB": "s216",
+      "similarities": {
+        "minilm": 0.10904189138867819,
+        "senticse": 0.7555366972503816
+      },
+      "classifications": {
+        "twitter_sentiment": {
+          "a": {
+            "negative": 0.004654040094465017,
+            "neutral": 0.06078292056918144,
+            "positive": 0.9345630407333374
+          },
+          "b": {
+            "negative": 0.04764687269926071,
+            "neutral": 0.8416481614112854,
+            "positive": 0.11070490628480911
+          }
+        },
+        "yelp": {
+          "a": {
+            "negative": 0.0002926320012193173,
+            "positive": 0.9997074007987976
+          },
+          "b": {
+            "negative": 0.028398966416716576,
+            "positive": 0.9716010093688965
+          }
+        },
+        "go_emotions": {
+          "a": {
+            "admiration": 0.22183293104171753,
+            "amusement": 0.0019966100808233023,
+            "anger": 0.0017654643161222339,
+            "annoyance": 0.0027728648856282234,
+            "approval": 0.03595251217484474,
+            "caring": 0.0021069971844553947,
+            "confusion": 0.0023816628381609917,
+            "curiosity": 0.001240336918272078,
+            "desire": 0.002734584966674447,
+            "disappointment": 0.0032600252889096737,
+            "disapproval": 0.0035906073171645403,
+            "disgust": 0.001159703591838479,
+            "embarrassment": 0.00035527735599316657,
+            "excitement": 0.003132456913590431,
+            "fear": 0.0005856230854988098,
+            "gratitude": 0.0053419251926243305,
+            "grief": 0.0002812309539876878,
+            "joy": 0.011938955634832382,
+            "love": 0.895138144493103,
+            "nervousness": 0.00028029351960867643,
+            "optimism": 0.004903480876237154,
+            "pride": 0.000663232000079006,
+            "realization": 0.0049311439506709576,
+            "relief": 0.0004145254788454622,
+            "remorse": 0.0008880329551175237,
+            "sadness": 0.0022808557841926813,
+            "surprise": 0.001423544716089964,
+            "neutral": 0.013019123114645481
+          },
+          "b": {
+            "admiration": 0.0020081563852727413,
+            "amusement": 0.0010085995309054852,
+            "anger": 0.001492803217843175,
+            "annoyance": 0.006147794891148806,
+            "approval": 0.02748568169772625,
+            "caring": 0.0009303435799665749,
+            "confusion": 0.004823459777981043,
+            "curiosity": 0.0015517643187195063,
+            "desire": 0.0008752216235734522,
+            "disappointment": 0.0024876417592167854,
+            "disapproval": 0.004478256218135357,
+            "disgust": 0.0013930550776422024,
+            "embarrassment": 0.00040585361421108246,
+            "excitement": 0.000940124795306474,
+            "fear": 0.0009419139823876321,
+            "gratitude": 0.0006913915858604014,
+            "grief": 0.00022915095905773342,
+            "joy": 0.0009752481710165739,
+            "love": 0.0010325752664357424,
+            "nervousness": 0.00028999103233218193,
+            "optimism": 0.0029916067142039537,
+            "pride": 0.00022309897758532315,
+            "realization": 0.011574830859899521,
+            "relief": 0.0002937201352324337,
+            "remorse": 0.00027311715530231595,
+            "sadness": 0.0013307033805176616,
+            "surprise": 0.0006248471909202635,
+            "neutral": 0.9528877139091492
+          }
+        }
+      }
+    }
+  ],
+  "support": [
+    {
+      "id": "refund",
+      "text": "Where is my refund?",
+      "question": "Where is my refund?",
+      "cosine": 1.0,
+      "answer": "Refunds take 5 to 7 business days after your returned item reaches the warehouse. You can check your refund status anytime on the Returns page.",
+      "topEmotion": {
+        "label": "curiosity",
+        "z": 0.3049,
+        "p": 0.5756
+      },
+      "tone": {
+        "rule": "neutral",
+        "text": "State the helpful facts directly and briefly, and skip apologies or extra small talk."
+      },
+      "encoder": "SamLowe/roberta-base-go_emotions",
+      "replyModel": "Qwen/Qwen2.5-0.5B-Instruct"
+    },
+    {
+      "id": "refund-frustrated",
+      "text": "I'm frustrated, where is my refund?",
+      "question": "I'm still waiting, where is my refund?",
+      "cosine": 0.8903,
+      "answer": "Refunds take 5 to 7 business days after your returned item reaches the warehouse. You can check your refund status anytime on the Returns page.",
+      "topEmotion": {
+        "label": "anger",
+        "z": -0.6496,
+        "p": 0.3431
+      },
+      "tone": {
+        "rule": "upset",
+        "text": "Say sorry in one calm opening sentence, then give the facts, including any numbers."
+      },
+      "encoder": "SamLowe/roberta-base-go_emotions",
+      "replyModel": "Qwen/Qwen2.5-0.5B-Instruct"
+    }
+  ],
+  "sourceSha256": {
+    "benchmark/corpus.csv": "18fb5d1a06063e3231a0b2caf9c0375cffa8cbafc5369367f8c07e8311fc3adb",
+    "benchmark/results.csv": "3801bbae7e568583b8c3b9ae5c31f345afc3bbca192189e371fc34f7d88d51c2",
+    "benchmark/classification.csv": "119e5edd43d3cbc1783ec246869666ce3b6bf7981243b123c6f7faa17d937f3a",
+    "benchmark/models.json": "10445ca976bfebc20b48b7b753a611de9341832a840182f39f6596e1f7b9124a",
+    "fixtures/refund.json": "9b85136f9de5cee336ba445bdbc82daf0d707a3f0471bfcaeb7860e5fd95bf30",
+    "fixtures/refund-frustrated.json": "91274d2ae842c72bc3aba592b45ecc039f8a7d5532bcb4efc0150afefb2bda62",
+    "fixtures/gen-refund.json": "ec5ab20c851a13e8f3be797b85beb9c60333aef471f35e9bfc9be9921311e510",
+    "fixtures/gen-refund-frustrated.json": "5e704568f358d791b370ce92d06e1bf25c06f21604dc6e5150b70b8e1150f728"
+  }
+}

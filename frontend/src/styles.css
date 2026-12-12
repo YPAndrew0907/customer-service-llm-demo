@@ -1,0 +1,122 @@
+:root {
+  color-scheme: dark;
+  --bg: #0b0d12; --panel: #10131a; --grid: #1a1f2b; --gridStrong: #273043;
+  --text: #e8e8e8; --textDim: #8a8f98; --textFaint: #4a505c; --blue: #58C4DD; --red: #FC6255;
+  --mono: 'Source Code Pro', ui-monospace, monospace;
+  --fade: opacity 0.4s ease-out;
+}
+html, body, #root { margin: 0; height: 100%; background: var(--bg); color: var(--text); font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 15px; }
+* { box-sizing: border-box; }
+button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+button:disabled { cursor: default; }
+/* keyboard focus: a 2px ring in the palette blue that follows each control's own corners */
+:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+.dim { color: var(--textDim); }
+
+/* Layout: the header, the stage, one reserved strip at the bottom where the playback row and the
+   composer sit side by side while the mouse moves; they never cover the caption. The stage never
+   resizes while a scene plays. */
+.app { display: grid; grid-template-rows: 48px minmax(0, 1fr) 82px; height: 100%; overflow: hidden; }
+
+/* Header: the title, then the stage on screen and its question */
+.topbar { display: flex; align-items: center; gap: 24px; padding: 0 24px; min-width: 0; white-space: nowrap; }
+.brand { color: var(--textDim); font-weight: 600; flex: none; }
+.question { flex: 1; min-width: 0; display: flex; align-items: baseline; gap: 10px; overflow: hidden; text-overflow: ellipsis; }
+.question .n { color: var(--textFaint); font-variant-numeric: tabular-nums; min-width: 1.1em; text-align: right; }
+.question .title { color: var(--text); flex: none; }
+.question .q { color: var(--textDim); overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+
+/* The canvas: 16:9, as large as the space allows on both axes, letterboxed in the page colour */
+.stage { container-type: size; display: flex; align-items: center; justify-content: center; padding: 0 16px 8px; min-height: 0; min-width: 0; }
+.frame { width: min(100cqw, 100cqh * 16 / 9); aspect-ratio: 16 / 9; position: relative; overflow: hidden; background: var(--bg); }
+.frame > svg { display: block; width: 100%; height: 100%; }
+.empty { height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; padding: 0 24px; text-align: center; color: var(--text); font-size: 18px; }
+.empty p { margin: 0; }
+.empty .dim { font-size: 15px; }
+/* start page: the line, the slot the composer is translated onto, the pipeline */
+.empty.start { gap: 20px; }
+.empty .slot { flex: none; }
+/* Run pressed: the start text fades while the composer slides down to the strip (MOVE_MS in App.tsx) */
+.empty.start > p { transition: opacity 0.3s ease-out; }
+.empty.start.leaving > p { opacity: 0; }
+
+/* Footer: two columns, the playback row beside the composer, the notice line under the composer.
+   It shows while the mouse moves and fades when it stops (opacity only, so nothing reflows). */
+.bottom {
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); grid-auto-rows: min-content; align-content: start;
+  column-gap: 40px; row-gap: 2px; padding: 8px 24px 12px; overflow: hidden; transition: var(--fade);
+}
+.controls { grid-column: 1; grid-row: 1; align-self: center; display: flex; align-items: center; gap: 12px; min-width: 0; color: var(--textDim); white-space: nowrap; transition: opacity 0.3s ease-out; }
+/* Play and the speed: outlined, as tall as Run, quieter than Run's fill */
+.controls button { height: 40px; padding: 0 12px; border: 1px solid var(--gridStrong); border-radius: 6px; color: var(--text); font-weight: 600; text-align: center; }
+.controls button:hover { background: var(--panel); border-color: var(--textFaint); }
+.controls .play { width: 76px; } /* Play and Pause take the same width, so the bar does not move */
+.controls .speed { width: 52px; font-variant-numeric: tabular-nums; }
+.controls .progress { margin-left: 4px; }
+.controls .progress { flex: 1; min-width: 40px; height: 16px; position: relative; }
+.controls .progress::before, .controls .progress > span { content: ""; position: absolute; left: 0; top: 7px; height: 2px; border-radius: 1px; }
+.controls .progress::before { right: 0; background: var(--gridStrong); }
+.controls .progress > span { background: var(--textDim); }
+
+.composer { grid-column: 2; grid-row: 1; display: flex; align-items: center; gap: 16px; min-width: 0; }
+.composer input { flex: 1; min-width: 0; height: 40px; background: var(--panel); border: 1px solid var(--gridStrong); color: var(--text); padding: 0 12px; border-radius: 6px; font: inherit; font-size: 16px; }
+/* the text field shows focus by its border (it is focused on the start page from the first paint) */
+.composer input:focus, .composer input:focus-visible { outline: none; border-color: color-mix(in srgb, var(--blue) 60%, var(--gridStrong)); }
+.composer input:disabled { border-color: var(--grid); }
+.composer input:disabled { color: var(--textDim); }
+.composer input[aria-invalid] { border-color: var(--red); }
+.composer input::placeholder { color: var(--textFaint); }
+.composer input::selection { background: var(--gridStrong); color: var(--text); }
+.composer .run { height: 40px; background: var(--blue); color: var(--bg); padding: 0 20px; border-radius: 6px; font-weight: 600; flex: none; min-width: 96px; }
+.composer .run:hover:not(:disabled) { background: color-mix(in srgb, var(--blue) 88%, white); }
+.composer .run:disabled { background: var(--gridStrong); color: var(--textDim); }
+.notice { grid-column: 2; grid-row: 2; height: 18px; line-height: 18px; font-size: 14px; color: var(--textDim); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.notice.error { color: var(--red); }
+/* The contact link: the notice line's right end. The notice keeps that width free, so a long message never runs under it. */
+.bottom { --contactW: 176px; }
+.notice { padding-right: var(--contactW); }
+.contact { grid-column: 2; grid-row: 2; justify-self: end; align-self: end; height: 18px; line-height: 18px; font-size: 14px; color: var(--textDim); text-decoration: none; white-space: nowrap; border-radius: 3px; }
+.contact:hover { color: var(--text); text-decoration: underline; text-underline-offset: 3px; }
+
+/* Idle: everything but the header fades. Hover or keyboard focus brings it back; keys alone do not. */
+.app.idle .bottom:not(:focus-within) { opacity: 0; } /* a resting pointer does not keep the chrome; moving it does */
+
+/* the composer is drawn over the stage before the first run and while it slides down (the strip clips) */
+.app.lift .bottom { overflow: visible; }
+/* the start page shows the composer only, and so does a frame with no stage on it (Play has nothing to play) */
+.app.start .controls, .app.bare .controls { visibility: hidden; opacity: 0; }
+/* a touch screen has no pointer to wake the chrome, and a tap on a faded button would still press it:
+   there the strip stays visible (it has its own row and covers nothing) */
+@media (hover: none) {
+  .app.idle .bottom:not(:focus-within) { opacity: 1; }
+}
+
+@media (max-width: 1100px) {
+  /* narrow windows: the frame is limited by the width, so the taller strip costs the stage nothing */
+  .app { grid-template-rows: 48px minmax(0, 1fr) 98px; }
+  .bottom { column-gap: 24px; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); row-gap: 4px; }
+  .notice { height: 34px; line-height: 17px; white-space: normal; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; text-overflow: clip; }
+}
+@media (max-width: 860px) {
+  .brand { display: none; }
+  .topbar { padding: 0 16px; }
+}
+@media (max-width: 700px) {
+  /* phone: the playback row above the composer, the notice under it */
+  .app { grid-template-rows: 48px minmax(0, 1fr) 150px; }
+  .topbar { gap: 10px; }
+  .question .q { display: none; }
+  .stage { padding: 0 8px 8px; }
+  .bottom { grid-template-columns: minmax(0, 1fr); row-gap: 8px; padding: 8px 16px 12px; }
+  .controls { grid-column: 1; grid-row: 1; }
+  .composer { grid-column: 1; grid-row: 2; gap: 8px; }
+  .notice { grid-column: 1; grid-row: 3; margin-top: -2px; }
+  .contact { grid-column: 1; grid-row: 3; }
+  .composer .run { padding: 0 16px; min-width: 0; }
+}
+@media (max-height: 520px) and (min-width: 701px) {
+  /* a phone on its side: a shorter header and strip leave the frame more height; the notice keeps two lines */
+  .app { grid-template-rows: 32px minmax(0, 1fr) 80px; }
+  .bottom { padding: 6px 24px 0; row-gap: 2px; }
+  .notice { height: 32px; line-height: 16px; font-size: 13px; }
+}
